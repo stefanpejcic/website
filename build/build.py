@@ -530,7 +530,10 @@ def main():
     # GitHub Pages serves /404.html for every missing path
     write(OUT / '404.html', layout({
         'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow',
-        'body': '<header class="list-head"><h1>404<span class="text-link_text_hover">.</span></h1><p>That page is not here. Try the search on the <a href="/blog/">blog home</a>.</p></header>'}, v))
+        'body': ('<section class="not-found"><header class="list-head"><h1>404<span class="text-link_text_hover">.</span></h1>'
+                 '<p>That page is not here. Search the blog or go back to the <a href="/blog/">blog home</a>.</p></header>'
+                 '<form class="search" action="/blog/" method="get" role="search"><input type="search" name="q" '
+                 'placeholder="Search posts…" aria-label="Search posts" /></form></section>')}, v))
 
     write(OUT / 'blog/search.json', json.dumps(
         [{'t': p['title'], 'u': rel_url(p['url']), 'd': p['desc'], 'c': p['cat']['name'] if p['cat'] else '',

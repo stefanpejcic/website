@@ -215,3 +215,12 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
 .next-post-sep { display: flex; align-items: center; gap: 1rem; margin: 4rem 0 3rem; font-family: var(--mono); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .next-post-sep::before, .next-post-sep::after { content: ""; flex: 1; height: 6px; background: url(/assets/divider.0a6f0bc1.svg) repeat-x; opacity: .25; }
 .infinite-sentinel { height: 1px; }
+
+/* short pages (404, small tag pages): content fills the screen, footer at the bottom */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.blog-main { flex: 1 0 auto; width: 100%; }
+.site-footer { width: 100%; }
+.not-found { min-height: 45vh; display: flex; flex-direction: column; justify-content: center; }
+.not-found form { margin-top: 2rem; max-width: 32rem; }
+.list-head p a { color: rgb(217 217 217); border-bottom: 1px solid rgb(108 108 108); transition: color .15s, border-color .15s; }
+.list-head p a:hover { color: var(--accent); border-color: var(--accent); }
