@@ -591,7 +591,7 @@ def main():
     spa = (OUT / 'index.html').read_text(encoding='utf-8')
     routes = {
         '': ('Stefan Pejčić · Sysadmin & OpenPanel co-founder',
-             'Sysadmin and co-founder of OpenPanel. I build self-hosted tools like Golub webmail and EmailFilter, and write about Linux, hosting and WordPress.',
+             'Co-founder of OpenPanel and a sysadmin with more than a decade in web hosting, Linux servers and WordPress.',
              'Sysadmin & OpenPanel co-founder', 'pejcic.rs'),
         'about': ('About · Stefan Pejčić',
                   'Sysadmin and co-founder of OpenPanel with more than a decade in web hosting, Linux servers and WordPress: work history and what I do.',
