@@ -48,7 +48,11 @@ for f in sorted(list((ROOT / 'posts').rglob('*.md')) + list((ROOT / 'pages').rgl
             levels |= {int(m.group(2)) for m in HTML_H.finditer(c)}
     if not levels:
         continue
-    mapping = {lv: min(6, i + 2) for i, lv in enumerate(sorted(levels))}
+    # an h1 in the text is a section heading like h2 (the page title is the only h1)
+    norm = sorted({2 if lv == 1 else lv for lv in levels})
+    mapping = {lv: min(6, i + 2) for i, lv in enumerate(norm)}
+    if 1 in levels:
+        mapping[1] = mapping[2]
     if all(k == v for k, v in mapping.items()):
         continue
     new = ''.join(c if code else HTML_H.sub(lambda m: f'<{m.group(1)}h{mapping[int(m.group(2))]}', MD_H.sub(lambda m: '#' * mapping[len(m.group(1))], c))

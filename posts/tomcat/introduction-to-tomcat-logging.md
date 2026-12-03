@@ -38,7 +38,7 @@ Log files are written to the /logs directory of a running instance ($CATALINA_
 
 *Tomcat logs directory*
 
-### Tomcat log files
+## Tomcat log files
 
 The default log files for every Tomcat instance are:
 
@@ -53,7 +53,7 @@ The default log files for every Tomcat instance are:
 
 ***localhost_access.log***
 
-### Tomcat logging levels
+## Tomcat logging levels
 
 The following is a list of the JULI logging levels that apply to Tomcat.
 

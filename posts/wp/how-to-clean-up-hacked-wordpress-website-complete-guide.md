@@ -36,7 +36,7 @@ CONTENT
   - [Scheduling Backups](#scheduled-backups)
   - [BONUS: Remove “Deceptive site ahead” warning](#how-to-remove-the-deceptive-site-ahead-warning)
 
-### BACKUP – First aid for a compromised website
+## BACKUP – First aid for a compromised website
 
 Restoring a website from a backup can be a quick fix but the main issue is that you don’t know for sure when the website was infected and is it safe to restore it from a backup. Cybercriminals could have infected the website months or even years ago and stayed undetected. Just because you just started noticing some strange behavior doesn’t mean that the problem just started occurring.
 
@@ -50,7 +50,7 @@ TIP: Check the last modified date of infected files and restore a backup older t
 
 Aldo restoring a website from the backup does fix the consequences of a security breach, the problem is still present – vulnerable WordPress website. After restoring a backup its necessary to further improve the overall WordPress security in order to avoid the same problem in the future.
 
-### Scan files with Virus Scanner
+## Scan files with Virus Scanner
 
 Most hosting providers nowdays automatically block well-known exploits and vulnerabilities using a  web application firewall (WAF) such as Comodo WAF or ModSecurity.
 
@@ -74,7 +74,7 @@ In this example, at the beginning of the file, another PHP code was injected tha
 
 *original wp-comments-post.php file*
 
-### Cleaning a WordPress website
+## Cleaning a WordPress website
 
 If you are noticing strange folders and files that weren’t there just days ago, the smartest thing to do is to delete all the data that can be reinstalled and start from scratch.
 
@@ -89,7 +89,7 @@ Keep the uploads folder which contains all your media files and nothing else. Yo
 
 *Default WordPress installation vs a malware infected WordPress files*
 
-#### Cleaning a WordPress database
+### Cleaning a WordPress database
 
 🔴 How to check and clean a MySQL database from SQL injections and WordPress malware?
 
@@ -186,7 +186,7 @@ After a importing you should see a message saying that tables imported successfu
 
 After removing all old WordPress files (except the wp-content/uploads folder and wp-config.php file), checking and if necessary cleaning up the database, you can now move to the next step and reinstall WordPress.
 
-### Re-Installing WordPress
+## Re-Installing WordPress
 
 **Step 1.** Download WordPress
 
@@ -240,7 +240,7 @@ After moving the old uploads folder into the newly created wordpress folder, you
 
 That’s it, if you’ve followed all of the steps above you’ve now successfully reinstalled WordPress and can safely log into your wp-admin area. Since you didn’t remove the wp-config.php file, the website is connected to the database and since we left the /uploads folder, all images are still there.
 
-#### Re-install WordPress Theme
+### Re-install WordPress Theme
 
 After reinstalling WordPress CMS you need to reinstall the active theme and all plugins.
 
@@ -250,7 +250,7 @@ Log into your wp-admin dashboard and install the theme that you were using. Make
 
 *Installing a theme in WordPress*
 
-#### Re-install WordPress Plugins
+### Re-install WordPress Plugins
 
 The same goes for your WordPress plugins, reinstall all of them and **DO NOT REUSE OLD FILES**. If you are unsure which plugins you’ve used, after opening the Plugins page for the first/time you will see error messages stating that all plugins were deleted because their folders do not longer exist. You can use that list as a reference and re install all the plugins from the error messages.
 
@@ -262,7 +262,7 @@ After installing all WordPress themes and plugins you may need to re-configure s
 
 And finally, open your website and re-check if everything works as it’s used to.
 
-### How to further improve WordPress security
+## How to further improve WordPress security
 
 After cleaning up and reinstalling WordPress it’s necessary to further increase the overall WordPress security in order to avoid the problem from recurring in the future.
 
@@ -274,13 +274,13 @@ These are some of the widely recommended security measurements for WordPress web
 - Auto-update WordPress
 - Schedule remote Backups
 
-#### Hosting
+### Hosting
 
 A decent hosting is a must-have for any website’s security. You can make your WordPress website bulletproof but all that can be in vain if someone can access your hosting account, upload malicious files and run shell scripts under your name.
 
 From your hosting panel (cPanel) you can furthermore strengthen up your WordPress installation using .htaccess and wp-config.php configuration files and permissions.
 
-##### Modify Permissions
+#### Modify Permissions
 
 You can view folder&file permissions from cPanel’s File Manager, for WordPress the following permissions are recommended:
 
@@ -308,7 +308,7 @@ find . -type d -exec chmod 0755 {} \; # set all folders to 755
 find . -type f -exec chmod 0644 {} \; # set all files to 644
 ```
 
-##### Change Passwords
+#### Change Passwords
 
 Consider changing the passwords of your hosting account after all the infected files are cleaned.
 
@@ -336,7 +336,7 @@ Consider changing the passwords of your hosting account after all the infected f
 
 *Change MySQL Password*
 
-##### Regenerate Salts
+#### Regenerate Salts
 
 WordPress uses “Salts” – randomly generated hashes to store and verify user cookies.
 
@@ -348,7 +348,7 @@ You can generate new salts here: <https://api.wordpress.org/secret-key/1.1/salt/
 
 *WordPress salts*
 
-#### Setup a Security Plugin
+### Setup a Security Plugin
 
 WordPress has a lot of additional features that need to be blocked because they are widely used for hacking purposes. One of those features is XML-RPC that is nowadays mostly used for brute-force and dictionary-type attacks.
 
@@ -387,7 +387,7 @@ These modules do not need any special configuration and just run out-of-the-box 
 
 I recommend turning on all features for these two modules but keep in mind that some of the features that you are disabling may be required by other plugins such as JetBackup and ContactForm7, so check their functionality afterwards and make sure that everything works as it’s supposed.
 
-#### Limit access to wp-admin
+### Limit access to wp-admin
 
 The most common security recommendation for WordPress is to completely disable access or at least hide the */wp-admin* and *wp-login.php* pages.
 
@@ -397,7 +397,7 @@ The most common security recommendation for WordPress is to completely disable a
 
 *WPS Hide Login WordPress plugin*
 
-#### Regular Updates
+### Regular Updates
 
 ![](https://lh3.googleusercontent.com/lwK3Zs2wMI8AImFL3KvezLkeIP6zD862cyRd7xFqv8LdR-QmCPBpXsQTLPrSMG8Kr8ziBInzIGk3xUCQeiE-KR24dRzknC2DiVb-ryNmLgZe3EJy5PV-YNinJ-NDSpWx32zXhCZu)
 
@@ -407,7 +407,7 @@ The most common security recommendation for WordPress is to completely disable a
 - Remove all WordPress themes and plugins that you don’t use. These plugins are almost never updated and that can lead to serious security issues.
 - Never, I repeat never use nulled premium WordPress themes and plugins – because they come with backdoors and malware.
 
-#### Scheduled Backups
+### Scheduled Backups
 
 Backups are super important because they can save you a lot of time and money
 
