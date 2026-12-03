@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "aapanel",
+    "name": "aaPanel",
+    "parent": "",
+    "description": "aaPanel is a simple but powerful control panel for Linux servers. \r\n\r\nFeatures one-click install LNMP/LAMP/OpenLiteSpeed developing environment and software.\r\n<p style=\"text-align: right\"><a href=\"https://aapanel.com/\">www.aapanel.com</a></p>"
+  },
+  {
+    "slug": "cf",
+    "name": "Adobe ColdFusion",
+    "parent": "",
+    "description": "ColdFusion is both a commercial rapid web-application development computing platform and a programming language used with that platform, though is more accurately known as CFML.\r\n<p style=\"text-align: right;\"><a href=\"https://coldfusion.adobe.com/\">www.coldfusion.adobe.com</a></p>"
+  },
+  {
+    "slug": "apache",
+    "name": "Apache",
+    "parent": "",
+    "description": "Apache is a free Web server, that according to a <a href=\"http://www.netcraft.com\">Netcraft</a> Web server survey, powers more than 60% of all Web sites on the Internet. Apache runs on most operating systems including <a href=\"https://administrator.pejcic.rs/category/linux/\">Linux</a>, Windows, Solaris, Digital UNIX, AmigaOS, etc.\r\n<a href=\"https://httpd.apache.org/\">www.httpd.apache.org</a>"
+  },
+  {
+    "slug": "aws",
+    "name": "AWS",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "caddy",
+    "name": "Caddy",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "cwp",
+    "name": "CentOS Web Panel",
+    "parent": "",
+    "description": "CentOS Web Panel (CWP) is a popular hosting control panel for easier management of one or multiple servers.\r\n\r\nYou can use it for both dedicated servers or VPS and you don’t need to access the server via SSH every time. CWP is also free and open source.\r\n<p style=\"text-align: right;\"><a href=\"http://centos-webpanel.com/\">www.centos-webpanel.com</a></p>"
+  },
+  {
+    "slug": "cp",
+    "name": "cPanel",
+    "parent": "",
+    "description": "cPanel is an online Linux-based control panel that simplifies website and server management.\r\n\r\ncPanel allows you to publish websites, manage domains, organize web files, create email accounts, and more.\r\n<p style=\"text-align: right\"><a href=\"https://cpanel.net/\">www.cpanel.net</a></p>"
+  },
+  {
+    "slug": "cwp-2",
+    "name": "CWP",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "cyberpanel",
+    "name": "CyberPanel",
+    "parent": "",
+    "description": "CyberPanel is web hosting control which is based on OpenLiteSpeed. Comes with builtin support for DNS, FTP, email, file manager and automatic SSL.\r\n<p style=\"text-align: right;\"><a href=\"https://cyberpanel.net/\">www.cyberpanel.net</a></p>"
+  },
+  {
+    "slug": "db",
+    "name": "Databases",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "directadmin",
+    "name": "DirectAdmin",
+    "parent": "",
+    "description": "DirectAdmin is a reliable and robust GUI-based control panel designed to manage your web hosting tasks.\r\n\r\nManage your domains and e-mail accounts, use the handy file manager or one of the many plugins, install SSL certificates and much more with the easy-to-use DirectAdmin control panel.\r\n<p style=\"text-align: right\"><a href=\"https://www.directadmin.com/\">www.directadmin.com</a></p>"
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "drupal",
+    "name": "Drupal",
+    "parent": "",
+    "description": "Drupal is a free, open-source content management system (CMS) with a large, supportive community. It's used by millions of people and organizations around the globe to build and maintain their websites.\r\n<p style=\"text-align: right\"><a href=\"https://www.drupal.org/\">www.drupal.org/</a></p>"
+  },
+  {
+    "slug": "iis",
+    "name": "IIS",
+    "parent": "",
+    "description": "Internet Information Services (IIS) is a flexible, general-purpose <a href=\"https://whatis.techtarget.com/definition/Web-server\">web server</a> from Microsoft that runs on Windows systems to serve requested <a href=\"https://www.theserverside.com/definition/HTML-Hypertext-Markup-Language\">HTML</a> pages or files. It's one of the most popular web servers, second only to <a href=\"https://administrator.pejcic.rs/category/apache\">Apache</a>.\r\n<a href=\"https://www.iis.net/\">www.iis.net</a>"
+  },
+  {
+    "slug": "kali",
+    "name": "Kali Linux",
+    "parent": "",
+    "description": "Kali Linux is a <a title=\"Debian\" href=\"https://en.wikipedia.org/wiki/Debian\">Debian</a>-derived Linux distribution designed for digital forensics and penetration testing. It's maintained and funded by <a href=\"https://www.offensive-security.com/\">Offensive Security</a>.\r\n<a href=\"https://www.kali.org/\">www.kali.org</a>"
+  },
+  {
+    "slug": "linux",
+    "name": "Linux",
+    "parent": "",
+    "description": "<b>Linux</b> is a family of open-source <a title=\"Unix-like\" href=\"https://en.wikipedia.org/wiki/Unix-like\">Unix-like</a> operating systems based on the Linux kernel. Some of the most popular Linux distributions include Debian, Fedora, and Ubuntu.\r\n<p style=\"text-align: right;\"><a href=\"https://www.linux.org/\">www.linux.org</a></p>"
+  },
+  {
+    "slug": "lsws",
+    "name": "LiteSpeed",
+    "parent": "",
+    "description": "LiteSpeed Web Server is compatible with all popular <a href=\"https://administrator.pejcic.rs/category/apache/\">Apache </a>features including its Rewrite Engine and <a href=\"https://administrator.pejcic.rs/?s=modsec\">ModSecurity</a>, and can load Apache configuration files directly. As a drop-in replacement, LiteSpeed can fully integrate with control panel written for Apache, including <a href=\"https://administrator.pejcic.rs/category/cp/\">cPanel</a> or <a href=\"https://administrator.pejcic.rs/category/plesk/\">Plesk</a>\r\n\r\n<a href=\"https://www.litespeedtech.com/products/litespeed-web-server\">www.litespeedtech.com</a>"
+  },
+  {
+    "slug": "magento",
+    "name": "Magento",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "ms-access",
+    "name": "Microsoft Access",
+    "parent": "db",
+    "description": "Microsoft Access is a database management system from Microsoft that combines the relational Microsoft Jet Database Engine with a graphical user interface and software-development tools.\r\n\r\nIt is a member of the Microsoft Office suite of applications, included in the Professional and higher editions or sold separately.\r\n<p style=\"text-align: right;\"><a href=\"https://www.microsoft.com/en-us/microsoft-365/access\">www.microsoft.com/microsoft-365/access</a></p>"
+  },
+  {
+    "slug": "ms-sql",
+    "name": "Microsoft SQL",
+    "parent": "db",
+    "description": "Microsoft SQL Server is a relational database management system developed by Microsoft. As a database server, it is a software product with the primary function of storing and retrieving data as requested by other software applications—which may run either on the same computer or on another computer across a network (including the Internet).\r\n\r\n<p style=\"text-align: right\"><a href=\"https://www.microsoft.com/en-us/sql-server/sql-server-2019\">www.microsoft.com/sql-server</a></p>"
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "parent": "db",
+    "description": "MongoDB is a document-oriented NoSQL database used for high volume data storage. Instead of using tables and rows as in the traditional relational databases, MongoDB makes use of collections and documents.\r\n<a href=\"https://www.mongodb.com/\">www.mongodb.com</a>"
+  },
+  {
+    "slug": "moodle",
+    "name": "Moodle",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "parent": "db",
+    "description": "MySQL is an open-source relational database management system. A relational database organizes data into one or more data tables in which data types may be related to each other; these relations help structure the data.\r\n\r\nIt's free and open-source software under the terms of the GNU License, and is also available under a variety of proprietary licenses.\r\n<p style=\"text-align: right;\"><a href=\"https://www.mysql.com/\">www.mysql.com</a></p>"
+  },
+  {
+    "slug": "networking",
+    "name": "Networking",
+    "parent": "hardware",
+    "description": ""
+  },
+  {
+    "slug": "nginx",
+    "name": "NGINX",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "opencart",
+    "name": "OpenCart",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "openpanel",
+    "name": "OpenPanel",
+    "parent": "",
+    "description": "OpenPanel is a free, open-source Linux hosting control panel where every user gets an isolated Docker/Podman environment with their own webserver, PHP versions and databases.\r\n\r\nOpenPanel lets you manage domains, websites, email, backups and resource limits from a modern interface, with OpenAdmin for server administrators.\r\n<a href=\"https://openpanel.com/\">www.openpanel.com</a>"
+  },
+  {
+    "slug": "php",
+    "name": "PHP",
+    "parent": "",
+    "description": "PHP is a popular general-purpose scripting language that is especially suited to web development PHP originally stood for Personal Home Page, but it now stands for the recursive initialism PHP: Hypertext Preprocessor.\r\n<p style=\"text-align: right;\"><a href=\"https://www.php.net/\">www.php.net</a></p>"
+  },
+  {
+    "slug": "plesk",
+    "name": "Plesk",
+    "parent": "",
+    "description": "Plesk is a web based control panel that is increasingly becoming the preferred choice for web hosting companies.\r\n\r\nThe simple configuration in Plesk allows the web hosting provider to easily manage thousands of virtual hosts on a single server.\r\n<p style=\"text-align: right;\"><a href=\"https://plesk.com/\">www.plesk.com</a></p>"
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "parent": "db",
+    "description": "PostgreSQL (also known as Postgres) is a free and open-source relational database management system emphasizing extensibility and SQL compliance.\r\n<p style=\"text-align: right;\"><a href=\"https://www.postgresql.org/\">www.postgresql.org</a></p>"
+  },
+  {
+    "slug": "prestashop",
+    "name": "PrestaShop",
+    "parent": "",
+    "description": "PrestaShop is an Open Source e-commerce web application, committed to providing the best shopping cart experience for both merchants and customers.\r\n\r\nIt is written in PHP, is highly customizable, supports all the major payment services, is translated in many languages and localized for many countries, has a fully responsive design (both front and back-office), etc.\r\n<p style=\"text-align: right\"><a href=\"https://www.prestashop.com/\">www.prestashop.com</a></p>"
+  },
+  {
+    "slug": "py",
+    "name": "Python",
+    "parent": "",
+    "description": "Python is an interpreted, high-level, general-purpose programming language. It's often recommended to beginners as it emphasizes code readability with its notable use of significant whitespace. Its language constructs and object-oriented approach aim to help programmers write clear, logical code for small and large-scale projects.\r\n<p style=\"text-align: right;\"><a href=\"https://www.python.org/\">www.python.org</a></p>"
+  },
+  {
+    "slug": "seo",
+    "name": "SEO",
+    "parent": "",
+    "description": ""
+  },
+  {
+    "slug": "tomcat",
+    "name": "Tomcat",
+    "parent": "",
+    "description": "Apache Tomcat is a Web Server which I believe every Java Developer in the world has used at one point in time. Born out of the Apache Jakarta Project, Tomcat is an application server designed to execute Java servlets and render web pages that use Java Server page coding.\r\n\r\nAt the time of writing, Tomcat’s been used to power a wide range of applications and websites across the Internet.\r\n<p style=\"text-align: right;\"><a href=\"http://tomcat.apache.org/\">www.tomcat.apache.org</a></p>"
+  },
+  {
+    "slug": "virtualbox",
+    "name": "VirtualBox",
+    "parent": "",
+    "description": "Oracle VM VirtualBox is a free and open-source hosted hypervisor for x86 virtualization, developed by Oracle Corporation.\r\n\r\nVirtualBox may be installed on Windows, macOS, Linux, Solaris, and OpenSolaris. There are also ports to FreeBSD and Genode.\r\n<p style=\"text-align: right;\"><a href=\"https://www.virtualbox.org/\">www.virtualbox.org</a></p>"
+  },
+  {
+    "slug": "virtualizor",
+    "name": "Virtualizor",
+    "parent": "",
+    "description": "Virtualizor is a powerful web-based VPS Control Panel using which a user can deploy and manage VPS on servers with a single click. Virtualizor supports KVM, Xen, OpenVZ, Proxmox, Virtuozzo, LXC, etc with an inbuilt hourly billing system.\r\n<p style=\"text-align: right\"><a href=\"https://www.virtualizor.com/\">www.virtualizor.com</a></p>"
+  },
+  {
+    "slug": "vmware",
+    "name": "VMware",
+    "parent": "",
+    "description": "VMware ESXi (formerly ESX) is an enterprise-class, type-1 hypervisor developed by VMware for deploying and serving virtual computers. As a type-1 hypervisor, ESXi is not a software application that is installed on an operating system but instead, it includes and integrates vital OS components, such as a kernel.\r\n<p style=\"text-align: right;\"><a href=\"https://www.vmware.com/products/esxi-and-esx.html\">www.vmware.com</a></p>"
+  },
+  {
+    "slug": "win",
+    "name": "Windows",
+    "parent": "",
+    "description": "Microsoft Windows is a group of several proprietary graphical operating system families, all of which are developed and marketed by Microsoft.\r\n\r\n<span style=\"background-color: var(--body-bg-color); color: var(--text-color); font-family: var(--font-family); font-size: var(--font-size-sm); font-weight: var(--font-weight-normal);\">Active Microsoft Windows families include Windows NT and Windows IoT; these may encompass subfamilies, e.g. Windows Server or Windows Embedded Compact (Windows CE)..</span>\r\n<p style=\"text-align: right;\"><a href=\"https://www.microsoft.com/en-us/windows\">www.microsoft.com</a></p>"
+  },
+  {
+    "slug": "wp",
+    "name": "WordPress",
+    "parent": "",
+    "description": "WordPress is a free content management system (CMS) written in <a href=\"https://administrator.pejcic.rs/category/php\">PHP</a> and paired with a <a href=\"https://administrator.pejcic.rs/category/mysql\">MySQL</a> or MariaDB database. Currently, WordPress is used by more than 60 million websites.\r\n\r\n<p><strong>UPDATE</strong>: In January 2021 I started another blog <a href=\"https://wpxss.com\">wp✘SS</a> that is dedicated to troubleshooting most common WordPress problems, for more WordPress articles please head over to wpxss.com.</p>\r\n\r\n\r\n<p style=\"text-align: right\"><a href=\"https://wordpress.org\">www.wordpress.org</a></p>"
+  },
+  {
+    "slug": "hardware",
+    "name": "⚙️ Hardware",
+    "parent": "",
+    "description": ""
+  }
+]

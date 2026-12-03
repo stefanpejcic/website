@@ -1,0 +1,25 @@
+---
+title: "When the AWS EC2 instance was created"
+description: "Here is how to check when an EC2 instance was created: Option 1. Check the Volume attachment time Option 2. Using a Python script"
+date: "2022-08-25T09:20:00+00:00"
+updated: "2022-08-21T15:29:08+00:00"
+categories: ["linux", "aws"]
+image: "/blog/media/2022/08/image.png"
+---
+
+Here is how to check when an EC2 instance was created:
+
+### Option 1. Check the Volume attachment time
+
+![](/blog/media/2022/08/image.png)
+
+---
+
+### Option 2. Using a Python script
+
+```
+import boto3
+ec2 = boto3.resource('ec2', region_name='instance_region_name')
+volume = ec2.Volume('vol-id')
+print volume.create_time.strftime("%Y-%m-%d %H:%M:%S")
+```

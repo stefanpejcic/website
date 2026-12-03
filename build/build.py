@@ -1,0 +1,622 @@
+#!/usr/bin/env python3
+"""Build pejcic.rs: the site in site/ plus the blog from posts/ and pages/ (Markdown).
+
+usage: python3 build/build.py [OUT_DIR]        (default: _site)
+
+Front matter is one `key: <JSON value>` per line between `---` lines, e.g.
+    title: "Exim log files and exigrep"
+    date: "2021-08-29T13:36:11+00:00"
+    categories: ["cp", "linux"]
+The first category is the primary one; the file path under posts/ is the URL under /blog/.
+"""
+import datetime as dt
+import hashlib
+import html
+import json
+import math
+import os
+import re
+import shutil
+import sys
+from pathlib import Path
+from urllib.parse import quote
+
+import markdown
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / '_site'
+SITE = 'https://pejcic.rs'
+DST = SITE + '/blog'
+REPO_EDIT = 'https://github.com/stefanpejcic/website/edit/main/'
+PER_PAGE = 20
+TAGLINE = 'Linux, cPanel, OpenPanel and WordPress fixes from a sysadmin with more than a decade in web hosting.'
+NAME = 'Stefan Pejčić'
+
+PERSON = {
+    '@type': 'Person', '@id': SITE + '/#person', 'name': NAME, 'alternateName': 'Stefan Pejcic',
+    'url': SITE + '/', 'image': SITE + '/assets/stefanpejcic_cropped.jpg', 'jobTitle': 'System Administrator',
+    'description': 'Sysadmin and co-founder of OpenPanel with more than a decade in web hosting, Linux servers and WordPress.',
+    'email': 'mailto:stefan@pejcic.rs',
+    'address': {'@type': 'PostalAddress', 'addressLocality': 'Belgrade', 'addressCountry': 'RS'},
+    'worksFor': [{'@type': 'Organization', 'name': 'OpenPanel, LLC', 'url': 'https://openpanel.com/'},
+                 {'@type': 'Organization', 'name': 'NETOPS Group', 'url': 'https://netops.com/'}],
+    'knowsAbout': ['Linux server administration', 'Web hosting', 'cPanel & WHM', 'OpenPanel', 'WordPress',
+                   'MySQL and MariaDB', 'Exim and Postfix', 'Apache, Nginx and LiteSpeed', 'Docker and Podman',
+                   'Virtualization (VMware, Virtualizor, Proxmox)'],
+    'sameAs': ['https://github.com/stefanpejcic', 'https://www.linkedin.com/in/stefan-pejcic',
+               'https://www.instagram.com/stefanpejcic/', 'https://profiles.wordpress.org/stefanpejcic/'],
+}
+BLOG_LD = {'@type': 'Blog', '@id': DST + '/#blog', 'url': DST + '/', 'name': NAME + ' · Sysadmin Blog',
+           'description': TAGLINE, 'inLanguage': 'en', 'author': {'@id': SITE + '/#person'},
+           'publisher': {'@id': SITE + '/#person'}}
+
+EXT_ICON = ('<svg class="ext-icon" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 1024 1024" '
+            'fill="currentColor" aria-hidden="true"><path d="M768 256H353.6a32 32 0 1 1 0-64H800a32 32 0 0 1 32 32v448a32 32 0 0 1-64 0z"/>'
+            '<path d="M777.3 201.3a32 32 0 0 1 45.4 45.4l-544 544a32 32 0 0 1-45.4-45.4z"/></svg>')
+
+FOOT_LINKS = ('<a href="/blog/">Blog</a>'
+              '<a href="https://github.com/stefanpejcic" target="_blank" rel="me noopener">GitHub</a>'
+              '<a href="https://www.linkedin.com/in/stefan-pejcic" target="_blank" rel="me noopener">LinkedIn</a>'
+              '<a href="mailto:stefan@pejcic.rs">Email</a>'
+              '<a href="/blog/feed.xml">RSS</a>')
+
+
+def e(s):
+    return html.escape(str(s), quote=True)
+
+
+# ------------------------------------------------------------------ content
+
+def read_md(path):
+    text = path.read_text(encoding='utf-8')
+    meta = {}
+    if text.startswith('---\n'):
+        end = text.index('\n---\n', 4)
+        for line in text[4:end].splitlines():
+            if not line.strip():
+                continue
+            k, v = line.split(':', 1)
+            meta[k.strip()] = json.loads(v.strip())
+        text = text[end + 5:]
+    return meta, text
+
+
+MD = markdown.Markdown(extensions=['fenced_code', 'tables', 'sane_lists'], output_format='html')
+
+
+def slugify(s):
+    s = html.unescape(re.sub(r'<[^>]+>', '', s)).lower()
+    s = re.sub(r'[^\w\s-]', '', s, flags=re.U)
+    return re.sub(r'[\s_-]+', '-', s).strip('-') or 'section'
+
+
+def headings(body):
+    toc, used = [], set()
+
+    def rep(m):
+        lvl, attrs, inner = m.group(1), m.group(2), m.group(3)
+        text = html.unescape(re.sub(r'<[^>]+>', '', inner)).strip()
+        if not text:
+            return m.group(0)
+        idm = re.search(r'\bid="([^"]*)"', attrs)
+        if idm:
+            hid = idm.group(1)
+        else:
+            base = slugify(text)
+            hid, i = base, 2
+            while hid in used:
+                hid, i = f'{base}-{i}', i + 1
+            attrs += f' id="{e(hid)}"'
+        used.add(hid)
+        toc.append({'level': int(lvl), 'id': hid, 'text': text})
+        return f'<h{lvl}{attrs}>{inner}</h{lvl}>'
+
+    body = re.sub(r'<h([23])([^>]*)>(.*?)</h\1>', rep, body, flags=re.S)
+    return body, toc
+
+
+def fill_alt(body, title):
+    """Images without alt text get "<title> – screenshot N"."""
+    n = [0]
+
+    def rep(m):
+        n[0] += 1
+        tag = m.group(0)
+        if re.search(r'\balt=(["\'])\s*[^"\'\s]', tag):
+            return tag
+        alt = e(title + (f' – screenshot {n[0]}' if n[0] > 1 else ''))
+        tag = re.sub(r'\salt=(["\'])\s*\1', '', tag)
+        return re.sub(r'^<img\b', lambda _: f'<img alt="{alt}"', tag)
+
+    return re.sub(r'<img\b[^>]*>', rep, body)
+
+
+def lazy_images(body):
+    return re.sub(r'<img\b(?![^>]*\bloading=)', '<img loading="lazy" decoding="async"', body)
+
+
+def wrap_tables(body):
+    body = re.sub(r'<table\b', '<div class="table-wrap"><table', body)
+    return body.replace('</table>', '</table></div>')
+
+
+def external_links(body):
+    def rep(m):
+        attrs = re.sub(r'\s(target|rel)=(["\']).*?\2', '', ' ' + m.group(1))
+        return f'<a{attrs} target="_blank" rel="noopener">{m.group(4)}{EXT_ICON}<span class="sr-only"> (opens in a new tab)</span></a>'
+    return re.sub(r'<a\s([^>]*href=(["\'])(https?://(?!(?:www\.)?pejcic\.rs[/"\'])[^"\']+)\2[^>]*)>(.*?)</a>',
+                  rep, body, flags=re.S | re.I)
+
+
+def plain(body):
+    t = re.sub(r'<(pre|script|style|table)\b.*?</\1>', ' ', body, flags=re.S | re.I)
+    t = re.sub(r'<br\s*/?>|</(li|p|h[1-6]|div|td|th|tr|blockquote|figcaption)>', lambda m: m.group(0) + ' ', t)
+    t = html.unescape(re.sub(r'<[^>]+>', '', t))
+    t = re.sub(r'[-–—─━=_*#~]{3,}', ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def trim(t, n=155):
+    t = t.strip()
+    if len(t) <= n:
+        return t
+    cut = t[:n]
+    sp = cut.rfind(' ')
+    if sp > n * 0.6:
+        cut = cut[:sp]
+    return cut.rstrip(' ,;:-–—') + '…'
+
+
+def parse_date(s):
+    return dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+
+
+def url_path(rel):
+    """posts/db/mysql/x.md -> db/mysql/x ; percent-encoded for URLs."""
+    # lowercase hex like WordPress made them (that is what search engines indexed)
+    return '/'.join(re.sub(r'%[0-9A-F]{2}', lambda m: m.group(0).lower(), quote(p)) for p in rel.split('/'))
+
+
+# ------------------------------------------------------------------ load
+
+def load():
+    cats = json.loads((ROOT / 'data/categories.json').read_text())
+    cat_by = {c['slug']: c for c in cats}
+
+    def cat_path(slug):
+        parts, c = [], cat_by.get(slug)
+        while c:
+            parts.insert(0, c['slug'])
+            c = cat_by.get(c['parent'])
+        return '/'.join(parts)
+
+    for c in cats:
+        c['path'] = cat_path(c['slug'])
+        c['url'] = f"{DST}/category/{url_path(c['path'])}/"
+    tag_names = {t['slug']: t['name'] for t in json.loads((ROOT / 'data/tags.json').read_text())}
+    tag_slug = {v.lower(): k for k, v in tag_names.items()}
+
+    items = []
+    for folder, kind in (('posts', 'post'), ('pages', 'page')):
+        for f in sorted((ROOT / folder).rglob('*.md')):
+            meta, text = read_md(f)
+            rel = f.relative_to(ROOT / folder).with_suffix('').as_posix()
+            MD.reset()
+            body = MD.convert(text)
+            title = meta['title']
+            body, toc = headings(body)
+            body = wrap_tables(lazy_images(fill_alt(body, title)))
+            pub = parse_date(meta['date'])
+            upd = parse_date(meta['updated']) if meta.get('updated') else pub
+            cslugs = [s for s in meta.get('categories', []) if s in cat_by]
+            tags = []
+            for name in meta.get('tags', []):
+                slug = tag_slug.get(name.lower()) or slugify(name)
+                tags.append({'name': name, 'slug': slug, 'url': f'{DST}/tag/{quote(slug)}/'})
+            txt = plain(body)
+            items.append({
+                'kind': kind, 'rel': rel, 'src': f'{folder}/{rel}.md',
+                'url': f'{DST}/{url_path(rel)}/', 'title': title,
+                'seo': (meta.get('seo_title') or title) + ' · ' + NAME,
+                'desc': meta.get('description') or trim(txt) or title,
+                'body': body, 'toc': toc, 'words': len(txt.split()),
+                'pub': pub, 'upd': upd, 'cats': [cat_by[s] for s in cslugs],
+                'cat': cat_by[cslugs[0]] if cslugs else None, 'tags': tags,
+                'image': meta.get('image', ''),
+            })
+    items.sort(key=lambda i: i['pub'], reverse=True)
+    return items, cats, cat_by
+
+
+# ------------------------------------------------------------------ templates
+
+def rel_url(u):
+    return u[len(SITE):] if u.startswith(SITE) else u
+
+
+def jsonld(graph):
+    s = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, separators=(',', ':'))
+    return '<script type="application/ld+json">' + s.replace('</', '<\\/') + '</script>'
+
+
+def layout(a, v):
+    robots = a.get('robots') or 'index,follow,max-image-preview:large,max-snippet:-1'
+    img = a.get('image') or SITE + '/assets/og.jpg'
+    if img.startswith('/'):
+        img = SITE + img
+    nav = ''.join(
+        f'<a href="{h}" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base'
+        f'{" router-link-active" if h == "/blog/" else ""}">{l}</a>'
+        for h, l in (('/', 'Home'), ('/about', 'About'), ('/projects', 'Websites'), ('/blog/', 'Blog')))
+    links = ''
+    if a.get('prev'):
+        links += f'<link rel="prev" href="{e(a["prev"])}" />\n'
+    if a.get('next'):
+        links += f'<link rel="next" href="{e(a["next"])}" />\n'
+    og_title = a.get('og_title') or a['title']
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{e(a["title"])}</title>
+<meta name="description" content="{e(a["desc"])}" />
+<meta name="robots" content="{robots}" />
+<meta name="author" content="{NAME}" />
+<link rel="canonical" href="{e(a["url"])}" />
+{links}<link rel="alternate" type="application/rss+xml" title="{NAME} · Blog" href="{DST}/feed.xml" />
+<link rel="icon" href="/assets/favicon.ico" type="image/x-icon" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<meta name="theme-color" content="#111111" />
+<meta property="og:site_name" content="{NAME}" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="{a.get("og_type", "website")}" />
+<meta property="og:url" content="{e(a["url"])}" />
+<meta property="og:title" content="{e(og_title)}" />
+<meta property="og:description" content="{e(a["desc"])}" />
+<meta property="og:image" content="{e(img)}" />
+{a.get("head", "")}<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{e(og_title)}" />
+<meta name="twitter:description" content="{e(a["desc"])}" />
+<meta name="twitter:image" content="{e(img)}" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+<link rel="stylesheet" href="/assets/index.css" />
+<link rel="stylesheet" href="/assets/refresh.css?v={v["refresh"]}" />
+<link rel="stylesheet" href="/blog/assets/blog.css?v={v["blog"]}" />
+{a.get("jsonld", "")}
+</head>
+<body>
+<nav class="bottom-0 px-3 py-3 flex justify-between items-center border-b-[1px] border-border_sm fixed w-full bg-navbar_back backdrop-blur-sm sm:top-0 sm:bottom-auto sm:px-6 lg:py-4 z-nav">
+  <div class="h-[1px] top-0 absolute left-0 w-full bg-topbar lg:h-1"></div>
+  <a href="/" class="font-logo text-3xl font-normal select-none slg:font-semibold lg:text-4xl">Pejcic</a>
+  <div class="flex text-sm items-center gap-1 sm:gap-4">{nav}</div>
+</nav>
+<main class="blog-main">
+{a["body"]}
+</main>
+<footer class="site-footer">
+  <hr class="bg-squgily bg-repeat border-0 h-[6px] opacity-25" />
+  <div class="site-footer-row">
+    <p>© {dt.date.today().year} {NAME} · <span class="motto">SysAdmin by day, fighting crime by night</span></p>
+    <nav aria-label="Footer">{FOOT_LINKS}</nav>
+  </div>
+</footer>
+<script src="/blog/assets/blog.js?v={v["blog"]}" defer></script>
+</body>
+</html>
+'''
+
+
+def fmt_date(d):
+    return d.strftime('%b ') + str(d.day) + d.strftime(', %Y')
+
+
+def card(p):
+    cat = f' · <a href="{e(rel_url(p["cat"]["url"]))}">{e(p["cat"]["name"])}</a>' if p['cat'] else ''
+    return (f'<article class="post-card"><h2><a href="{e(rel_url(p["url"]))}">{e(p["title"])}</a></h2>'
+            f'<div class="meta"><time datetime="{p["pub"].isoformat()}">{fmt_date(p["pub"])}</time>{cat}</div>'
+            f'<p>{e(p["desc"])}</p></article>')
+
+
+def crumbs_html(items):
+    out = []
+    for i, (name, url) in enumerate(items):
+        out.append(f'<span>{e(name)}</span>' if i == len(items) - 1 else f'<a href="{e(rel_url(url))}">{e(name)}</a>')
+    return '<nav class="crumbs" aria-label="Breadcrumb">' + ' <span class="sep">/</span> '.join(out) + '</nav>'
+
+
+def crumbs_ld(items):
+    return {'@type': 'BreadcrumbList', '@id': items[-1][1] + '#breadcrumb',
+            'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u}
+                                for i, (n, u) in enumerate(items)]}
+
+
+def write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(data, encoding='utf-8')
+
+
+def out_file(url):
+    from urllib.parse import unquote
+    p = unquote(url[len(SITE):]).strip('/')
+    return OUT / p / 'index.html'
+
+
+def cat_ancestors(c, cat_by):
+    chain, p = [], cat_by.get(c['parent'])
+    while p:
+        chain.insert(0, p)
+        p = cat_by.get(p['parent'])
+    return chain
+
+
+def build_post(it, posts, cat_by, v):
+    is_post = it['kind'] == 'post'
+    cr = [('Home', SITE + '/'), ('Blog', DST + '/')]
+    if it['cat']:
+        cr += [(c['name'], c['url']) for c in cat_ancestors(it['cat'], cat_by)] + [(it['cat']['name'], it['cat']['url'])]
+    cr.append((it['title'], it['url']))
+    updated = (it['upd'] - it['pub']).total_seconds() > 86400
+    meta = '<div class="meta">By <a href="/about" rel="author">' + NAME + '</a>'
+    if is_post:
+        meta += f' · <time datetime="{it["pub"].isoformat()}">{fmt_date(it["pub"])}</time>'
+    if updated:
+        meta += f' · Updated <time datetime="{it["upd"].isoformat()}">{fmt_date(it["upd"])}</time>'
+    if is_post:
+        meta += f' · {max(1, round(it["words"] / 200))} min read'
+    meta += '</div>'
+    chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
+
+    toc = ''
+    if sum(1 for t in it['toc'] if t['level'] == 2) >= 3:
+        lis, prev = '', 2
+        for t in it['toc']:
+            cls = f'l{t["level"]}'
+            if t['level'] == 3 and prev == 2:
+                cls += ' step-in'
+            if t['level'] == 2 and prev == 3:
+                cls += ' step-out'
+            prev = t['level']
+            lis += f'<li class="{cls}"><a href="#{e(t["id"])}">{e(t["text"])}</a></li>'
+        toc = f'<div class="toc-wrap"><details class="toc" open><summary>On this page</summary><ol>{lis}</ol></details></div>'
+
+    related, nxt = '', ''
+    if is_post:
+        same = [p for p in posts if p is not it and it['cat'] and p['cat'] is it['cat']]
+        if same:
+            related = (f'<section class="related"><h2>More {e(it["cat"]["name"])} fixes</h2><ul>'
+                       + ''.join(f'<li><a href="{e(rel_url(p["url"]))}">{e(p["title"])}</a></li>' for p in same[:6])
+                       + f'</ul><p><a class="more" href="{e(rel_url(it["cat"]["url"]))}">All {e(it["cat"]["name"])} posts →</a></p></section>')
+        # next post for infinite loading: the next older one in the same category, else the next older overall
+        idx = posts.index(it)
+        older_same = [p for p in posts[idx + 1:] if it['cat'] and p['cat'] is it['cat']]
+        n = older_same[0] if older_same else (posts[idx + 1] if idx + 1 < len(posts) else None)
+        nxt = rel_url(n['url']) if n else ''
+
+    author = ('<aside class="author-box"><img src="/assets/stefanpejcic_cropped.jpg" alt="' + NAME + '" width="72" height="72" loading="lazy" />'
+              '<div><p class="name"><a href="/about" rel="author">' + NAME + '</a></p>'
+              '<p>Sysadmin and co-founder of <a href="https://openpanel.com/?utm_source=pejcic.rs" rel="noopener">OpenPanel</a>, with more than a decade in web hosting, Linux servers and WordPress. Everything here was solved on real production servers.</p>'
+              '<p class="links"><a href="/about">About</a> · <a href="https://github.com/stefanpejcic" rel="me noopener">GitHub</a> · <a href="https://www.linkedin.com/in/stefan-pejcic" rel="me noopener">LinkedIn</a> · <a href="mailto:stefan@pejcic.rs">Email</a></p></div></aside>')
+
+    attrs = f' data-url="{e(rel_url(it["url"]))}" data-title="{e(it["seo"])}"'
+    if is_post:
+        attrs += f' data-published="{it["pub"].isoformat()}" data-edit="{e(REPO_EDIT + quote(it["src"]))}"'
+        if nxt:
+            attrs += f' data-next="{e(nxt)}"'
+    body = (crumbs_html(cr) + f'<article class="post"{attrs}><header><h1>{e(it["title"])}</h1>{meta}'
+            + (f'<div class="tags">{chips}</div>' if chips else '') + '</header>'
+            + f'<div class="post-body">{toc}<div class="prose">{it["body"]}</div></div>{author}</article>{related}')
+
+    art = {'@type': 'TechArticle' if is_post else 'WebPage', '@id': it['url'] + '#article',
+           'headline': it['title'][:110], 'description': it['desc'], 'url': it['url'], 'mainEntityOfPage': it['url'],
+           'datePublished': it['pub'].isoformat(), 'dateModified': it['upd'].isoformat(),
+           'author': {'@id': SITE + '/#person'}, 'publisher': {'@id': SITE + '/#person'},
+           'image': SITE + it['image'] if it['image'] else SITE + '/assets/og.jpg', 'inLanguage': 'en',
+           'wordCount': it['words'], 'isPartOf': {'@id': DST + '/#blog'}, 'breadcrumb': {'@id': it['url'] + '#breadcrumb'}}
+    head = ''
+    if is_post:
+        if it['cat']:
+            art['articleSection'] = it['cat']['name']
+        if it['tags']:
+            art['keywords'] = ', '.join(t['name'] for t in it['tags'])
+        head = (f'<meta property="article:published_time" content="{it["pub"].isoformat()}" />\n'
+                f'<meta property="article:modified_time" content="{it["upd"].isoformat()}" />\n'
+                f'<meta property="article:author" content="{SITE}/about" />\n'
+                + (f'<meta property="article:section" content="{e(it["cat"]["name"])}" />\n' if it['cat'] else ''))
+    write(out_file(it['url']), layout({
+        'title': it['seo'], 'og_title': it['title'], 'desc': it['desc'], 'url': it['url'],
+        'og_type': 'article' if is_post else 'website', 'image': it['image'], 'head': head,
+        'jsonld': jsonld([art, crumbs_ld(cr), BLOG_LD, PERSON]), 'body': body}, v))
+
+
+def build_listing(a, lst, v):
+    pages = max(1, math.ceil(len(lst) / PER_PAGE))
+    for n in range(1, pages + 1):
+        url = a['base'] if n == 1 else f'{a["base"]}page/{n}/'
+        part = lst[(n - 1) * PER_PAGE:n * PER_PAGE]
+        h1 = e(a['h1']) + '<span class="text-link_text_hover">.</span>' + (f' <span class="page-no">page {n}</span>' if n > 1 else '')
+        pager = ''
+        if pages > 1:
+            u = lambda k: a['base'] if k == 1 else f'{a["base"]}page/{k}/'
+            pager = '<nav class="pager" aria-label="Pagination">'
+            if n > 1:
+                pager += f'<a rel="prev" href="{e(rel_url(u(n - 1)))}">← Newer</a>'
+            pager += f'<span>Page {n} of {pages}</span>'
+            if n < pages:
+                pager += f'<a rel="next" href="{e(rel_url(u(n + 1)))}">Older →</a>'
+            pager += '</nav>'
+        body = (crumbs_html(a['crumbs']) + f'<header class="list-head"><h1>{h1}</h1>{a.get("intro", "") if n == 1 else ""}</header>'
+                + a.get('extra', '') + '<div class="post-list" id="post-list">' + ''.join(card(p) for p in part) + '</div>' + pager)
+        page_ld = {'@type': 'CollectionPage', '@id': url, 'url': url, 'name': a['h1'], 'description': a['desc'],
+                   'isPartOf': {'@id': DST + '/#blog'}, 'inLanguage': 'en', 'breadcrumb': {'@id': a['crumbs'][-1][1] + '#breadcrumb'},
+                   'mainEntity': {'@type': 'ItemList', 'itemListElement': [
+                       {'@type': 'ListItem', 'position': (n - 1) * PER_PAGE + i + 1, 'url': p['url'], 'name': p['title']}
+                       for i, p in enumerate(part)]}}
+        write(out_file(url), layout({
+            'title': a['title'] + (f' · Page {n}' if n > 1 else ''), 'desc': a['desc'], 'url': url, 'robots': a.get('robots'),
+            'prev': (a['base'] if n == 2 else f'{a["base"]}page/{n - 1}/') if n > 1 else None,
+            'next': f'{a["base"]}page/{n + 1}/' if n < pages else None,
+            'jsonld': jsonld([page_ld, crumbs_ld(a['crumbs']), BLOG_LD, PERSON]), 'body': body}, v))
+
+
+def xml(s):
+    return html.escape(str(s), quote=True)
+
+
+def rfc822(d):
+    return d.astimezone(dt.timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')
+
+
+# ------------------------------------------------------------------ main
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    # the static site (home, about, projects) and its assets
+    shutil.copytree(ROOT / 'site', OUT)
+    for route in ('about', 'projects'):  # SPA routes need real files on GitHub Pages
+        write(OUT / route / 'index.html', (OUT / 'index.html').read_text(encoding='utf-8'))
+    shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
+    shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
+    v = {'blog': hashlib.md5((ROOT / 'build/assets/blog.css').read_bytes() + (ROOT / 'build/assets/blog.js').read_bytes()).hexdigest()[:8],
+         'refresh': hashlib.md5((ROOT / 'site/assets/refresh.css').read_bytes()).hexdigest()[:8]}
+
+    items, cats, cat_by = load()
+    posts = [i for i in items if i['kind'] == 'post']
+    for it in items:
+        build_post(it, posts, cat_by, v)
+
+    def in_cat(p, c):
+        for pc in p['cats']:
+            x = pc
+            while x:
+                if x is c:
+                    return True
+                x = cat_by.get(x['parent'])
+        return False
+
+    counts = {c['slug']: sum(1 for p in posts if in_cat(p, c)) for c in cats}
+    shown = sorted((c for c in cats if counts[c['slug']]), key=lambda c: -counts[c['slug']])
+    chips = ''.join(f'<a class="tag" href="{e(rel_url(c["url"]))}">{e(c["name"])} <small>{counts[c["slug"]]}</small></a>' for c in shown[:16])
+    build_listing({
+        'base': DST + '/', 'h1': 'Blog', 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
+        'desc': 'Practical fixes for Linux servers, cPanel/WHM, OpenPanel, WordPress, MySQL, Exim and web servers, from a sysadmin with more than a decade in web hosting.',
+        'intro': f'<p class="site-description">{e(TAGLINE)}</p>',
+        'extra': (f'<div class="search"><input type="search" id="blog-search" placeholder="Search {len(posts)} posts…" aria-label="Search posts" autocomplete="off" /></div>'
+                  f'<div class="tags cat-chips">{chips}</div>'),
+        'crumbs': [('Home', SITE + '/'), ('Blog', DST + '/')]}, posts, v)
+
+    for c in shown:
+        lst = [p for p in posts if in_cat(p, c)]
+        desc_html = markdown.markdown(c['description'], output_format='html') if '<p' not in c['description'] else c['description']
+        intro = f'<div class="term-desc">{external_links(desc_html)}</div>' if c['description'].strip() else ''
+        desc = trim(plain(desc_html)) if c['description'].strip() else f'{c["name"]} tutorials, fixes and troubleshooting notes from real production servers.'
+        cr = [('Home', SITE + '/'), ('Blog', DST + '/')] + [(x['name'], x['url']) for x in cat_ancestors(c, cat_by)] + [(c['name'], c['url'])]
+        build_listing({'base': c['url'], 'h1': c['name'], 'title': f'{c["name"]} tutorials and fixes · {NAME}',
+                       'desc': desc, 'intro': intro, 'crumbs': cr}, lst, v)
+
+    tags = {}
+    for p in posts:
+        for t in p['tags']:
+            tags.setdefault(t['slug'], {'name': t['name'], 'url': t['url'], 'posts': []})['posts'].append(p)
+    for t in tags.values():
+        build_listing({'base': t['url'], 'h1': '#' + t['name'], 'title': f'Posts tagged {t["name"]} · {NAME}',
+                       'desc': f'Posts about {t["name"]}: fixes and notes from a sysadmin with more than a decade in web hosting.',
+                       'robots': None if len(t['posts']) >= 3 else 'noindex,follow',
+                       'crumbs': [('Home', SITE + '/'), ('Blog', DST + '/'), ('#' + t['name'], t['url'])]}, t['posts'], v)
+
+    # GitHub Pages serves /404.html for every missing path
+    write(OUT / '404.html', layout({
+        'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow',
+        'body': '<header class="list-head"><h1>404<span class="text-link_text_hover">.</span></h1><p>That page is not here. Try the search on the <a href="/blog/">blog home</a>.</p></header>'}, v))
+
+    write(OUT / 'blog/search.json', json.dumps(
+        [{'t': p['title'], 'u': rel_url(p['url']), 'd': p['desc'], 'c': p['cat']['name'] if p['cat'] else '',
+          'k': ' '.join(t['name'] for t in p['tags'])} for p in posts], ensure_ascii=False, separators=(',', ':')))
+
+    now = dt.datetime.now(dt.timezone.utc)
+    rss = ['<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+           'xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>',
+           f'<title>{NAME} · Sysadmin Blog</title><link>{DST}/</link>',
+           f'<atom:link href="{DST}/feed.xml" rel="self" type="application/rss+xml" />',
+           f'<description>{xml(TAGLINE)}</description><language>en</language><lastBuildDate>{rfc822(now)}</lastBuildDate>']
+    for p in posts[:30]:
+        rss.append(f'<item><title>{xml(p["title"])}</title><link>{xml(p["url"])}</link><guid isPermaLink="true">{xml(p["url"])}</guid>'
+                   f'<pubDate>{rfc822(p["pub"])}</pubDate><dc:creator>{NAME}</dc:creator>'
+                   + (f'<category>{xml(p["cat"]["name"])}</category>' if p['cat'] else '')
+                   + f'<description>{xml(p["desc"])}</description><content:encoded><![CDATA['
+                   + p['body'].replace(']]>', ']]]]><![CDATA[>').replace('src="/', f'src="{SITE}/').replace('href="/', f'href="{SITE}/')
+                   + ']]></content:encoded></item>')
+    write(OUT / 'blog/feed.xml', ''.join(rss) + '</channel></rss>')
+
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+          f'<url><loc>{DST}/</loc><lastmod>{posts[0]["upd"].isoformat()}</lastmod></url>']
+    sm += [f'<url><loc>{xml(i["url"])}</loc><lastmod>{i["upd"].isoformat()}</lastmod></url>' for i in items]
+    sm += [f'<url><loc>{xml(c["url"])}</loc></url>' for c in shown]
+    sm += [f'<url><loc>{xml(t["url"])}</loc></url>' for t in tags.values() if len(t['posts']) >= 3]
+    write(OUT / 'blog/sitemap.xml', ''.join(sm) + '</urlset>')
+    write(OUT / 'sitemap-pages.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          + ''.join(f'<url><loc>{SITE}{p}</loc></url>' for p in ('/', '/about', '/projects')) + '</urlset>')
+    write(OUT / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          f'<sitemap><loc>{SITE}/sitemap-pages.xml</loc></sitemap><sitemap><loc>{DST}/sitemap.xml</loc><lastmod>{now.isoformat()}</lastmod></sitemap></sitemapindex>')
+    write(OUT / 'robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+
+    # llms.txt: full post index under /blog, overview at the root
+    def md_link(t):
+        return t.replace('[', '(').replace(']', ')')
+    by_cat = {}
+    for p in posts:
+        by_cat.setdefault(p['cat']['name'] if p['cat'] else 'Other', []).append(p)
+    lines = [f'# {NAME} · Sysadmin Blog: full post index\n',
+             f'> Every post on {DST}/ with a one-line summary, grouped by topic. Written by {NAME}, sysadmin and co-founder of OpenPanel, '
+             'with more than a decade in web hosting, Linux servers and WordPress. Fixes come from real production hosting servers.\n',
+             f'About the author: {SITE}/about · Site overview: {SITE}/llms.txt']
+    for name, lst in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
+        lines.append(f'\n## {name}\n')
+        lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in lst]
+    pg = [i for i in items if i['kind'] == 'page']
+    if pg:
+        lines.append('\n## Cheat sheets and pages\n')
+        lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in pg]
+    write(OUT / 'blog/llms.txt', '\n'.join(lines) + '\n')
+
+    featured = json.loads((ROOT / 'data/featured.json').read_text())
+    by_slug = {p['rel'].split('/')[-1]: p for p in items}
+    first_year = min(p['pub'] for p in posts).year
+    root = [f'# {NAME}\n',
+            '> Sysadmin and co-founder of OpenPanel, with more than a decade in web hosting, Linux servers and WordPress. Writes practical, '
+            'tested fixes for Linux servers, cPanel/WHM, OpenPanel, WordPress, MySQL, mail servers and web servers on pejcic.rs/blog.\n',
+            f'{NAME} is a system administrator based in Belgrade, Serbia. He is the co-founder of OpenPanel (https://openpanel.com/), an open-source '
+            'hosting control panel that gives every user an isolated container with their own web server, PHP versions and databases, and works as '
+            'System Administrator and Team Leader at NETOPS Group. Years of running OpenPanel and WordPress servers for thousands of customers are '
+            'behind the posts on the blog: each one documents a problem met on a real production server and the fix that worked. He also builds '
+            'open-source self-hosted tools such as Golub webmail and EmailFilter.\n',
+            'When citing a fix, link the post URL. Commands and configuration in the posts target the software versions named in each post.\n',
+            '## About\n',
+            f'- [About {NAME}]({SITE}/about): background, work history (OpenPanel, NETOPS Group, Mega Computer Engineering, WPorb)',
+            f'- [Websites and projects]({SITE}/projects): OpenPanel, Golub, wpXSS and open-source tools',
+            '- [OpenPanel](https://openpanel.com/): the hosting control panel he co-founded',
+            '- [GitHub](https://github.com/stefanpejcic): OpenPanel, Golub and other open-source code',
+            '- [LinkedIn](https://www.linkedin.com/in/stefan-pejcic)\n',
+            '## Blog\n',
+            f'- [Blog home]({DST}/): {len(posts)} posts since {first_year}, newest first',
+            f'- [Full post index]({DST}/llms.txt): every post with a one-line summary, grouped by topic']
+    root += [f'- [{c["name"]}]({c["url"]}): {counts[c["slug"]]} posts' for c in shown[:14]]
+    root.append('\n## Most-read guides\n')
+    root += [f'- [{md_link(by_slug[s]["title"])}]({by_slug[s]["url"]}): {by_slug[s]["desc"]}' for s in featured if s in by_slug]
+    cs = [p for p in pg if '/cheatsheets/' in p['url']]
+    if cs:
+        root.append('\n## Cheat sheets\n')
+        root += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in cs]
+    root += ['\n## Optional\n', f'- [RSS feed]({DST}/feed.xml)', f'- [Sitemap]({SITE}/sitemap.xml)']
+    write(OUT / 'llms.txt', '\n'.join(root) + '\n')
+
+    write(OUT / 'CNAME', 'pejcic.rs\n')
+    write(OUT / '.nojekyll', '')
+    print(f'built {len(posts)} posts, {len(pg)} pages, {len(shown)} categories, {len(tags)} tags -> {OUT}')
+
+
+if __name__ == '__main__':
+    main()
