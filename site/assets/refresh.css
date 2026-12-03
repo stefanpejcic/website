@@ -76,3 +76,15 @@ main p { line-height: 1.75; }
 .home-main { padding-bottom: 0 !important; margin-bottom: 1.5rem !important; }
 .home-main > section { margin-bottom: 0 !important; }
 .block { display: block; }
+
+/* Websites: the row is pinned while scrolling down moves the cards sideways (see pejcicSites) */
+.sites { position: relative; }
+.sites-sticky { position: sticky; top: 1rem; overflow: hidden; }
+.sites-track { display: flex; gap: 2rem; width: max-content; will-change: transform; }
+.sites-track > article { flex: 0 0 auto; width: min(82vw, 820px); align-items: stretch !important; gap: 1.5rem !important; }
+.sites-track > article > div { width: 100% !important; }
+/* reduced motion: a plain horizontal scroller instead */
+@media (prefers-reduced-motion: reduce) {
+  .sites-sticky { position: static; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .sites-track > article { scroll-snap-align: start; }
+}

@@ -189,8 +189,10 @@
 
             <hr class="bg-squgily bg-repeat border-0 h-[6px] opacity-25" />
 
-            <!-- Websites -->
-            <div class="flex flex-col items-center justify-center gap-28">
+            <!-- Websites: scrolling down moves the cards sideways (sticky row, translateX from scroll progress) -->
+            <div class="sites" x-data x-init="pejcicSites($el)">
+              <div class="sites-sticky">
+            <div class="sites-track" aria-label="Websites">
               <article class="flex flex-col items-center gap-12">
                 <a href="https://openpanel.com/?utm_src=pejcic.rs" target="_blank" rel="noopener" aria-label="Open OpenPanel in a new tab" class="block w-full">
                   <img src="/assets/img/openpanel.webp" srcset="/assets/img/openpanel-960.webp 960w, /assets/img/openpanel.webp 1920w" sizes="(min-width: 1024px) 820px, 90vw" width="1920" height="1080" alt="OpenPanel" loading="lazy" class="rounded-lg w-full" />
@@ -255,6 +257,8 @@
                   <div class="tags"><span class="tag">WordPress</span><span class="tag">WooCommerce</span></div>
                 </div>
               </article>
+            </div>
+              </div>
             </div>
 
             <hr class="bg-squgily bg-repeat border-0 h-[6px] opacity-25" />
@@ -368,5 +372,36 @@
       });
     </script>
 
-  </body>
+  <script>
+// Websites: while the row is pinned, vertical scroll moves the cards horizontally.
+function pejcicSites(wrap) {
+  const sticky = wrap.querySelector('.sites-sticky'), track = wrap.querySelector('.sites-track');
+  const mq = matchMedia('(prefers-reduced-motion: reduce)');
+  let raf = 0;
+  function update() {
+    raf = 0;
+    if (!wrap.offsetParent || mq.matches) { wrap.style.height = sticky.style.width = sticky.style.marginLeft = track.style.paddingLeft = track.style.paddingRight = track.style.transform = ''; return; }
+    // the row spans the whole window; the first card starts at the text column, the last one ends there
+    const cw = document.documentElement.clientWidth, left = wrap.getBoundingClientRect().left;
+    sticky.style.width = cw + 'px';
+    sticky.style.marginLeft = (-left) + 'px';
+    track.style.paddingLeft = track.style.paddingRight = left + 'px';
+    const h = sticky.offsetHeight, max = Math.max(0, track.scrollWidth - cw);
+    const top = Math.max(16, (innerHeight - h) / 2);
+    sticky.style.top = top + 'px';
+    const want = (h + max) + 'px';
+    if (wrap.style.height !== want) wrap.style.height = want;
+    const p = Math.min(Math.max(top - wrap.getBoundingClientRect().top, 0), max);
+    track.style.transform = 'translate3d(' + (-p) + 'px,0,0)';
+  }
+  const queue = () => { if (!raf) raf = requestAnimationFrame(update); };
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+  mq.addEventListener('change', queue);
+  new ResizeObserver(queue).observe(track);
+  wrap.querySelectorAll('img').forEach(i => i.addEventListener('load', queue));
+  queue();
+}
+</script>
+</body>
 </html>

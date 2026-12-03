@@ -606,6 +606,7 @@ def main():
     # Home, About and Websites are one Alpine page. Each route gets its own file (GitHub Pages has no
     # rewrites) with its own title, description, canonical URL and Open Graph card.
     spa = (OUT / 'index.html').read_text(encoding='utf-8')
+    spa = re.sub(r'refresh\.css\?v=[0-9a-f]+', f'refresh.css?v={v["refresh"]}', spa)
     # the search palette (/ or Ctrl+K) works on these pages too
     spa = spa.replace('</body>', f'<script src="/blog/assets/palette.js?v={v["blog"]}" defer></script>\n</body>', 1)
     routes = {
