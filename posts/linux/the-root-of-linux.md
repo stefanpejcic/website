@@ -1,7 +1,7 @@
 ---
 title: "The root of Linux"
 description: "Linux Linux is a collective name for a class of Unix computer operating systems. The name of the kernel of the Linux operating system is also “Linux”. The…"
-date: "2007-02-14T19:05:00+00:00"
+date: "2022-08-12T10:01:09+00:00"
 updated: "2022-08-12T10:01:09+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

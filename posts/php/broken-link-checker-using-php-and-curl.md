@@ -1,7 +1,7 @@
 ---
 title: "Broken 🔗 Link Checker Using PHP and cURL"
 description: "Whether operating a commercial site, a directory, or a personal site, it is important to ensure you do not have ‘dead’ links on your website. Broken…"
-date: "2014-09-18T19:38:00+00:00"
+date: "2021-03-06T08:07:14+00:00"
 updated: "2021-03-06T08:07:14+00:00"
 categories: ["php"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"

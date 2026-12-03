@@ -1,7 +1,7 @@
 ---
 title: "Find out what your database server is executing this very second"
 description: "Here is a SQL stored procedure (sp_Now) that determines what processes are currently executing and consuming resources on a database server. It’s helpful…"
-date: "2011-10-31T15:26:00+00:00"
+date: "2021-02-13T15:32:22+00:00"
 updated: "2021-02-13T15:32:22+00:00"
 categories: ["db", "mysql"]
 image: "/blog/media/2021/02/sqljpg.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "View 4.5, Windows XP virtual desktop and Active Directory 2008 error"
 description: "If you are deploying VMware View 4.5 in an Active Directory 2008 environment (including 2008 R2 Forest and Domain functional levels), you may encounter an…"
-date: "2011-09-23T09:18:00+00:00"
+date: "2021-02-14T09:20:33+00:00"
 updated: "2021-02-14T09:20:33+00:00"
 categories: ["vmware"]
 image: "/blog/media/2020/08/import-vmware-1.jpg"

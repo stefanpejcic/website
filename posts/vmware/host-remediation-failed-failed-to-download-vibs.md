@@ -1,7 +1,7 @@
 ---
 title: "Host Remediation Failed – Failed to download vibs"
 description: "If you have recently set-up a new vSphere environment with vCenter Server, you may encounter an error stating that Remediation Failed because a host…"
-date: "2011-02-14T09:15:00+00:00"
+date: "2021-02-14T09:18:31+00:00"
 updated: "2021-02-14T09:18:31+00:00"
 categories: ["vmware"]
 image: "/blog/media/2020/08/import-vmware-1.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "How to install Oracle Database on SuSE Linux10"
 description: "How to install Oracle database on SuSE Linux10? Let me explain these steps, step by step. System Requirements: Memory: 1G recommended Swap partition: set…"
-date: "2011-10-02T19:12:00+00:00"
+date: "2021-02-14T19:17:12+00:00"
 updated: "2021-02-14T19:17:12+00:00"
 categories: ["linux", "db"]
 image: "/blog/media/2020/11/linux.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Forking with PHP from the command line 👨‍💻"
 description: "Forking new processes is an extremely handy function in programming that allows you to run tasks in parallel to one another, from a single invocation of a…"
-date: "2014-01-18T19:31:00+00:00"
+date: "2021-03-06T08:09:51+00:00"
 updated: "2021-03-06T08:09:51+00:00"
 categories: ["php"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"

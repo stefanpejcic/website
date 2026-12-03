@@ -1,7 +1,7 @@
 ---
 title: "cPanel tailwatchd Failed"
 description: "An email from a cPanel server with the “tailwatchd failed” warning message indicates that either the cpanel service is offline/down OR the cpanel service…"
-date: "2012-01-05T06:08:00+00:00"
+date: "2021-02-13T06:10:05+00:00"
 updated: "2021-02-13T06:10:05+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"

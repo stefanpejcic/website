@@ -1,7 +1,7 @@
 ---
 title: "Application of Super Privilege Control in Linux Operating System"
 description: "In the Linux operating system, root has the highest authority and is also known as the owner of super authority. Operations that ordinary users cannot…"
-date: "2011-09-04T19:29:00+00:00"
+date: "2021-02-14T19:55:52+00:00"
 updated: "2021-02-14T19:55:52+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

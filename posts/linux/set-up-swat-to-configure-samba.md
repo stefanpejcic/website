@@ -1,7 +1,7 @@
 ---
 title: "Set up SWAT to configure Samba"
 description: "Here’s my swat file: By commenting out disable = yes, you allow xinetd to start SWAT. Notice that I allow access to SWAT only from the machine that SWAT…"
-date: "2004-01-27T10:09:00+00:00"
+date: "2021-01-27T10:11:32+00:00"
 updated: "2021-01-27T10:11:32+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Make an 💿 ISO image"
 description: "To make an ISO from your CD/DVD, place the media in your drive but do not mount it. If it automounts, unmount it. To make an ISO from files on your hard…"
-date: "2002-02-13T09:31:00+00:00"
+date: "2021-01-27T09:34:10+00:00"
 updated: "2021-01-27T09:34:10+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

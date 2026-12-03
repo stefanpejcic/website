@@ -1,7 +1,7 @@
 ---
 title: "Installing vs. Upgrading RPM"
 description: "What’s the difference between installing and upgrading an RPM? And what happens if you upgrade even though you haven’t installed first? If you install an…"
-date: "2004-10-17T09:43:00+00:00"
+date: "2021-01-27T09:44:39+00:00"
 updated: "2021-01-27T09:44:39+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

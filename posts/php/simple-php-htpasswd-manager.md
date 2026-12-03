@@ -1,7 +1,7 @@
 ---
 title: "Simple PHP .htpasswd 🔑 Manager"
 description: "Sometimes simplicity is also convenient, and in the case of authentication on the most popular web server, Apache, .htpasswd fits the bill You may opt for…"
-date: "2014-01-18T19:44:00+00:00"
+date: "2021-03-06T08:10:11+00:00"
 updated: "2021-03-06T08:10:11+00:00"
 categories: ["php", "db", "mysql"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"

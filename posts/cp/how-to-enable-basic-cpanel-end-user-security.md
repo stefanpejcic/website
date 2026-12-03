@@ -1,7 +1,7 @@
 ---
 title: "How to Enable Basic cPanel End-User Security"
 description: "The following tips will help you increase your server’s security for end users, for both cPanel and FTP."
-date: "2014-08-13T06:26:00+00:00"
+date: "2022-08-12T10:37:59+00:00"
 updated: "2022-08-12T10:37:59+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/08/image-32.png"

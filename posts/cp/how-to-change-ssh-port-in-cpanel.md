@@ -1,7 +1,7 @@
 ---
 title: "How to Change SSH port 🔢 in cPanel"
 description: "In order to change the SSH port and protocol, you will have to edit sshd_config file, uncomment the port lien and add new port number."
-date: "2009-08-04T06:31:00+00:00"
+date: "2022-08-12T09:42:32+00:00"
 updated: "2022-08-12T09:42:32+00:00"
 categories: ["cp"]
 tags: ["Networking", "SSH"]

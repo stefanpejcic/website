@@ -1,7 +1,7 @@
 ---
 title: "How to monitor and 🔄 auto restart cron service in cPanel"
 description: "cPanel/WHM do not provide an option to include the ‘crond’ service under the monitoring daemon, so following are the steps you can follow to achieve it"
-date: "2014-02-23T06:16:00+00:00"
+date: "2022-08-12T10:44:34+00:00"
 updated: "2022-08-12T10:44:34+00:00"
 categories: ["cp"]
 tags: ["Cron jobs"]

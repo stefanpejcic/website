@@ -1,7 +1,7 @@
 ---
 title: "Linux: Run level and restart"
 description: "Learn to shut down or restart your Linux system, warn users that the system is shutting down, and switch to a somewhat restrictive run level. This process…"
-date: "2010-08-11T19:10:00+00:00"
+date: "2021-02-14T19:12:15+00:00"
 updated: "2021-02-14T19:12:15+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

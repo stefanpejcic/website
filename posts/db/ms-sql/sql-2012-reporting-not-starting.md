@@ -1,7 +1,7 @@
 ---
 title: "⚠️ SQL 2012 Reporting not starting"
 description: "Error Message: Microsoft.Reporting.WinForms.ReportServerException: The Report Server Windows service ‘ReportServer$SCE’ is not running. The service must…"
-date: "2014-05-30T18:51:00+00:00"
+date: "2021-03-06T08:08:12+00:00"
 updated: "2021-03-06T08:08:12+00:00"
 categories: ["ms-sql", "db"]
 image: "/blog/media/2021/02/sqljpg.jpg"

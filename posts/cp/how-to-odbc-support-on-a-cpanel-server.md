@@ -1,7 +1,7 @@
 ---
 title: "How to ODBC support on a cPanel server"
 description: "You first have to install the devel packages for unixodbc, then add a line in rawopts file and rebuild Apache+PHP. 1. Install the UnixODBC devel packages…"
-date: "2011-02-13T06:19:00+00:00"
+date: "2021-02-13T06:21:27+00:00"
 updated: "2021-02-13T06:21:27+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"

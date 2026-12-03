@@ -1,7 +1,7 @@
 ---
 title: "A quick guide to Linux Permissions 🚫"
 description: "After typing ls -l, you’ll get a list of all files & directories, along with other information, including permissions associated with those files &…"
-date: "2004-01-27T09:53:00+00:00"
+date: "2021-03-06T08:18:58+00:00"
 updated: "2021-03-06T08:18:58+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

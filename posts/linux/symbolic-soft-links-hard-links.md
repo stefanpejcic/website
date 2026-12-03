@@ -1,7 +1,7 @@
 ---
 title: "Symbolic/soft links & hard 🔗 links"
 description: "Soft links Pointers to programs, files, or directories located elsewhere (just like Windows shortcuts) If the original program, file, or directory is…"
-date: "2005-01-29T09:52:00+00:00"
+date: "2021-03-06T08:18:04+00:00"
 updated: "2021-03-06T08:18:04+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

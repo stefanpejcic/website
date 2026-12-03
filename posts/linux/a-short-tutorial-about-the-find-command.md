@@ -1,7 +1,7 @@
 ---
 title: "A short tutorial about the 🔍 find command"
 description: "I recently wrote a letter to my congressperson. I don’t remember the name of the file, but I created it less than 7 days ago, it was smaller than 100k…"
-date: "2002-04-11T09:57:00+00:00"
+date: "2021-03-06T08:20:13+00:00"
 updated: "2021-03-06T08:20:13+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

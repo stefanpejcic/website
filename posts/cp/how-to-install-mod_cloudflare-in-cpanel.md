@@ -1,7 +1,7 @@
 ---
 title: "How to Install mod_cloudflare in cPanel"
 description: "When using Cloudflare, all the hits to your web server will come from a Cloudflare IP address. So in order to retrieve the actual IP address from the visitor…"
-date: "2010-02-13T06:28:00+00:00"
+date: "2022-08-12T09:35:45+00:00"
 updated: "2022-08-12T09:35:45+00:00"
 categories: ["cp"]
 tags: ["Apache", "Cloudflare"]

@@ -1,7 +1,7 @@
 ---
 title: "A Simple PHP/XML Sitemap Generator"
 description: "XML Sitemaps are a useful method for search engines to quickly pick up new content they would otherwise have to find via hyperlinks on the web. Sitemaps…"
-date: "2014-08-08T19:41:00+00:00"
+date: "2021-01-18T19:44:04+00:00"
 updated: "2021-01-18T19:44:04+00:00"
 categories: ["php"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"

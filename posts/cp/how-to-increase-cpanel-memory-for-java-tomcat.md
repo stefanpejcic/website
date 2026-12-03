@@ -1,7 +1,7 @@
 ---
 title: "How to Increase cPanel Memory for Java TomCat"
 description: "In order to increase the memory limit for Java, perform the following steps, create a new file: /var/cpanel/tomcat.options"
-date: "2011-07-15T06:21:00+00:00"
+date: "2022-08-12T10:09:19+00:00"
 updated: "2022-08-12T10:09:19+00:00"
 categories: ["cp"]
 tags: ["Tomcat"]

@@ -1,7 +1,7 @@
 ---
 title: "Find files 🔍 using the locate command"
 description: "locate = find data files, programs, directories, & objects matching your search. For example: Since you usually receive quite a long list when running…"
-date: "2003-01-27T09:56:00+00:00"
+date: "2021-03-06T08:19:56+00:00"
 updated: "2021-03-06T08:19:56+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

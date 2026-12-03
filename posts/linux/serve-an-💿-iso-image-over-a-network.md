@@ -1,7 +1,7 @@
 ---
 title: "Serve an 💿 ISO image over a network"
 description: "Let’s say you want to serve an ISO image of Red Hat 7.3 over a network so that others can mount and use it. To accomplish this goal, do the following: Now…"
-date: "2002-01-27T09:34:00+00:00"
+date: "2021-01-27T09:36:59+00:00"
 updated: "2021-01-27T09:36:59+00:00"
 categories: ["linux", "kali"]
 tags: ["CentOS", "Networking"]

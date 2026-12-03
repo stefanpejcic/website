@@ -1,7 +1,7 @@
 ---
 title: "Sample postwwwacct.dir scripts"
 description: "This directory contains some sample scripts that can be dropped into /etc/postwwwacct.dir. Note that you need to be root to set up this stuff, which means…"
-date: "2007-09-12T20:10:00+00:00"
+date: "2021-02-12T20:16:23+00:00"
 updated: "2021-02-12T20:16:23+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"

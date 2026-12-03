@@ -1,7 +1,7 @@
 ---
 title: "✔️ Spell check documents in Linux using ispell"
 description: "You should really only run this command on text documents, not binary (Word, StarOffice, etc.) documents. At the command line, enter: The following screen…"
-date: "2004-12-06T10:03:00+00:00"
+date: "2022-08-12T09:24:07+00:00"
 updated: "2022-08-12T09:24:07+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/08/image-14.png"

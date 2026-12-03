@@ -1,7 +1,7 @@
 ---
 title: "Simple PHP & MySQL Pagination"
 description: "When looking at MySQL output, it is sometimes more convenient to split up the number of records returned into separate pages and include hyperlinks to…"
-date: "2014-05-01T19:34:00+00:00"
+date: "2021-01-18T19:37:44+00:00"
 updated: "2021-01-18T19:37:44+00:00"
 categories: ["php", "mysql"]
 tags: ["MySQL"]

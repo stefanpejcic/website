@@ -1,7 +1,7 @@
 ---
 title: "Memory information"
 description: "Run at the command line: cat /proc/meminfo = memory usage information free = how much memory is currently unused"
-date: "2005-01-27T09:51:00+00:00"
+date: "2022-08-12T09:18:06+00:00"
 updated: "2022-08-12T09:18:06+00:00"
 categories: ["linux", "kali"]
 image: "/blog/media/2020/11/linux.jpg"

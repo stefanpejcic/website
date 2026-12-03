@@ -1,7 +1,7 @@
 ---
 title: "Convert spaces to underscores using a script"
 description: "I had several files that had spaces in their names and I wanted to convert those spaces to underscores. Here’s how I did it. If you don’t have one…"
-date: "2006-01-27T10:00:00+00:00"
+date: "2021-01-27T10:03:30+00:00"
 updated: "2021-01-27T10:03:30+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

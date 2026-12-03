@@ -1,7 +1,7 @@
 ---
 title: "Connect to an atomic clock and set the time 🕒"
 description: "Insert this line at the end of /etc/rc.d/rc.local: You can use any Network Time Protocol (NTP) server. For a full list, try…"
-date: "2003-01-27T09:38:00+00:00"
+date: "2021-01-27T09:41:06+00:00"
 updated: "2021-01-27T09:41:06+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

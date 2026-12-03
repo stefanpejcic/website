@@ -1,7 +1,7 @@
 ---
 title: "🔍 Search text files for a particular word or phrase"
 description: "grep can search one or many files for a word or phrase. To search one file for the phrase “Libby the dog”, try this: Note that you use quotation marks…"
-date: "2010-01-27T10:04:00+00:00"
+date: "2021-03-06T08:16:08+00:00"
 updated: "2021-03-06T08:16:08+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"

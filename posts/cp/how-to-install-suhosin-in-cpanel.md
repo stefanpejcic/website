@@ -1,7 +1,7 @@
 ---
 title: "How to Install Suhosin in cPanel"
 description: "Suhosin is an advanced protection system for PHP installations. It was designed to protect servers and users from known and unknown flaws in PHP…"
-date: "2011-09-26T06:33:00+00:00"
+date: "2021-02-13T06:35:57+00:00"
 updated: "2021-02-13T06:35:57+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"

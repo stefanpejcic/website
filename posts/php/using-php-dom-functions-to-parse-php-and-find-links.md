@@ -1,7 +1,7 @@
 ---
 title: "Using PHP DOM Functions to Parse PHP and Find Links"
 description: "When developing websites, there are a million and one reasons that you will find yourself needing to parse some HTML to find snippets of information. On…"
-date: "2014-08-05T19:40:00+00:00"
+date: "2021-01-18T19:41:49+00:00"
 updated: "2021-01-18T19:41:49+00:00"
 categories: ["php"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
