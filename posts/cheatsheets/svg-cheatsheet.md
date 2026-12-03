@@ -352,4 +352,4 @@ We need your help!
 
 Help us keep the SVG CheatSheet up-to-date and enrich it by sharing the useful SVG examples that you have with other coders.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

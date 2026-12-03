@@ -29,7 +29,7 @@ mkdir /etc/letsencrypt/live/
 
 ```
 acme.sh --upgrade
-acme.sh --register-account -m stefan@administrator.pejcic.rs
+acme.sh --register-account -m stefan@example.com
 ```
 
 **Step 4.** Run the following command to generate SSL, but make sure to change the following first:

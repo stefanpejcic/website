@@ -438,4 +438,4 @@ We need your help!
 
 Help us keep the Adobe ColdFusion CheatSheet up-to-date and enrich it by sharing the CF snippets that you know with other programmers.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

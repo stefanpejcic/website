@@ -29,7 +29,7 @@ On the new cPanel server navigate to Email accounts and create all the email acc
 
 **Step 2.** Download emails from the old server
 
-In cPanel emails are stored for each account under mail/DOMAIN/EMAILACCOUNT, for example, emails for account info@administrator.pejcic.rs are stored under mail/administrator.pejcic.rs/info
+In cPanel emails are stored for each account under mail/DOMAIN/EMAILACCOUNT, for example, emails for account info@example.com are stored under mail/example.com/info
 
 To copy those emails, simply open this folder from cPanel File Manager and create an archive from both the **cur** and **new** folders.
 

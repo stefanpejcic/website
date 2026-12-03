@@ -488,7 +488,7 @@ The [curl utility](/blog/php/http-fetching-in-php-without-curl/) acts like a t
 A good start is to use the curl command with the -I flag to view just the Web page’s header and HTTP status code. By not using the -I command you will see all the Web page’s HTML code displayed on the screen. Either method can provide a good idea of your server’s performance.
 
 ```
-[root@ bigboy tmp]# curl -I www.administrator.pejcic.rs
+[root@ bigboy tmp]# curl -I www.example.com
 
 HTTP/1.1 200 OK
 
@@ -516,15 +516,15 @@ You can use wget to recursively download a Web site’s Web pages, including t
 By not using recursion, and activating the timestamping feature (the -N switch), you view not only the HTML content of the Web site’s index page in your local directory, but also the download speed, file size and precise start and stop times for the download. This can be very helpful in providing a simple way to obtain snapshots of your server’s performance.
 
 ```
-[root@zippy tmp]# wget -N www.administrator.pejcic.rs
+[root@zippy tmp]# wget -N www.example.com
 
 --23:07:22--  https://pejcic.rs/blog/
 
           => `index.html'
 
-Resolving www.administrator.pejcic.rs... done.
+Resolving www.example.com... done.
 
-Connecting to www.administrator.pejcic.rs[65.115.71.34]:80... connected.
+Connecting to www.example.com[65.115.71.34]:80... connected.
 
 HTTP request sent, awaiting response... 200 OK
 
@@ -536,7 +536,7 @@ Last-modified header missing -- time-stamps turned off.
 
            => `index.html'
 
-Connecting to www.administrator.pejcic.rs[65.115.71.34]:80... connected.
+Connecting to www.example.com[65.115.71.34]:80... connected.
 
 HTTP request sent, awaiting response... 200 OK
 
@@ -1145,16 +1145,16 @@ The command actually queries your DNS server for a response, which is then displ
 
 #### Using nslookup to Check Your Web site Name
 
-Here we see nslookup returning the IP address 216.151.193.92 for the site www.administrator.pejcic.rs.
+Here we see nslookup returning the IP address 216.151.193.92 for the site www.example.com.
 
 ```
-[root@bigboy tmp]# nslookup www.administrator.pejcic.rs
+[root@bigboy tmp]# nslookup www.example.com
 
 ...
 
 ...
 
-Name:   www.administrator.pejcic.rs
+Name:   www.example.com
 
 Address: 216.151.193.92
 
@@ -1163,7 +1163,7 @@ Address: 216.151.193.92
 
 #### Using nslookup To Check Your IP Address
 
-The nslookup command can operate in the opposite way in which a query against the address 216.151.193.92 returns the Web site named www.administrator.pejcic.rs:
+The nslookup command can operate in the opposite way in which a query against the address 216.151.193.92 returns the Web site named www.example.com:
 
 ```
 [root@bigboy tmp]# nslookup 216.151.193.92
@@ -1192,7 +1192,7 @@ dns1.myisp.net   internet address = 216.151.192.1
 Sometimes you might want to test the DNS mapping against a specific DNS server, this can be achieved by adding the DNS server’s IP address immediately after the IP address of the Web site name you intend to query.
 
 ```
-[root@bigboy tmp]# nslookup www.administrator.pejcic.rs 68.87.96.3
+[root@bigboy tmp]# nslookup www.example.com 68.87.96.3
 
 ...
 
@@ -1202,7 +1202,7 @@ Server:         68.87.96.3
 
 Address:        68.87.96.3#53
 
-Name:   www.administrator.pejcic.rs
+Name:   www.example.com
 
 Address: 216.151.193.92
 
@@ -1220,10 +1220,10 @@ More recent versions of Linux have started to use the host command for basic D
 
 92.193.151.216.in-addr.arpa domain name pointer extra193-92.myisp.net.
 
-[root@bigboy tmp]# host www.administrator.pejcic.rs
+[root@bigboy tmp]# host www.example.com
 
-www.administrator.pejcic.rs has address 216.151.193.92
-[root@zippy root]# host www.administrator.pejcic.rs 68.87.96.3
+www.example.com has address 216.151.193.92
+[root@zippy root]# host www.example.com 68.87.96.3
 
 Using domain server:
 
@@ -1233,7 +1233,7 @@ Address: 68.87.96.3#53
 
 Aliases:
 
-www.administrator.pejcic.rs has address 65.115.71.34
+www.example.com has address 65.115.71.34
 
 [root@zippy root]#
 ```

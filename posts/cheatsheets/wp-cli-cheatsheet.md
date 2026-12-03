@@ -255,4 +255,4 @@ We need your help!
 
 Help us keep the WP-CLI up-to-date and enrich it by sharing the useful WP CLI commands that you know with other system administrators.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

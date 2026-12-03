@@ -417,7 +417,7 @@ There is an option in CSF configuration file to set the email address for alerts
 
 ```
 [root@server #] nano /etc/csf/csf.conf
-LF_ALERT_TO = email@administrator.pejcic.rs"
+LF_ALERT_TO = email@example.com"
 -----
 ```
 
@@ -475,4 +475,4 @@ We need your help!
 
 Help us keep the VMware Config Server Firewall CheatSheet up-to-date and enrich it by sharing the CSF commands that you know with other system administrators.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

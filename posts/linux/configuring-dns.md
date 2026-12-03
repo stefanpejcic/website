@@ -8,7 +8,7 @@ image: "/blog/media/2020/11/linux.jpg"
 tags: ["DNS", "BIND", "Networking"]
 ---
 
-Domain Name System (DNS) converts the name of a Web site (www.administrator.pejcic.rs) to an IP address (104.21.70.187). This step is important, because the IP address of a Web site’s server, not the Web site’s name, is used in routing traffic over the Internet. This chapter will explain how to configure your own DNS server to help guide Web surfers to your site.
+Domain Name System (DNS) converts the name of a Web site (www.example.com) to an IP address (104.21.70.187). This step is important, because the IP address of a Web site’s server, not the Web site’s name, is used in routing traffic over the Internet. This chapter will explain how to configure your own DNS server to help guide Web surfers to your site.
 
 ## Introduction to DNS
 
@@ -59,8 +59,8 @@ As you know, DNS resolution maps a fully qualified domain name (FQDN), such as w
 The host command accepts arguments that are either the fully qualified domain name or the IP address of the server when providing results. To perform a forward lookup, use the syntax:
 
 ```
-[root@bigboy tmp]# host www.administrator.pejcic.rs
-www.administrator.pejcic.rs has address 104.21.70.187
+[root@bigboy tmp]# host www.example.com
+www.example.com has address 104.21.70.187
 [root@bigboy tmp]#
 ```
 
@@ -79,12 +79,12 @@ As you can see, the forward and reverse entries don’t match. The reverse entry
 The nslookup command provides the same results on Windows PCs. To perform forward lookup, use.
 
 ```
-C:\> nslookup www.administrator.pejcic.rs
+C:\> nslookup www.example.com
 Server:  192-168-1-200.my-site.com
 Address:  192.168.1.200
 
 Non-authoritative answer:
-Name:    www.administrator.pejcic.rs
+Name:    www.example.com
 Address:  104.21.70.187
 
 C:\>
@@ -751,16 +751,16 @@ Feb 21 09:13:14 bigboy named[12026]: running
 - Ensure there isn’t a firewall that could be blocking DNS traffic on TCP and/or UDP port 53 between your server and the DNS server.
 - Use the dig command to determine whether the name server for your domain is configured correctly.
 
-Here is an example of querying DNS server ns1.my-site.com for the IP address of www.administrator.pejcic.rs. (You can also replace the name server’s name with its IP address.)
+Here is an example of querying DNS server ns1.my-site.com for the IP address of www.example.com. (You can also replace the name server’s name with its IP address.)
 
 ```
-[root@bigboy tmp]# host www.administrator.pejcic.rs ns1.my-site.com
+[root@bigboy tmp]# host www.example.com ns1.my-site.com
 Using domain server:
 Name: ns1.my-site.com
 Address: 192.168.1.100#53
 Aliases:
 
-www.administrator.pejcic.rs has address 104.21.70.187
+www.example.com has address 104.21.70.187
 
 [root@bigboy tmp]#
 ```
@@ -768,8 +768,8 @@ www.administrator.pejcic.rs has address 104.21.70.187
 Here is an example of querying your default DNS server for the IP address of www.linuxhomenetworking.com. As you can see, the name of the specific DNS server to query has been left off the end. Failure in this case could be due not only to an error on your BIND configuration or domain registration but also to an error in your DNS client’s DNS server entry in your Linux /etc/resolv.conf file or the Windows TCP/IP properties for your NIC.
 
 ```
-[root@bigboy tmp]# host www.administrator.pejcic.rs
-www.administrator.pejcic.rs has address 104.21.70.187
+[root@bigboy tmp]# host www.example.com
+www.example.com has address 104.21.70.187
 [root@bigboy tmp]#
 ```
 
@@ -782,12 +782,12 @@ dig <domain-name> <name-server> soa
 The name server is optional. If you specify a name server, then dig queries that name server instead of the Linux server’s default name server. It is sometimes good to query both your name server, as well as a well known name server such as ns1.yahoo.com to make sure your DNS records have propagated properly. The dig command only works with fully qualified domain names only, because it doesn’t refer to the /etc/resolv.conf file.This command uses the local DNS server for the query. It returns the SOA record information and the addresses of the domain’s DNS servers in the authority section.
 
 ```
-[root@bigboy tmp]# dig administrator.pejcic.rs SOA
+[root@bigboy tmp]# dig example.com SOA
 ...
 ...
 ;; AUTHORITY SECTION:
-administrator.pejcic.rs. 3600   IN      NS      ns1.myisp.net.
-administrator.pejcic.rs. 3600   IN      NS      ns2.myisp.net.
+example.com. 3600   IN      NS      ns1.myisp.net.
+example.com. 3600   IN      NS      ns2.myisp.net.
 
 ;; ADDITIONAL SECTION:
 ns1.myisp.net.      3600    IN      A       104.21.70.187
@@ -800,12 +800,12 @@ ns2.myisp.net.      3600    IN      A       104.21.70.187
 Here is a successful dig using DNS server ns1.yahoo.com for the query. As before, it returns the SOA record for the zone.
 
 ```
-[root@bigboy tmp]# dig ns1.yahoo.com administrator.pejcic.rs SOA
+[root@bigboy tmp]# dig ns1.yahoo.com example.com SOA
 ...
 ...
 ;; AUTHORITY SECTION:
-administrator.pejcic.rs. 3600   IN      NS      ns2.myisp.net.
-administrator.pejcic.rs. 3600   IN      NS      ns1.myisp.net.
+example.com. 3600   IN      NS      ns2.myisp.net.
+example.com. 3600   IN      NS      ns1.myisp.net.
 
 ;; ADDITIONAL SECTION:
 ns1.myisp.net.      3600    IN      A       104.21.70.187
@@ -818,11 +818,11 @@ ns2.myisp.net.      3600    IN      A       104.21.70.187
 Sometimes your SOA dig will fail. This command uses the DNS server ns1.yahoo.com for the query. In this case the authority section doesn’t know of the domain and points to the name server for the entire .com domain at VeriSign.
 
 ```
-[root@bigboy tmp]# dig  ns1.yahoo.com administrator.pejcic.rs SOA
+[root@bigboy tmp]# dig  ns1.yahoo.com example.com SOA
 ...
 ...
 ;; QUESTION SECTION:
-;administrator.pejcic.rs.      IN      SOA
+;example.com.      IN      SOA
 ;; AUTHORITY SECTION:
 com.                    0       IN      SOA     a.gtld-servers.net. nstld.verisign-grs.com.  1077341254 1800 900 604800 900
 ...

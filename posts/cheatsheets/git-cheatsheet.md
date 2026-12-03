@@ -106,7 +106,7 @@ git config --global user.name "Stefan Pejcic"
 Setup default name
 
 ```
-git config --global user.email "stefan@administrator.pejcic.rs"
+git config --global user.email "stefan@example.com"
 ```
 
 Setup default email
@@ -617,4 +617,4 @@ We need your help!
 
 Help us keep the git CheatSheet up-to-date and enrich it by sharing the useful git commands that you know with other system administrators.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

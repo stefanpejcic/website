@@ -29,7 +29,7 @@ yum install mtr
 Once it is installed, you can call it by typing:
 
 ```
-mtr administrator.pejcic.rs
+mtr example.com
 ```
 
 ## MTR on Windows

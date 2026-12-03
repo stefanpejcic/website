@@ -60,7 +60,7 @@ acme.sh --upgrade
 From the terminal download the latest acme.sh script, upgrade it and then register for a free account with ZeroSSL:
 
 ```
-acme.sh --register-account -m your-mail@administrator.pejcic.rs
+acme.sh --register-account -m your-mail@example.com
 ```
 
 **Step 4.** Generate a new certificate for your domain name

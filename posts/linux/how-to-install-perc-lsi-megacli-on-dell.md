@@ -9,7 +9,7 @@ image: "/blog/media/2021/06/perc.jpg"
 
 Here is how to install PERCS (LSI) MegaCLI utility on a Dell machine:
 
-Step 1: Download the latest version of MegaCLI [here](https://docs.broadcom.com/docs/12351582) or use [this alternative link](https://administrator.pejcic.rs/download/8-04-07_MegaCLI.zip).
+Step 1: Download the latest version of MegaCLI [here](https://docs.broadcom.com/docs/12351582).
 
 Step 2: Copy the file to your Linux machine. In this case, I will use **/var/tmp/**
 
@@ -33,7 +33,7 @@ alias MegaCli="/opt/MegaRAID/MegaCli/MegaCli64"
 Step 5: Test the install. For example, let’s list all the logical volumes in the machine:
 
 ```
-[stefan@pcx3 MegaCLI_Linux] MegaCli -LDInfo -Lall -aALL
+[stefan@server MegaCLI_Linux] MegaCli -LDInfo -Lall -aALL
 Adapter 0 -- Virtual Drive Information:
 Virtual Drive: 0 (Target Id: 0)
 Name                :Virtual Disk 0

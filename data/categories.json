@@ -15,7 +15,7 @@
     "slug": "apache",
     "name": "Apache",
     "parent": "",
-    "description": "Apache is a free Web server, that according to a <a href=\"http://www.netcraft.com\">Netcraft</a> Web server survey, powers more than 60% of all Web sites on the Internet. Apache runs on most operating systems including <a href=\"https://administrator.pejcic.rs/category/linux/\">Linux</a>, Windows, Solaris, Digital UNIX, AmigaOS, etc.\r\n<a href=\"https://httpd.apache.org/\">www.httpd.apache.org</a>"
+    "description": "Apache is a free Web server, that according to a <a href=\"http://www.netcraft.com\">Netcraft</a> Web server survey, powers more than 60% of all Web sites on the Internet. Apache runs on most operating systems including <a href=\"/blog/category/linux/\">Linux</a>, Windows, Solaris, Digital UNIX, AmigaOS, etc.\r\n<a href=\"https://httpd.apache.org/\">www.httpd.apache.org</a>"
   },
   {
     "slug": "aws",
@@ -81,7 +81,7 @@
     "slug": "iis",
     "name": "IIS",
     "parent": "",
-    "description": "Internet Information Services (IIS) is a flexible, general-purpose <a href=\"https://whatis.techtarget.com/definition/Web-server\">web server</a> from Microsoft that runs on Windows systems to serve requested <a href=\"https://www.theserverside.com/definition/HTML-Hypertext-Markup-Language\">HTML</a> pages or files. It's one of the most popular web servers, second only to <a href=\"https://administrator.pejcic.rs/category/apache\">Apache</a>.\r\n<a href=\"https://www.iis.net/\">www.iis.net</a>"
+    "description": "Internet Information Services (IIS) is a flexible, general-purpose <a href=\"https://whatis.techtarget.com/definition/Web-server\">web server</a> from Microsoft that runs on Windows systems to serve requested <a href=\"https://www.theserverside.com/definition/HTML-Hypertext-Markup-Language\">HTML</a> pages or files. It's one of the most popular web servers, second only to <a href=\"/blog/category/apache/\">Apache</a>.\r\n<a href=\"https://www.iis.net/\">www.iis.net</a>"
   },
   {
     "slug": "kali",
@@ -99,7 +99,7 @@
     "slug": "lsws",
     "name": "LiteSpeed",
     "parent": "",
-    "description": "LiteSpeed Web Server is compatible with all popular <a href=\"https://administrator.pejcic.rs/category/apache/\">Apache </a>features including its Rewrite Engine and <a href=\"https://administrator.pejcic.rs/?s=modsec\">ModSecurity</a>, and can load Apache configuration files directly. As a drop-in replacement, LiteSpeed can fully integrate with control panel written for Apache, including <a href=\"https://administrator.pejcic.rs/category/cp/\">cPanel</a> or <a href=\"https://administrator.pejcic.rs/category/plesk/\">Plesk</a>\r\n\r\n<a href=\"https://www.litespeedtech.com/products/litespeed-web-server\">www.litespeedtech.com</a>"
+    "description": "LiteSpeed Web Server is compatible with all popular <a href=\"/blog/category/apache/\">Apache </a>features including its Rewrite Engine and <a href=\"/blog/?s=modsec\">ModSecurity</a>, and can load Apache configuration files directly. As a drop-in replacement, LiteSpeed can fully integrate with control panel written for Apache, including <a href=\"/blog/category/cp/\">cPanel</a> or <a href=\"/blog/category/plesk/\">Plesk</a>\r\n\r\n<a href=\"https://www.litespeedtech.com/products/litespeed-web-server\">www.litespeedtech.com</a>"
   },
   {
     "slug": "magento",
@@ -225,7 +225,7 @@
     "slug": "wp",
     "name": "WordPress",
     "parent": "",
-    "description": "WordPress is a free content management system (CMS) written in <a href=\"https://administrator.pejcic.rs/category/php\">PHP</a> and paired with a <a href=\"https://administrator.pejcic.rs/category/mysql\">MySQL</a> or MariaDB database. Currently, WordPress is used by more than 60 million websites.\r\n\r\n<p><strong>UPDATE</strong>: In January 2021 I started another blog <a href=\"https://wpxss.com\">wp✘SS</a> that is dedicated to troubleshooting most common WordPress problems, for more WordPress articles please head over to wpxss.com.</p>\r\n\r\n\r\n<p style=\"text-align: right\"><a href=\"https://wordpress.org\">www.wordpress.org</a></p>"
+    "description": "WordPress is a free content management system (CMS) written in <a href=\"/blog/category/php/\">PHP</a> and paired with a <a href=\"/blog/category/db/mysql/\">MySQL</a> or MariaDB database. Currently, WordPress is used by more than 60 million websites.\r\n\r\n<p><strong>UPDATE</strong>: In January 2021 I started another blog <a href=\"https://wpxss.com\">wp✘SS</a> that is dedicated to troubleshooting most common WordPress problems, for more WordPress articles please head over to wpxss.com.</p>\r\n\r\n\r\n<p style=\"text-align: right\"><a href=\"https://wordpress.org\">www.wordpress.org</a></p>"
   },
   {
     "slug": "hardware",

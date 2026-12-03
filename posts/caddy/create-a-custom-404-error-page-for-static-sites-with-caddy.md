@@ -12,8 +12,8 @@ If you are using [Caddy 2](https://caddyserver.com/v2) web server, the *handle_e
 In this example I have created a custom 404 template in a file named **404.php** and the following directive is set:
 
 ```
-administrator.pejcic.rs {
-    root * /var/www/html/administrator.pejcic.rs/public
+example.com {
+    root * /var/www/html/example.com/public
     file_server
 
     handle_errors {

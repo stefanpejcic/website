@@ -25,8 +25,8 @@ exim_mainlog:
 
 ```
 exim_mainlog:2022-09-09 18:02:10 SMTP connection from [10.20.30.40]:51785 (TCP/IP connection count = 2)
-exim_mainlog:2022-09-09 18:02:10 TLS error on connection from 10-020-030-040.administrator.pejcic.rs (PCx3) [10.20.30.40]:51785 (SSL_accept): error:140760FC:SSL routines:SSL23_GET_CLIENT_HELLO:unknown protocol
-exim_mainlog:2022-09-09 18:02:10 SMTP connection from 10-020-030-040.administrator.pejcic.rs (PCx3) [10.20.30.40]:51785 closed by EOF
+exim_mainlog:2022-09-09 18:02:10 TLS error on connection from 10-020-030-040.example.com (client) [10.20.30.40]:51785 (SSL_accept): error:140760FC:SSL routines:SSL23_GET_CLIENT_HELLO:unknown protocol
+exim_mainlog:2022-09-09 18:02:10 SMTP connection from 10-020-030-040.example.com (client) [10.20.30.40]:51785 closed by EOF
 ```
 
 ---

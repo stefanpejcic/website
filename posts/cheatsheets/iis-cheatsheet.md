@@ -317,4 +317,4 @@ We need your help!
 
 Help us keep the APPCMD CheatSheet up-to-date and enrich it by sharing the APPCMD commands for IIS that you know with other system administrators.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

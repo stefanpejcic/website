@@ -178,14 +178,14 @@ The most commonly used form of DSL will also assign the outside interface of you
 
 ### How DNS Links Your IP Address To Your Web Domain
 
-The domain name system (DNS) is a worldwide server network used to help translate easy to remember domain names like www.administrator.pejcic.rs into an IP address that can be used behind the scenes by your computer. Here step by step description of what happens with a DNS lookup.
+The domain name system (DNS) is a worldwide server network used to help translate easy to remember domain names like www.example.com into an IP address that can be used behind the scenes by your computer. Here step by step description of what happens with a DNS lookup.
 
 1. Most home computers will get the IP address of their DNS server via DHCP from their router/firewall.
 2. Home router/firewall providing DHCP services often provides its own IP address as the DNS name server address for home computers.
 3. The router/firewall then redirects the DNS queries from your computer to the DNS name server of your Internet service provider (ISP).
 4. Your ISP’s DNS server then probably redirects your query to one of the 13 “root” name servers.
-5. The root server then redirects your query to one of the Internet’s “.com” DNS name servers which will then redirect the query to the “administrator.pejcic.rs” domain’s name server.
-6. The administrator.pejcic.rs domain name server then responds with the IP address for www.administrator.pejcic.rs
+5. The root server then redirects your query to one of the Internet’s “.com” DNS name servers which will then redirect the query to the “example.com” domain’s name server.
+6. The example.com domain name server then responds with the IP address for www.example.com
 
 As you can imagine, this process can cause a noticeable delay when you are browsing the Web. Each server in the chain will store the most frequent DNS name to IP address lookups in a memory cache which helps to speed up the response. Chapter 18 explains how to you can make your Linux box into a caching or regular DNS server for your network or Web site if your ISP provides you with fixed IP addresses. Chapter 19 explains how to configure DNS for a Web site housed on a DHCP DSL circuit where the IP address constantly changes. It explains the auxiliary DNS standard called **dynamic DNS (DDNS)** that was created for this type of scenario.
 

@@ -864,4 +864,4 @@ We need your help!
 
 Help us keep the VMware ESXi CheatSheet up-to-date and enrich it by sharing the VMware ESXi commands that you know with other system administrators.
 
-[Share your knowledge](mailto:info@administrator.pejcic.rs)
+[Share your knowledge](mailto:stefan@pejcic.rs)

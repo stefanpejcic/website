@@ -21,7 +21,7 @@ The following PHP script shows how you can do this using PHP’s ftp_site comman
 
 // Set up variables
 
-$host = ‘www.administrator.pejcic.rs’; // host (website) that contains the folder you want to change
+$host = ‘www.example.com’; // host (website) that contains the folder you want to change
 
 $user = ‘username’; // username to log onto the host
 

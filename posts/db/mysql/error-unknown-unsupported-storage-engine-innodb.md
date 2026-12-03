@@ -14,16 +14,16 @@ MariaDB service failed due to insufficient space on /var partition. After removi
 service mysqld status
 ```
 
-Jan 24 08:34:07 srv.administrator.pejcic.rs systemd[1]: Starting MariaDB database server…
-Jan 24 08:34:09 srv.administrator.pejcic.rs mysqld[62777]: 2023-01-24 8:34:09 0 [Note] libgovernor.so found
-Jan 24 08:34:09 srv.administrator.pejcic.rs mysqld[62777]: 2023-01-24 8:34:09 0 [Note] All governors functions found too
-Jan 24 08:34:09 srv.administrator.pejcic.rs mysqld[62777]: 2023-01-24 8:34:09 0 [Note] Governor connected
-Jan 24 08:34:09 srv.administrator.pejcic.rs mysqld[62777]: 2023-01-24 8:34:09 0 [Note] All governors lve functions found too
-Jan 24 08:34:09 srv.administrator.pejcic.rs mysqld[62777]: 2023-01-24 8:34:09 0 [Note] /usr/sbin/mysqld (mysqld 10.3.37-MariaDB-cll-lve) st…77 …
-Jan 24 08:34:10 srv.administrator.pejcic.rs systemd[1]: mariadb.service: main process exited, code=exited, status=1/FAILURE
-Jan 24 08:34:10 srv.administrator.pejcic.rs systemd[1]: Failed to start MariaDB database server.
-Jan 24 08:34:10 srv.administrator.pejcic.rs systemd[1]: Unit mariadb.service entered failed state.
-Jan 24 08:34:10 srv.administrator.pejcic.rs systemd[1]: mariadb.service failed.
+Jan 24 08:34:07 srv.example.com systemd[1]: Starting MariaDB database server…
+Jan 24 08:34:09 srv.example.com mysqld[62777]: 2023-01-24 8:34:09 0 [Note] libgovernor.so found
+Jan 24 08:34:09 srv.example.com mysqld[62777]: 2023-01-24 8:34:09 0 [Note] All governors functions found too
+Jan 24 08:34:09 srv.example.com mysqld[62777]: 2023-01-24 8:34:09 0 [Note] Governor connected
+Jan 24 08:34:09 srv.example.com mysqld[62777]: 2023-01-24 8:34:09 0 [Note] All governors lve functions found too
+Jan 24 08:34:09 srv.example.com mysqld[62777]: 2023-01-24 8:34:09 0 [Note] /usr/sbin/mysqld (mysqld 10.3.37-MariaDB-cll-lve) st…77 …
+Jan 24 08:34:10 srv.example.com systemd[1]: mariadb.service: main process exited, code=exited, status=1/FAILURE
+Jan 24 08:34:10 srv.example.com systemd[1]: Failed to start MariaDB database server.
+Jan 24 08:34:10 srv.example.com systemd[1]: Unit mariadb.service entered failed state.
+Jan 24 08:34:10 srv.example.com systemd[1]: mariadb.service failed.
 
 ![](/blog/media/2023/01/image-1-1024x373.png)
 
