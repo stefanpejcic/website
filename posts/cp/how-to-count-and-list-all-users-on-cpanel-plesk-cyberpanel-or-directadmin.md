@@ -7,7 +7,7 @@ categories: ["cp", "openpanel", "aapanel", "cyberpanel", "directadmin", "plesk"]
 image: "/blog/media/2023/04/chrome_9h5zFZbRwx.png"
 ---
 
-### cPanel
+## cPanel
 
 To count users, run the following command:
 
@@ -23,7 +23,7 @@ cut -d":" -f1 /etc/userplans | sort -n | uniq
 
 ---
 
-### Plesk
+## Plesk
 
 To count users, run the following command:
 
@@ -33,7 +33,7 @@ plesk db "SELECT COUNT(DISTINCT cl_id) FROM domains"
 
 ---
 
-### DirectAdmin
+## DirectAdmin
 
 To count users, run the following command:
 
@@ -49,7 +49,7 @@ cut -d":" -f2 /etc/virtual/domainowners | sort -n | uniq
 
 ---
 
-### CyberPanel
+## CyberPanel
 
 CyberPanel creates a Linux user for every website, so the accounts are the users in `/etc/passwd` with a UID of 1000 or higher (system accounts are below 1000, and `nobody` is 65534).
 
@@ -67,7 +67,7 @@ awk -F: '$3 >= 1000 && $3 != 65534 {print $1}' /etc/passwd | sort
 
 ---
 
-### OpenPanel
+## OpenPanel
 
 OpenPanel keeps its users in its own database, so use OpenCLI.
 

@@ -429,9 +429,13 @@ def build_post(it, posts, cat_by, v):
     chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
 
     toc = ''
-    if sum(1 for t in it['toc'] if t['level'] == 2) >= 3:
+    entries = it['toc']
+    if entries and not any(t['level'] == 2 for t in entries):
+        # older posts use ### for their sections: treat those as the top level
+        entries = [dict(t, level=t['level'] - 1) for t in entries]
+    if sum(1 for t in entries if t['level'] == 2) >= 3:
         lis, prev = '', 2
-        for t in it['toc']:
+        for t in entries:
             cls = f'l{t["level"]}'
             if t['level'] == 3 and prev == 2:
                 cls += ' step-in'
