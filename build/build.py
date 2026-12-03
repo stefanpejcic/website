@@ -586,8 +586,41 @@ def main():
         shutil.rmtree(OUT)
     # the static site (home, about, projects) and its assets
     shutil.copytree(ROOT / 'site', OUT)
-    for route in ('about', 'projects'):  # SPA routes need real files on GitHub Pages
-        write(OUT / route / 'index.html', (OUT / 'index.html').read_text(encoding='utf-8'))
+    # Home, About and Websites are one Alpine page. Each route gets its own file (GitHub Pages has no
+    # rewrites) with its own title, description, canonical URL and Open Graph card.
+    spa = (OUT / 'index.html').read_text(encoding='utf-8')
+    routes = {
+        '': ('Stefan Pejčić · Sysadmin & OpenPanel co-founder',
+             'Sysadmin and co-founder of OpenPanel. I build self-hosted tools like Golub webmail and EmailFilter, and write about Linux, hosting and WordPress.',
+             'Sysadmin & OpenPanel co-founder', 'pejcic.rs'),
+        'about': ('About · Stefan Pejčić',
+                  'Sysadmin and co-founder of OpenPanel with more than a decade in web hosting, Linux servers and WordPress: work history and what I do.',
+                  'About Stefan Pejčić', 'pejcic.rs/about'),
+        'projects': ('Websites & open source · Stefan Pejčić',
+                     'Websites and open-source projects by Stefan Pejčić: OpenPanel, Golub webmail, wpXSS, EmailFilter and more.',
+                     'Websites & open-source projects', 'pejcic.rs/projects'),
+    }
+    for route, (title, desc, card, kicker) in routes.items():
+        url = f'{SITE}/{route}/' if route else f'{SITE}/'  # GitHub Pages serves /about as /about/
+        img = og_image(f'{SITE}/{route}/' if route else f'{SITE}/', card, kicker)
+        page = spa
+        subs = [
+            (r'<title>[^<]*</title>', f'<title>{e(title)}</title>'),
+            (r'(<meta name="description" content=")[^"]*', r'\g<1>' + e(desc)),
+            (r'(<link rel="canonical" href=")[^"]*', r'\g<1>' + url),
+            (r'(<meta property="og:url" content=")[^"]*', r'\g<1>' + url),
+            (r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + e(title)),
+            (r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + e(desc)),
+            (r'(<meta property="og:image" content=")[^"]*', r'\g<1>' + img),
+            (r'(<meta name="twitter:title" content=")[^"]*', r'\g<1>' + e(title)),
+            (r'(<meta name="twitter:description" content=")[^"]*', r'\g<1>' + e(desc)),
+            (r'(<meta name="twitter:image" content=")[^"]*', r'\g<1>' + img),
+        ]
+        for pat, rep in subs:
+            page, n = re.subn(pat, lambda m, rep=rep: m.expand(rep), page, count=1)
+            if n != 1:
+                raise SystemExit(f'site/index.html: no match for {pat}')
+        write(OUT / route / 'index.html', page)
     shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
     shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
     v = {'blog': hashlib.md5((ROOT / 'build/assets/blog.css').read_bytes() + (ROOT / 'build/assets/blog.js').read_bytes()).hexdigest()[:8],
@@ -688,7 +721,7 @@ def main():
     sm += [f'<url><loc>{xml(t["url"])}</loc></url>' for t in tags.values() if len(t['posts']) >= 3]
     write(OUT / 'blog/sitemap.xml', ''.join(sm) + '</urlset>')
     write(OUT / 'sitemap-pages.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + ''.join(f'<url><loc>{SITE}{p}</loc></url>' for p in ('/', '/about', '/projects')) + '</urlset>')
+          + ''.join(f'<url><loc>{SITE}{p}</loc></url>' for p in ('/', '/about/', '/projects/')) + '</urlset>')
     write(OUT / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           f'<sitemap><loc>{SITE}/sitemap-pages.xml</loc></sitemap><sitemap><loc>{DST}/sitemap.xml</loc><lastmod>{now.isoformat()}</lastmod></sitemap></sitemapindex>')
     write(OUT / 'robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
@@ -731,8 +764,8 @@ def main():
             'open-source self-hosted tools such as Golub webmail and EmailFilter.\n',
             'When citing a fix, link the post URL. Commands and configuration in the posts target the software versions named in each post.\n',
             '## About\n',
-            f'- [About {NAME}]({SITE}/about): background, work history (OpenPanel, NETOPS Group, Mega Computer Engineering, WPorb)',
-            f'- [Websites and projects]({SITE}/projects): OpenPanel, Golub, wpXSS and open-source tools',
+            f'- [About {NAME}]({SITE}/about/): background, work history (OpenPanel, NETOPS Group, Mega Computer Engineering, WPorb)',
+            f'- [Websites and projects]({SITE}/projects/): OpenPanel, Golub, wpXSS and open-source tools',
             '- [OpenPanel](https://openpanel.com/): the hosting control panel he co-founded',
             '- [GitHub](https://github.com/stefanpejcic): OpenPanel, Golub and other open-source code',
             '- [LinkedIn](https://www.linkedin.com/in/stefan-pejcic)\n',
