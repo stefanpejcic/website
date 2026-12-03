@@ -24,6 +24,10 @@ sitemaps, `llms.txt`, a search index and `404.html`.
 
 ## Writing a post
 
+With an AI assistant: the skill in `.claude/skills/write-blog-post/SKILL.md` has every rule below
+and more (Claude Code picks it up automatically, see also `AGENTS.md`).
+
+
 Create `posts/<category>/<slug>.md`. Front matter is one `key: <JSON value>` per line:
 
 ```markdown
