@@ -14,9 +14,6 @@ image: "/blog/media/2022/05/image-25.png"
 
 ![](/blog/media/2022/05/image-24-1024x193.png)
 
-```
-
-```
 
 The first step when troubleshooting any application is to check the error logs, in my case all logs are empty, so the next step is to enable debug mode in prestashop:
 

@@ -30,7 +30,7 @@ What this means is that you can include an integrity attribute on all loaded JS 
 Example:
 
 ```
-script src="https://administrator.pejcic.rs/wp-includes/js/jquery/jquery.min.js" integrity="sha256-db9a9a37da262883343e941c3731bc67="></script>
+<script src="https://example.com/wp-includes/js/jquery/jquery.min.js" integrity="sha256-db9a9a37da262883343e941c3731bc67="></script>
 ```
 
 ## Browser Support
