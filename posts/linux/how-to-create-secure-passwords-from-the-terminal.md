@@ -17,7 +17,7 @@ In general it’s recommended to use a **different password** for each site or s
 
 ---
 
-##### **Command Line Tools**
+### **Command Line Tools**
 
 In Linux we have several tools to create secure passwords , such as APG. **APG**, Automatic Password Generator, allows to create passwords in a simple way in real time.
 

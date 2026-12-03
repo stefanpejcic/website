@@ -19,7 +19,7 @@ You can click on filenames to open files found and you can compare manually, it 
 
 DupeGuru will remove from the system only those files that can be deleted, and are not important for the operation of the computer. Once the analysis is finished, we can save the results to consult them whenever we want.
 
-#### Installing dupeguru
+## Installing dupeguru
 
 You may want to add the dupeguru’s PPA, type the following commands :
 
@@ -33,6 +33,6 @@ You could download and install manually the .deb file from the following website
 
 <https://launchpad.net/~hsoft/+archive/ubuntu/ppa/+packages>
 
-#### Summary
+## Summary
 
 Dupeguru is a fast and good software to find duplicate files and has several features to help us in that kind of tasks. I was able to free 40Gb from my hard disk with this software! Recommended.

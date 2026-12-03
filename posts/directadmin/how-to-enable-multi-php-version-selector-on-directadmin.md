@@ -9,7 +9,7 @@ tags: ["PHP"]
 
 In DirectAdmin Multi PHP version selector can be enabled either from the GUI or the terminal:
 
-### Enable PHP Selector on Directadmin from the GUI
+## Enable PHP Selector on Directadmin from the GUI
 
 1. Login into Directadmin and under Extra Feature select **CustomBuild 2.0**
 
@@ -31,7 +31,7 @@ After the PHP build is done the selector will show new versions:
 
 ![](/blog/media/2021/10/chrome_NeqcguEvco.png)
 
-### Enable PHP Selector on Directadmin from the terminal
+## Enable PHP Selector on Directadmin from the terminal
 
 1. SSH to the server
 

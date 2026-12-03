@@ -10,7 +10,7 @@ tags: ["Firewall", "CentOS", "CSF Firewall"]
 
 [ConfigServer](https://configserver.com/cp/csf.html) ([CSF](https://configserver.com/cp/csf.html)) is advanced open-source firewall for Linux and here is how to install it on CENTOS 8
 
-#### 1. Disable firewalld
+## 1. Disable firewalld
 
 ```
 systemctl stop firewalld
@@ -18,7 +18,7 @@ systemctl disable firewalld
 systemctl mask firewalld
 ```
 
-#### 2. Install iptables
+## 2. Install iptables
 
 ```
 yum -y install iptables-services
@@ -26,7 +26,7 @@ touch /etc/sysconfig/iptables
 touch /etc/sysconfig/ip6tables
 ```
 
-#### 3. Start and enable the iptables service
+## 3. Start and enable the iptables service
 
 ```
 systemctl start iptables
@@ -36,7 +36,7 @@ systemctl enable iptables
 systemctl enable ip6tables
 ```
 
-#### 4. Install CSF and its dependencies
+## 4. Install CSF and its dependencies
 
 ```
 yum -y install perl perl-libwww-perl net-tools wget perl-GDGraph perl-LWP-Protocol-https
@@ -49,7 +49,7 @@ cd /etc/csf
 rm -rf /opt/csf
 ```
 
-#### 5. Test your kernel modules
+## 5. Test your kernel modules
 
 ```
 perl /usr/local/csf/bin/csftest.pl

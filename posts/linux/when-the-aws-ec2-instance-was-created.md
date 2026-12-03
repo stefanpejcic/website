@@ -9,13 +9,13 @@ image: "/blog/media/2022/08/image.png"
 
 Here is how to check when an EC2 instance was created:
 
-### Option 1. Check the Volume attachment time
+## Option 1. Check the Volume attachment time
 
 ![](/blog/media/2022/08/image.png)
 
 ---
 
-### Option 2. Using a Python script
+## Option 2. Using a Python script
 
 ```
 import boto3

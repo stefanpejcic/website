@@ -42,7 +42,7 @@ This appears to be an outstanding [issue with MySQL](https://bugs.mysql.com/bug
 
 ---
 
-### Option 1. Disable Circles app
+## Option 1. Disable Circles app
 
 To solve this, if you do not have access to the server configuration files (you are on a shared hosting server), simply disable the [Circles](https://apps.nextcloud.com/apps/circles) app in NextCloud by renaming the following folder:
 
@@ -58,7 +58,7 @@ This will disable the Circles app which needs a higher sort buffer size limit.
 
 ---
 
-### Option 2. Edit my.cnf file
+## Option 2. Edit my.cnf file
 
 If you have root access to the server (VPOS or DEDICATED server) you can edit the MySQL configuration file and increase the sort_buffer_size value.
 

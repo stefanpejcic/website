@@ -11,7 +11,7 @@ By far MySQL is the most popular Relational database management system and knowi
 
 Here are different ways to check the version of the MySQL server installed on your WHM/ cPanel (or any Linux)
 
-### From cPanel “Server information”
+## From cPanel “Server information”
 
 Log into your **cPanel**account and on the right side of the cPanel click the “Server Information” link
 
@@ -25,7 +25,7 @@ A new page will load where you can see a lot of details about your web hosting a
 
 *mysql version on cpanel*
 
-### From The PHPMyAdmin Interface
+## From The PHPMyAdmin Interface
 
 ![](/blog/media/2021/06/chrome_rWjds1vOsT.png)
 
@@ -35,7 +35,7 @@ In PHPMyAdmin on the right side, under the “Database server” section you wil
 
 *mysql version in phpmyadmin*
 
-### From the command line
+## From the command line
 
 If you have SSH access to the server, here are several commands that can help to find the version of your MySQL.
 
@@ -47,7 +47,7 @@ mysqld -V
 
 *mysql -v*
 
-### From the MySQL Client
+## From the MySQL Client
 
 ```
 mysql
@@ -57,7 +57,7 @@ mysql
 
 *mysql client*
 
-### SHOW VARIABLES LIKE Statement
+## SHOW VARIABLES LIKE Statement
 
 You can also run the following command for more details, like protocol version and InnoDB version:
 
@@ -69,7 +69,7 @@ SHOW VARIABLES LIKE "%version%";
 
 *mysql SHOW VARIABLES LIKE statement*
 
-### STATUS Command
+## STATUS Command
 
 status command displays the version as well as the uptime of the MySQL server and other useful information.
 

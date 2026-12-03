@@ -49,7 +49,7 @@ After performing 500 requests, the server was overloaded and became unable of re
 
 <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="281" src="https://www.youtube.com/embed/nNDsGTalXS0?feature=oembed" title="WordPress DoS - CVE-2018-6389" width="500"></iframe>
 
-### CVE-2018-6389 [Exploit](/blog/tag/exploits/)
+## CVE-2018-6389 [Exploit](/blog/tag/exploits/)
 
 The following is a Python 3 script that takes advantage of this WordPress vulnerability and performs a DoS attack on a given IP.
 
@@ -101,7 +101,7 @@ while i == 0:
 
 Usage: *python .\load-scripts-dos-attack.py &lt;IP ADDRESS&gt;*
 
-### Has the vulnerability been patched?
+## Has the vulnerability been patched?
 
 No, WordPress core developers refused to patch it, and I quote:
 
@@ -109,7 +109,7 @@ No, WordPress core developers refused to patch it, and I quote:
 
 Fortunately, Barak decided to create his own patch to ensure that only authenticated users were able to access the functionality in load-scripts.php. He has created a forked WordPress project that fixes the vulnerability and a Bash script that modifies the relevant files.
 
-### How to protect your WordPress website?
+## How to protect your WordPress website?
 
 If you are a server administrator
 

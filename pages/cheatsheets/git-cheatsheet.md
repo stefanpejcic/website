@@ -611,7 +611,7 @@ Example of .gitignore file
 
 We need your help!
 
-#### Do you know a git command that we haven’t included in this git CheatSheet?
+### Do you know a git command that we haven’t included in this git CheatSheet?
 
 Help us keep the git CheatSheet up-to-date and enrich it by sharing the useful git commands that you know with other system administrators.
 

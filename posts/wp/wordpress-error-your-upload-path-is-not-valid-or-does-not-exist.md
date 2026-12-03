@@ -13,7 +13,7 @@ After migrating a website to new hosting, the following error appeared: Error: Y
 Error: Your upload path is not valid or does not exist: /home/user/domain.com/wp-content/uploads
 ```
 
-#### How to fix Error: Your upload path is not valid or does not exist: wp-content/uploads
+## How to fix Error: Your upload path is not valid or does not exist: wp-content/uploads
 
 This error happens due to the now not existing wp-content/uplaods path, to fix the *Your upload path is not valid or does not exist* error message follow these steps:
 

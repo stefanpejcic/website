@@ -33,11 +33,11 @@ If you want to use IIS instead of Apache, or you need to do more in-depth troubl
 
 ## Configure an Apache or an IIS Web server as a patch source for vCenter Update Manager
 
-#### Details
+### Details
 
 You can configure either Apache or Internet Information Services (IIS) as a third-party patch source for VMware vCenter Update Manager.
 
-#### Solution
+### Solution
 
 To create a third-party patch source for use by the Update Manager server, perform the following steps:
 

@@ -95,7 +95,7 @@ The final step after creating the node.js application, configuring it, and insta
 
 Because to be honest, it doesn’t always work as you’d expect it. :/
 
-##### Error on NPM Install
+### Error on NPM Install
 
 This can happen if your webserver is CloudLinux, in which case they’ve probably used the Node.js packages that come with CF, instead of the originals provided by cPanel.
 
@@ -109,7 +109,7 @@ To fix this, simply run the following command from the terminal, which executes 
 
 Source: [StackOverFlow](https://stackoverflow.com/questions/59550607/installing-npm-in-cpanel)
 
-##### -bash: /node: No such file or directory
+### -bash: /node: No such file or directory
 
 On shared (cPanel) hosting when you run one of the following commands to check the Node.js version: **node -v** or **npm –version** you may get an error message like this:
 
@@ -132,7 +132,7 @@ echo 'export PATH=$HOME/node/bin:$PATH' >> ~/.bashrc
 
 Source: [cPanel Forums](https://forums.cpanel.net/threads/installing-a-node-js-application-on-cpanel-verison-80.652903/)
 
-##### Application only accessible with port
+### Application only accessible with port
 
 So you can access *sub.example.com:3000* but can’t access *sub.example.com/app* ?
 

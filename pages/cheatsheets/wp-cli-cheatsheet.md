@@ -13,7 +13,7 @@ Here is a list of useful WP CLI commands that I find myself having to look up fa
 
 ---
 
-### Installation
+## Installation
 
 Download [wp-cli.phar](https://raw.github.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) using `wget` or `curl`. For example:
 
@@ -29,7 +29,7 @@ chmod +x wp-cli.phar
 mv wp-cli.phar /usr/local/bin/wp
 ```
 
-### wp admin
+## wp admin
 
 Check ESXi build and version numbers
 
@@ -37,7 +37,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp cache
+## wp cache
 
 Check ESXi build and version numbers
 
@@ -45,7 +45,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp cap
+## wp cap
 
 Check ESXi build and version numbers
 
@@ -53,7 +53,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp cli
+## wp cli
 
 Check ESXi build and version numbers
 
@@ -61,7 +61,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp comment
+## wp comment
 
 Check ESXi build and version numbers
 
@@ -69,7 +69,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp core
+## wp core
 
 Check ESXi build and version numbers
 
@@ -77,7 +77,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp cron
+## wp cron
 
 Check ESXi build and version numbers
 
@@ -85,7 +85,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp db
+## wp db
 
 Check ESXi build and version numbers
 
@@ -93,7 +93,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp embed
+## wp embed
 
 Check ESXi build and version numbers
 
@@ -101,7 +101,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp eval
+## wp eval
 
 Check ESXi build and version numbers
 
@@ -109,7 +109,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp export
+## wp export
 
 Check ESXi build and version numbers
 
@@ -117,7 +117,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp find
+## wp find
 
 Check ESXi build and version numbers
 
@@ -125,7 +125,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp language
+## wp language
 
 Check ESXi build and version numbers
 
@@ -133,7 +133,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp maintenance mode
+## wp maintenance mode
 
 Check ESXi build and version numbers
 
@@ -141,7 +141,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp media
+## wp media
 
 Check ESXi build and version numbers
 
@@ -149,7 +149,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp menu
+## wp menu
 
 Check ESXi build and version numbers
 
@@ -157,7 +157,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp network
+## wp network
 
 Check ESXi build and version numbers
 
@@ -165,7 +165,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp option
+## wp option
 
 Check ESXi build and version numbers
 
@@ -173,7 +173,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp package
+## wp package
 
 Check ESXi build and version numbers
 
@@ -181,7 +181,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp plugin
+## wp plugin
 
 Check ESXi build and version numbers
 
@@ -189,7 +189,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp post
+## wp post
 
 Check ESXi build and version numbers
 
@@ -197,7 +197,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp profile
+## wp profile
 
 Check ESXi build and version numbers
 
@@ -205,7 +205,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp role
+## wp role
 
 Check ESXi build and version numbers
 
@@ -213,7 +213,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp site
+## wp site
 
 Check ESXi build and version numbers
 
@@ -221,7 +221,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp term
+## wp term
 
 Check ESXi build and version numbers
 
@@ -229,7 +229,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp theme
+## wp theme
 
 Check ESXi build and version numbers
 
@@ -237,7 +237,7 @@ Check ESXi build and version numbers
 esxcli system version get
 ```
 
-### wp widget
+## wp widget
 
 Check ESXi build and version numbers
 
@@ -249,7 +249,7 @@ esxcli system version get
 
 We need your help!
 
-#### Do you know a command that we haven’t included in this WP-CLI CheatSheet?
+### Do you know a command that we haven’t included in this WP-CLI CheatSheet?
 
 Help us keep the WP-CLI up-to-date and enrich it by sharing the useful WP CLI commands that you know with other system administrators.
 

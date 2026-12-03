@@ -10,7 +10,7 @@ image: "/blog/media/2020/07/image-20.png"
 
 Upon starting Apache Tomcat will create several log files in the***tomcat/logs*** directory. In this article, we’ll focus on the default and most common logging implementation used for Tomcat – the included JULI implementation.
 
-# Tomcat logging settings
+## Tomcat logging settings
 
 The default log files and logging levels are defined in **/conf/logging.properties**
 
@@ -30,7 +30,7 @@ Here’s a look at all the layers at which JULI’s logging can be configured, i
 
 Simple examples of the logging.properties file for both Tomcat’s core and per-web application configurations are provided on [Apache’s Tomcat Documentation site](http://tomcat.apache.org/tomcat-6.0-doc/logging.html).
 
-# Where are Tomcat log files
+## Where are Tomcat log files
 
 Log files are written to the /logs directory of a running instance ($CATALINA_BASE/logs).
 
@@ -38,7 +38,7 @@ Log files are written to the /logs directory of a running instance ($CATALINA_
 
 *Tomcat logs directory*
 
-## Tomcat log files
+### Tomcat log files
 
 The default log files for every Tomcat instance are:
 
@@ -53,7 +53,7 @@ The default log files for every Tomcat instance are:
 
 ***localhost_access.log***
 
-## Tomcat logging levels
+### Tomcat logging levels
 
 The following is a list of the JULI logging levels that apply to Tomcat.
 

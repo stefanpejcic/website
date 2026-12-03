@@ -11,7 +11,7 @@ Sometimes simplicity is also convenient, and in the case of authentication on th
 
 You may opt for a PHP/MySQL login which in itself is simple enough, but requires the availability of MySQL. If you are on a cheap shared host, MySQL may not be available or is available for a fee.
 
-### About .htpasswd
+## About .htpasswd
 
 .htpasswd can allow you to authenticate users and restrict access to particular areas of your site. Usernames and passwords are stored in a plain text file with passwords encrypted, while the default setup for Apache ‘hides’ .htpasswd from direct viewing because the filename begins with a period. To enable .htpasswd, you must declare in .htaccess (or apache2.conf) that a particular directory requires authentication, and indicate what file contains your username and password combinations.
 
@@ -34,7 +34,7 @@ james:PiECF6UFNQe7s
 billg:Zs/QmY/rQHTtI
 ```
 
-### Managing .htpasswd
+## Managing .htpasswd
 
 Because some shared hosts restrict your available tools and access, it is sometimes helpful to have a PHP script that can manage your .htpasswd file when you are unable to use the command line. If SSH is disabled or command line execution is forbidden, as is often the case on shared hosts, your only other current option is to manage htpasswd via an admin area such as CPanel, which can be slow and inefficient. With this in hand, you may find the following script of interest.
 
@@ -132,7 +132,7 @@ if($htpasswd->user_update('stefan','oranges'))
 echo "Updated password for 'stefan'\n";
 ```
 
-### Summary of .htpasswd Class
+## Summary of .htpasswd Class
 
 Before running, ensure you have your .htaccess and .htpasswd files created already, .htpasswd can be left blank.
 

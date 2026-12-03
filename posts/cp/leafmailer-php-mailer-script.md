@@ -34,7 +34,7 @@ The file itself is a simple one-page PHP script that allows an attacker to send 
 
 It also comes with a few built-in tools such as:
 
-#### SpamAssassin Score checker:
+## SpamAssassin Score checker:
 
 ![](/blog/media/2021/02/image.png)
 
@@ -42,13 +42,13 @@ It also comes with a few built-in tools such as:
 
 SpamAssassin is a powerfu mail filter that is used to identify spam. It is an intelligent email filter which uses a diverse range of tests to identify unsolicited bulk email (SPAM). These tests are applied to email headers and content to classify email using advanced statistical methods.
 
-#### Email filter:
+## Email filter:
 
 ![](/blog/media/2021/02/email-filter.png)
 
 *Email filter tool inside the LeafMailer script*
 
-#### RBL blacklist checker:
+## RBL blacklist checker:
 
 ![](/blog/media/2021/02/bl-checker.png)
 

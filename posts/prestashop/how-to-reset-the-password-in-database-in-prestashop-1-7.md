@@ -39,7 +39,7 @@ nano app/config/parameters.php
 
 That’s it, just save and go ahead to the admin login to test the new password.
 
-### SQL QUERY
+## SQL QUERY
 
 ```
 UPDATE ps_employee SET passwd = MD5('SECRETKEY+NEW-PASSWORD-HERE') WHERE ps_employee.id_employee = 1;

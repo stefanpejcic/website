@@ -20,7 +20,7 @@ nano /etc/postfix/main.cf
 
 <table><tbody><tr><td><strong>smtpd_helo_required = yes</strong></td><td>Require that a remote SMTP client introduces itself with the HELO or EHLO command before sending the MAIL command.</td></tr><tr><td><strong>smtpd_delay_reject = yes</strong></td><td>Log recipient address information when rejecting a client name/address or sender address.</td></tr><tr><td><strong>strict_rfc821_envelopes = yes</strong></td><td>Require that addresses received in SMTP MAIL FROM and RCPT TO commands are enclosed with &lt;&gt;, and that those addresses do not contain RFC 822 style comments or phrases.</td></tr></tbody></table>
 
-### smtpd_recipient_restrictions
+## smtpd_recipient_restrictions
 
 I also use the following access restrictions that the Postfix SMTP server applies in the context of the RCPT TO command:
 
@@ -28,4 +28,4 @@ I also use the following access restrictions that the Postfix SMTP server applie
 
 ---
 
-### Postfix Configuration file example
+## Postfix Configuration file example

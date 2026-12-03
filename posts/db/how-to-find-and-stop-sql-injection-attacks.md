@@ -14,19 +14,19 @@ First, let’s talk about what a SQL Injection Attack really is. Some people thi
 
 So, how do you track these down and stop them? For web sites powered by Microsoft’s IIS, here are our suggestions:
 
-### Look at your IIS logs
+## Look at your IIS logs
 
 Try searching for the word “**DECLARE**” or “**EXECUTE**.” If you’ve been hit by an attack, these will more than likely show up in your IIS logs — at least for any attack that was attempted using “**GET**” posts.
 
 If you do find any instances of “DECLARE” or “EXECUTE” these are the pages to start with.
 
-### Use centralized database connection handling
+## Use centralized database connection handling
 
 Simple, make a centralized file (e.g. connection.asp if you are using ASP — see this [free example](https://gist.github.com/stefanpejcic/b8cef97d5f75c2ca9499a92455bdca3c)) that handles all of your DB access. This way, it’s easier to make sure that you are SQL encoding your pages.
 
 You can easily search queries for “**DECLARE**” and “**EXECUTE**” and stop the attacks dead in their tracks.
 
-### Implement a site wide solution
+## Implement a site wide solution
 
 If you are running your own server, I highly recommend ISAPI_Rewrite 3 from HeliconTech ([http://www.helicontech.com/isapi_rewrite](https://www.helicontech.com/isapi_rewrite)). This is an ISAPI filter that allows you to do a variety of things, including scan URL data. This will stop 99% of attacks without changing ANY code on your site!
 

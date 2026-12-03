@@ -27,7 +27,7 @@ This, essentially is what a URL shortener is. Some services will give you nice s
 
 There are 3 locations where data is stored in this script, 2 MySQL tables and one flatfile. One table is for inserts, one for selects and the flatfile contains the long URLs in the system.
 
-##### INSERT TABLE
+### INSERT TABLE
 
 When new URLs are added, a quickish method is needed to see whether the URL already exists in the database or not. This is done by creating a 64-bit hash from the contents of the URL, though you can use whichever hashing method and size of data you wish. 8 bytes is a fairly good size for avoiding collisions while not being too large a key.
 
@@ -39,15 +39,15 @@ insert_table is partitioned (if you choose to) and contains three other fields�
 
 After a long URL is submitted, the short version is returned to the end user that they can use.
 
-##### SELECT TABLE
+### SELECT TABLE
 
 select_table simply holds the unique incremental ID of the URL and a fileoffset for where to find the long URL. It is used when someone load up a short URL and needs redirected to a long URL.
 
-##### URL FILE
+### URL FILE
 
 The URL file is simply a raw list of long URLs entered into the system
 
-##### THE CODE
+### THE CODE
 
 Without further ado, here’s the code in order to try it out.
 
@@ -235,7 +235,7 @@ class shortener {
 $_s = new shortener;
 ```
 
-#### Some Notes and Possible Improvements
+## Some Notes and Possible Improvements
 
 — As is, the shortener is fine for personal use or use within a trusted network.
 

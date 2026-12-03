@@ -14,7 +14,7 @@ Here is how to enable remote access to MongoDB in cPanel:
 2. Enable remote access in mongodb.conf
 3. Create a new admin user for mongodb
 
-### Open default MongoDB port 27017 on firewall
+## Open default MongoDB port 27017 on firewall
 
 Default port for mongodb is **27017** so we need to allow incoming and outgoing connections to this port:
 
@@ -32,7 +32,7 @@ Save the changes and restart both lfd and csf services.
 
 ---
 
-### Enable remote connection to MongoDB
+## Enable remote connection to MongoDB
 
 By default mongodb has remote access disabled and is configured to accept connections on localhost only.
 
@@ -56,7 +56,7 @@ mongodb.conf to enable remote access
 
 ---
 
-### Create Admin User for MongoDB
+## Create Admin User for MongoDB
 
 1. start mongod without access control
 

@@ -35,7 +35,7 @@ Author Dmitry Stogov also published that on 8.1 there is 5-8% increased performa
 
 Faster page rendering speed is not the only new feature on PHP 8.1, there are ~~dozens~~ hundreds of new features, and here are just a few:
 
-#### Enums
+### Enums
 
 Enums (short for Enumerations) are countable types with fixed values. A good example for predefined Enums is a deck of cards, with 4 suits: Clubs, Diamonds, Hearts, and Spades.
 
@@ -63,7 +63,7 @@ pick_card(Suit::Spades);
 
 ---
 
-#### Fibers
+### Fibers
 
 Fibers or “green threads” are a very useful way of starting&stopping execution of a part of the code, making parallel execution possible. In the future, PHP frameworks such as Amphp and ReactPHP will benefit greatly from the use of Fibers.
 
@@ -87,7 +87,7 @@ To be honest, in PHP 8.0 parallel processing is also possible by using yield and
 
 ---
 
-#### Readonly properties
+### Readonly properties
 
 As the name suggests, readonly values can only be read, they are defined once and cant change their value.
 

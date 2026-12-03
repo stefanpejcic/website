@@ -344,7 +344,7 @@ All cPanel account action
 
 We need your help!
 
-#### Do you know a useful command that we haven’t included in this cPanel CheatSheet?
+### Do you know a useful command that we haven’t included in this cPanel CheatSheet?
 
 Help us keep the cPanel CheatSheet up-to-date and enrich it by sharing the useful cpanel commands that you know with other system administrators.
 

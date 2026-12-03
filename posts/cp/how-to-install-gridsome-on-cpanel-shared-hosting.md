@@ -12,19 +12,19 @@ image: "/blog/media/2022/06/chrome_2DFRuxe6qV.png"
 
 I recommend using two separate devices, one on which you develop the site and another where it will bi published. But, if you for some reason want to use cPanel to both develop the website and publish it, here is how to do it:
 
-### 1. Create a new Node.js app in cPanel
+## 1. Create a new Node.js app in cPanel
 
 Make sure to select Node.js **&gt;=14**
 
 ![](/blog/media/2022/06/chrome_OYj66duk6t.png)
 
-### 2. Upload Gridsome files to the folder
+## 2. Upload Gridsome files to the folder
 
 In this case, I will use the [Gridsome docs website](https://github.com/gridsome/gridsome.org) and upload it to the application root/public:
 
 ![](/blog/media/2022/06/chrome_MaJW7dPYJh.png)![](/blog/media/2022/06/chrome_qBt3z9FANL.png)
 
-### 3. Open the terminal
+## 3. Open the terminal
 
 Enter terminal and paste the command that you see on top of the Node.js create app page:
 

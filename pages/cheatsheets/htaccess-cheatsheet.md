@@ -11,7 +11,7 @@ All the important Apache .htaccess web server rules and config options
 
 ---
 
-### Rewrite and Redirection
+## Rewrite and Redirection
 
 (Note: It is assumed that you have `mod_rewrite` installed and enabled. The first line should be ‘RewriteEngine on’ to enable this)
 
@@ -128,7 +128,7 @@ RewriteRule ^([^.]+)$ $1.php [NC,L]
 
 ---
 
-### Security Rules
+## Security Rules
 
 Deny All Access with .htaccess
 
@@ -261,7 +261,7 @@ Require valid-user
 
 ---
 
-### Performance Rules
+## Performance Rules
 
 Compress Text Files (gzip/deflate output) with .htaccess
 
@@ -321,7 +321,7 @@ LimitRequestBody 1048576
 
 ---
 
-### Miscellaneous Rules
+## Miscellaneous Rules
 
 Server Variables for mod_re足write with .htaccess
 

@@ -10,31 +10,31 @@ tags: ["Disk space & inodes", "WHM"]
 
 Here is how to get a user’s disk space usage on a cPanel user:
 
-#### WHM
+## WHM
 
 You can see the usage on the left-hand side of cPanel, or in the ‘List Accounts’ view of WHM:
 
 ![](/blog/media/2021/01/account-1024x637.png)
 
-#### du:
+## du:
 
 ```
 du -h /home/$user
 ```
 
-#### Quota cache:
+## Quota cache:
 
 ```
 egrep "^${user} " /var/cpanel/repquota.cache
 ```
 
-#### Actual quota:
+## Actual quota:
 
 ```
 quota -v | egrep "^${user} "
 ```
 
-#### cPanel datastore:
+## cPanel datastore:
 
 ```
 cat /home/$user/.cpanel/datastore/_usr_bin_quota_-v

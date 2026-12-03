@@ -11,7 +11,7 @@ This is a quick and dirty cheatsheet that covers some useful ConfigServer Firewa
 
 ---
 
-### General
+## General
 
 Basic CSF configuration files:
 
@@ -179,7 +179,7 @@ csf --help
 
 ---
 
-### Start / Stop
+## Start / Stop
 
 Enable CSF and LFD
 
@@ -233,7 +233,7 @@ csf --stop
 
 ---
 
-### Permanent Allow / Deny
+## Permanent Allow / Deny
 
 Check if IP is in any configuration file (deny, allow, temp block, etc.)
 
@@ -291,7 +291,7 @@ csf --denyrm IP
 
 ---
 
-### Temporary Allow / Deny
+## Temporary Allow / Deny
 
 Add an IP to the temporary IP allow list
 
@@ -345,7 +345,7 @@ csf --tempf
 
 ---
 
-### List the IPtables configuration
+## List the IPtables configuration
 
 List the IPv4 iptables configuration
 
@@ -369,7 +369,7 @@ csf --status6
 
 ---
 
-### Block countries
+## Block countries
 
 To allow/block access from countries add the country code in csf configuration file (/etc/csf/csf.conf)to allow access from a contry:
 
@@ -391,7 +391,7 @@ AF,AL,DZ,AS,AD,AO,AI,AQ,AG,AR,AM,AW,AU,AT,AZ,BS,BH,BD,BB,BY,BE,BZ,BJ,BM,BT,BO,BA
 
 ---
 
-### Disable LFD Excesive resource usage alert
+## Disable LFD Excesive resource usage alert
 
 Open the CSF configuration file (/etc/csf/csf.conf) and set ‘PT_USERMEM’ to 0
 
@@ -409,7 +409,7 @@ PT_USERMEM = "200"
 
 ---
 
-### Set email address for LFD alerts
+## Set email address for LFD alerts
 
 There is an option in CSF configuration file to set the email address for alerts
 
@@ -421,7 +421,7 @@ LF_ALERT_TO = email@administrator.pejcic.rs"
 
 ---
 
-### Enable remote access for MySQL
+## Enable remote access for MySQL
 
 To enable remote access from and to MySQL servers, we need to enable port 3306Enable incoming remote MySQL access for an IP
 
@@ -443,7 +443,7 @@ tcp:out:d=3306:s=127.0.0.0
 
 ---
 
-### Prevent DOS attacks
+## Prevent DOS attacks
 
 One of the ways to use CSF to block a DOS attack is to use CT_LIMIT to define the number of connection from a single IP addressLimit number of connections from an IP to 50
 
@@ -469,7 +469,7 @@ CT_PORTS = "80,53,22"
 
 We need your help!
 
-#### Do you know a command that we haven’t included in this CSF CheatSheet?
+### Do you know a command that we haven’t included in this CSF CheatSheet?
 
 Help us keep the VMware Config Server Firewall CheatSheet up-to-date and enrich it by sharing the CSF commands that you know with other system administrators.
 

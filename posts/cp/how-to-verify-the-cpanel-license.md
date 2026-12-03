@@ -51,7 +51,7 @@ host auth.cpanel.net
 
 You may also need to ensure that the time and date of the server are not set too far into the future or past. 🙂
 
-### cPanel license activation error codes:
+## cPanel license activation error codes:
 
 The below given are some status codes returned when running cPanel license check:
 

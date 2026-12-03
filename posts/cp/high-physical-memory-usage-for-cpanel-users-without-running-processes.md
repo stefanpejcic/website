@@ -37,7 +37,7 @@ cat /sys/fs/cgroup/memory/lveXXX/memory.stat
 
 To get your user id all you need to do is `id username` where ‘username’ is your username (eg `id root`, `id cpanelusername`, `id apache`, etc…) and this will give you a numerical ID to replace the XXX with.
 
-### How to clear cPanel cache for all users
+## How to clear cPanel cache for all users
 
 To clear cache in Linux OS, run the following command:
 

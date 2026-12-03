@@ -11,7 +11,7 @@ This is a quick and dirty cheatsheet for [VMware ESXi](/blog/category/vmware/)�
 
 ---
 
-### General
+## General
 
 Check ESXi build and version numbers
 
@@ -105,7 +105,7 @@ vm-support
 
 ---
 
-### Management
+## Management
 
 Restart Management, HA Services
 
@@ -199,7 +199,7 @@ vscsiStats
 
 ---
 
-### Install Software
+## Install Software
 
 Lists all the currently installed software and drivers (VIBs) on ESXi
 
@@ -233,7 +233,7 @@ esxcli software vib install /tmp/[patchName].zip
 
 ---
 
-### Virtual Disks
+## Virtual Disks
 
 Extend a virtual disk, i.e. to 500GB
 
@@ -292,7 +292,7 @@ du -h /vmfs/volumes/esxdatastore0/vm/vmdisk-flat.vmdk
 
 ---
 
-### Snapshots
+## Snapshots
 
 List all snapshots for a virtual machine
 
@@ -339,7 +339,7 @@ vmkfstools -Ph /vmfs/volumes/esxdatastore0/
 
 ---
 
-### Network
+## Network
 
 List networking information about VMs that have an active network port
 
@@ -566,7 +566,7 @@ esxcli iscsi sessions
 
 ---
 
-### **Storage**
+## **Storage**
 
 List the current storage devices
 
@@ -654,7 +654,7 @@ esxcli storage core device vaai status get
 
 ---
 
-### **Host Services**
+## **Host Services**
 
 Enable ESXi Shell
 
@@ -706,7 +706,7 @@ vim-cmd hostsvc/maintenance_mode_exit
 
 ---
 
-### **ESXi Kernel modules**
+## **ESXi Kernel modules**
 
 List loaded kernel modules
 
@@ -798,7 +798,7 @@ esxcfg-vmknic –a -i 192.168.254.5 -n 255.255.255.0 "PG MEGA"
 
 ---
 
-### **Multipathing**
+## **Multipathing**
 
 Detailed information
 
@@ -858,7 +858,7 @@ esxcfg-mpath -r
 
 We need your help!
 
-#### Do you know a command that we haven’t included in this VMware ESXi CheatSheet?
+### Do you know a command that we haven’t included in this VMware ESXi CheatSheet?
 
 Help us keep the VMware ESXi CheatSheet up-to-date and enrich it by sharing the VMware ESXi commands that you know with other system administrators.
 

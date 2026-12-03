@@ -10,7 +10,7 @@ tags: ["CSF Firewall"]
 
 Side note: I think it’s a bad idea to run Docker on cPanel because, if a user is given root access inside the container, they are just one kernel exploit away from gaining control of the entire server.
 
-### 1. Install Docker on cPanel
+## 1. Install Docker on cPanel
 
 From the terminal run:
 
@@ -32,7 +32,7 @@ systemctl enable docker
 
 ---
 
-### 2. Allow Docker in CSF
+## 2. Allow Docker in CSF
 
 Edit /etc/csf/csf.conf and change DOCKER = “0” to DOCKER = “**1**“
 

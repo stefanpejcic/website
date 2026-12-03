@@ -11,7 +11,7 @@ The IIS 7 configuration system contains 50+ configuration sections, 477 attribut
 
 ---
 
-### Listing Objects
+## Listing Objects
 
 The LIST command is the most versatile command in APPCMD, and is supported by all objects.
 
@@ -59,7 +59,7 @@ APPCMD list request /apppool.name:DefaultAppPool
 
 ---
 
-### Managing Backups
+## Managing Backups
 
 AppCmd allows you to create and restore backups of global server configuration.
 
@@ -89,7 +89,7 @@ APPCMD restore backup "MyBackup"
 
 ---
 
-### Sites / Applications
+## Sites / Applications
 
 AppCmd allows you to create and restore backups of global server configuration.
 
@@ -143,7 +143,7 @@ APPCMD list sites /xml
 
 ---
 
-### Virtual Directories
+## Virtual Directories
 
 AppCmd allows you to create and restore backups of global server configuration.
 
@@ -167,7 +167,7 @@ APPCMD add vdir /app.name:"MySite/app1" /path:/vdir1 /physicalPath:C:inetpubmysi
 
 ---
 
-### AppPools
+## AppPools
 
 AppCmd allows you to create and restore backups of global server configuration.
 
@@ -227,7 +227,7 @@ APPCMD list apppools /state:started
 
 ---
 
-### Configuration
+## Configuration
 
 List all effective configuration for the root application of the Default Web Site
 
@@ -311,7 +311,7 @@ APPCMD list site "Default Web Site" /config
 
 We need your help!
 
-#### Do you know a command that we haven’t included in this APPCMD IIS CheatSheet?
+### Do you know a command that we haven’t included in this APPCMD IIS CheatSheet?
 
 Help us keep the APPCMD CheatSheet up-to-date and enrich it by sharing the APPCMD commands for IIS that you know with other system administrators.
 

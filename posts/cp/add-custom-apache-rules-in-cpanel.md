@@ -16,7 +16,7 @@ You can customize Apache (2.4) virtual hosts with Include Files, by creating new
 - `<domain`&gt; with the domain name
 - `<include.conf>` with desired filename, or leave as include.conf
 
-#### Scheme for an individual virtual host
+## Scheme for an individual virtual host
 
 SSL:
 
@@ -32,7 +32,7 @@ Non-SSL:
 
 ---
 
-#### Scheme for all virtual hosts
+## Scheme for all virtual hosts
 
 SSL:
 
@@ -48,7 +48,7 @@ Non-SSL
 
 ---
 
-#### Scheme for all virtual hosts that the user owns
+## Scheme for all virtual hosts that the user owns
 
 SSL:
 

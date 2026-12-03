@@ -12,7 +12,7 @@ Here is some custom code you can use to change text color or upper case in cf7 f
 
 You can add the bellow CSS code into the **Appearance &gt; Customize &gt; Additional CSS**
 
-### Change CF7 Placeholder text color
+## Change CF7 Placeholder text color
 
 ```
 ::-webkit-input-placeholder { /* WebKit browsers */
@@ -35,7 +35,7 @@ You can add the bellow CSS code into the **Appearance &gt; Customize &gt; Addit
 
 **Extra tip:** The !important tag is used in case another style is applied to these CSS selectors. This makes sure that the style will work.
 
-### Change CF7 Placeholder text-transform (Uppercase)
+## Change CF7 Placeholder text-transform (Uppercase)
 
 ```
 ::-webkit-input-placeholder { /* WebKit browsers */

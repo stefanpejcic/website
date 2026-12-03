@@ -12,7 +12,7 @@ Here We will cover two methods for enabling uuid-ossp extension to PostgreSQL: v
 
 ---
 
-### Option 1. Enable uuid-ossp extension on PostgreSQL from the terminal
+## Option 1. Enable uuid-ossp extension on PostgreSQL from the terminal
 
 **Step 1.** Check your Postgres version and install for your version:
 
@@ -73,7 +73,7 @@ piz_db=# \dT
 
 ---
 
-### Option 2. Enable uuid-ossp extension on PostgreSQL from PostgreSQL pgAdmin
+## Option 2. Enable uuid-ossp extension on PostgreSQL from PostgreSQL pgAdmin
 
 **Step 1.** Login
 

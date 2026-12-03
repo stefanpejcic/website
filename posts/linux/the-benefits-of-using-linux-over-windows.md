@@ -12,7 +12,7 @@ For most of us it’s not a secret that using Windows nowadays gives you a lot o
 
 Windows, the most popular operating system, would have to meet the demands of the consumers to stay in the market as another operating system, Linux, multi-functional, efficient and cost-maximizing, has increasingly gained users.
 
-### So the question is, why shift to Linux?
+## So the question is, why shift to Linux?
 
 Shelling out money for a computer and then more for an operating system sounds costly to anyone especially if there are alternatives. Windows requires users to pay licensing fees and other extended fees to maximize its features while Linux is being distributed for free or sometimes at a minimal fee from other distribution companies. Also, in terms of multi-users, Windows is only allowed to be installed and run on a single computer unless you pay for another license,unlike Linux which allows multi-user installation with no additional cost.
 

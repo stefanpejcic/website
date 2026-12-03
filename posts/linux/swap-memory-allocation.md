@@ -12,7 +12,7 @@ SWAP memory is used to help RAM, once it can not store any more data. The data w
 
 In general, there are different opinions on how much SWAP memory your server should have. It could be half of your RAM, the same amount, or even more than RAM. In this case, I will assign 6 GB of SWAP to the server.
 
-### Allocating SWAP memory
+## Allocating SWAP memory
 
 First thing you should do is to check if there is not SWAP memory in use on your server with the following command:
 
@@ -79,7 +79,7 @@ Your results will print two lines again, just this time, you will see a line “
 
 ---
 
-### **Make SWAP file permanent**
+## **Make SWAP file permanent**
 
 In general, your SWAP memory allocation may stop working after you reboot the server, so in order to save these changes permanently, we have to edit */etc/fstab*. But first we would recommend making a backup of this file:
 
@@ -95,7 +95,7 @@ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
 
 ---
 
-### **Additional Swap options**
+## **Additional Swap options**
 
 There are few extra option for SWAP memory, which we would like to address as well.
 

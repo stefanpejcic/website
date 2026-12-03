@@ -11,7 +11,7 @@ This is a quick and dirty cheatsheet for Adobe [C](/blog/category/vmware/)oldFu
 
 ---
 
-### Set Variables
+## Set Variables
 
 Use *cfset* to create a variable (if it doesn’t exist) and assign it a value. You can also use it to call functions.
 
@@ -57,7 +57,7 @@ Data structure
 
 ---
 
-### Print out
+## Print out
 
 Hard coded string
 
@@ -75,7 +75,7 @@ Variable
 
 ---
 
-### Arrays
+## Arrays
 
 Arrays don’t start from 0 like in every other language instead they start from 1
 
@@ -113,7 +113,7 @@ Looping over the array
 
 ---
 
-### Loops
+## Loops
 
 There are several different types of for and while loops in ColdFusion.
 For more info please see the docs for [cfloop](https://cfdocs.org/cfscript).
@@ -184,7 +184,7 @@ for (car in cars) {
 
 ---
 
-### Structures
+## Structures
 
 This are like dictionaries in Python or hashes in Ruby
 
@@ -229,7 +229,7 @@ Looping over the structure
 
 ---
 
-### Queries
+## Queries
 
 Use SQL in coldfusion to retrieve data from a database or enter data in it
 
@@ -265,7 +265,7 @@ Looping over the Query
 
 ---
 
-### Logging
+## Logging
 
 Logging stuff
 
@@ -306,7 +306,7 @@ component {
 }
 ```
 
-### Security
+## Security
 
 Security-related settings for Application.cfc file
 
@@ -327,7 +327,7 @@ component {
 
 ---
 
-### Error Handling
+## Error Handling
 
 ColdFusion provides a variety of tools to customize error information and handle errors when they occur.
 
@@ -373,7 +373,7 @@ Output CF Error details without CFDump
 
 ---
 
-### Debugging
+## Debugging
 
 You can use CFML tags and functions to display or hide debugging and tracing information.
 
@@ -403,7 +403,7 @@ completed query MyDBQuery; Query Execution time:
 
 ---
 
-### Comments
+## Comments
 
 ColdFusion comments have a similar format to HTML comments but use three dash characters instead of two.
 
@@ -432,7 +432,7 @@ Multiline comment
 
 We need your help!
 
-#### Do you know a command that we haven’t included in this ColdFusion CheatSheet?
+### Do you know a command that we haven’t included in this ColdFusion CheatSheet?
 
 Help us keep the Adobe ColdFusion CheatSheet up-to-date and enrich it by sharing the CF snippets that you know with other programmers.
 

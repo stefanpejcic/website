@@ -40,7 +40,7 @@ Here are a few cases that I’ve encountered so far:
 
 ---
 
-### .log file says backup was successful but the files are missing
+## .log file says backup was successful but the files are missing
 
 1. Check if the VPS has a backup plan assigned:
 
@@ -50,7 +50,7 @@ Here are a few cases that I’ve encountered so far:
 
 ![](/blog/media/2022/06/mspaint_uE9o0I7SsN.png)
 
-### no logs and the backup files are missing
+## no logs and the backup files are missing
 
 Logs for each VPS Backup plan are stored under /var/virtualizor/log/vpsbackups_plan
 
@@ -66,7 +66,7 @@ Starting backup means that it started, and Sleeping that it’s working.. if the
 
 ---
 
-### VPS was not added to the backup plan
+## VPS was not added to the backup plan
 
 In the above log file, We checked if the VPS backup plan run and we can grep VPS ID in it. In this example the VPS was not added to the backup plan:
 
@@ -78,7 +78,7 @@ To fix this, add the VPS to the backup plan.
 
 ---
 
-### ERROR: Unable to create the backup folders on selected backup server(There was an error while creating the backup start directory)
+## ERROR: Unable to create the backup folders on selected backup server(There was an error while creating the backup start directory)
 
 ![](/blog/media/2022/10/image.png)
 
@@ -86,7 +86,7 @@ Virtualizor was unable to create the backup directory on the remote server. Chec
 
 ---
 
-### ERROR: Unable to create the temporary backup locations(create_temp_storage() : There is not enough space to create temporary storage.)
+## ERROR: Unable to create the temporary backup locations(create_temp_storage() : There is not enough space to create temporary storage.)
 
 ![](/blog/media/2022/10/image-1-1024x315.png)
 

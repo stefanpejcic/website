@@ -18,7 +18,7 @@ It has new useful features such as the possibility of using **multi-monitor** co
 
 ---
 
-### Install screenkey
+## Install screenkey
 
 To install it add a PPA. You have to open a terminal (combination of keys “Ctrl+Alt+t”), enter the following command lines:
 

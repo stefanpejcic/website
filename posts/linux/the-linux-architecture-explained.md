@@ -11,7 +11,7 @@ image: "/blog/media/2020/11/linux.jpg"
 
 The above diagram provides a conceptual view of the Linux architecture. Like all conceptual views, it is not a perfect match to the full complexity of Linux. The key point is to understand that the *Kernel Space* (shown in blue) and *User Space* (shown in yellow) represent two distinct addresses spaces. The Kernel Space is a hardware protected address space. The User Space communicates to the address via S*ystem Calls*, and the kernel responds using the buffer address provided in the system call. The hardware communicates to the Kernel Space using hardware interrupts.
 
-### ​Kernel Space
+## ​Kernel Space
 
 The Linux kernel runs in the kernel space. In a sense, the kernel is a server that responds to hardware interrupt requests and system call requests. The Linux kernel provides the following services:
 
@@ -24,7 +24,7 @@ The Linux kernel runs in the kernel space. In a sense, the kernel is a server th
 
 The actual workings of the kernel are far beyond the scope of this course. For those readers interested in more informaintion on how the kernel works check out the [Interactive Map of the Kernel](https://makelinux.github.io/kernel/map/).
 
-### System Calls
+## System Calls
 
 As the interface between User Space and Kernel Space, system calls have both a User Space and Kernel Space implementation as shown in the following diagram:
 
@@ -32,7 +32,7 @@ As the interface between User Space and Kernel Space, system calls have both a U
 
 This absolute separation of Kernel Space from User Space insures address space integrity. While some operating systems have over a thousand system calls, Linux has less than 150. Instead of more systems calls, Linux uses devices such as pseudo file systems and virtual sockets to pass information from the kernel space to the address. None of these mechanisms bypass the basic system call interface.
 
-### User Space
+## User Space
 
 All user accounts, including the root user, operate in User Space. The root user just has permissions not granted to other user accounts, but it is still just a user account. The *Commands* layer includes all the GNU commands, including the various shells available to Linux. The *Application* layer includes shell scripts and other applications, including the graphical versions of the applications. Applications can directly access the C library, or use GNU commands.
 

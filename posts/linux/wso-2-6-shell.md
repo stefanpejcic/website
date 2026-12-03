@@ -30,7 +30,7 @@ At the moment of writing this article (February 2021) [ConfigServer eXploit Scan
 
 Here is a list of all the files that were created and/or modified by this shell in my case. If you’ve detected this shell on your server, make sure to check the following files and directories as found [in this Github repo](https://github.com/stefanpejcic/wordpress-malware/tree/master/06.02.2020).
 
-### Source code of the WSO 2.6 Shell
+## Source code of the WSO 2.6 Shell
 
 [![](/blog/media/2021/02/source_code.png)](https://gist.github.com/stefanpejcic/7e86d1d91740059c38aa4bbeff23b830)
 

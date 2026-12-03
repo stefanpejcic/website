@@ -9,7 +9,7 @@ image: "/blog/media/2022/07/vps-manage-virtualizor-enable-rescue-mode.png"
 
 Rescue mode can be used for a variety of things, including data recovery and OS restoration.
 
-### How to Enable VPS rescue mode in Virtualizor?
+## How to Enable VPS rescue mode in Virtualizor?
 
 Step 1. Log in to your Virtualizor control Panel
 
@@ -23,7 +23,7 @@ Step 3. Click on **Rescue Mode**, enter your password, and click **Enable Rescue
 
 ---
 
-### How to access VPS rescue mode in Virualizor?
+## How to access VPS rescue mode in Virualizor?
 
 In rescue mode, temporary OS is booted with VPS disks so you can can mount or repair the FS in those disks.
 
@@ -37,7 +37,7 @@ Once you are logged into the rescue mode, you can perform basic system recovery 
 
 ---
 
-### How to access files in Virtualizor Rescue Mode?
+## How to access files in Virtualizor Rescue Mode?
 
 To check the name of the main partition run: **fdisk -l** or**lsblk**
 
@@ -58,7 +58,7 @@ For more examples check: [Red Hat Enterprise Linux System Administration Guide: 
 
 ---
 
-### How to Disable VPS rescue mode in Virtualizor?
+## How to Disable VPS rescue mode in Virtualizor?
 
 Step 1. Log in to your Virtualizor control Panel
 

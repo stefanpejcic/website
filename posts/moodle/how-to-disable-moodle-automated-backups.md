@@ -15,7 +15,7 @@ Here are 2 ways to disable Moodle Automated backups:
 
 ---
 
-### Disable Moodle backups from PHPMyAdmin
+## Disable Moodle backups from PHPMyAdmin
 
 Login to PHPMyAdmin, select your database and under **mdl_config_plugins** set **0** for **backup_auto_active**
 
@@ -23,7 +23,7 @@ Login to PHPMyAdmin, select your database and under **mdl_config_plugins** set *
 
 ---
 
-### Disable Moodle backups from admin
+## Disable Moodle backups from admin
 
 Under **Site administration &gt; Courses &gt; Backups &gt; Automated backup setup** set to ACTIVE **Disabled**
 
