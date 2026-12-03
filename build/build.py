@@ -620,6 +620,14 @@ def main():
             page, n = re.subn(pat, lambda m, rep=rep: m.expand(rep), page, count=1)
             if n != 1:
                 raise SystemExit(f'site/index.html: no match for {pat}')
+        # every route file holds all three sections; only this route's heading stays h1
+        active = f"isActive('/{route}')"
+        def demote(m):
+            sec = m.group(0)
+            if active in sec[:200]:
+                return sec
+            return re.sub(r'<(/?)h1\b', r'<\1h2', sec)
+        page = re.sub(r'<section\b.*?</section>', demote, page, flags=re.S)
         write(OUT / route / 'index.html', page)
     shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
     shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
