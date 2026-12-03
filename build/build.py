@@ -433,7 +433,7 @@ def build_post(it, posts, cat_by, v):
     if entries and not any(t['level'] == 2 for t in entries):
         # older posts use ### for their sections: treat those as the top level
         entries = [dict(t, level=t['level'] - 1) for t in entries]
-    if sum(1 for t in entries if t['level'] == 2) >= 3:
+    if sum(1 for t in entries if t['level'] in (2, 3)) >= 3:
         lis, prev = '', 2
         for t in entries:
             cls = f'l{t["level"]}'
