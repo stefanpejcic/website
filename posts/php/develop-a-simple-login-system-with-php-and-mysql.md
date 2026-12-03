@@ -1,6 +1,6 @@
 ---
-title: "Develop a simple login system with PHP and MySQL"
-description: "Most interactive websites nowadays would require a user to log in into the website’s system in order to provide a customized experience for the user. Once…"
+title: "A simple login system with PHP and MySQL"
+description: "Build a basic PHP and MySQL login: registration, verifying and authenticating users and a forgot-password flow, with ideas for making it more secure."
 date: "2020-01-01T13:00:00+00:00"
 updated: "2022-01-01T13:35:55+00:00"
 categories: ["php"]

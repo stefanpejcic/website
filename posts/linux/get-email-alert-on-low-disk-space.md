@@ -1,9 +1,9 @@
 ---
-title: "Get Email Alert on low Disk Space"
-description: "Here is a small script that will send you an email when the disk usage rises above the percentage specified by the THRESHOLD variable."
+title: "Email alert when disk space runs low on Linux"
+description: "Two small bash scripts that email you when a partition passes a usage threshold like 90%, run from cron, without a full monitoring system."
 date: "2021-01-03T12:03:06+00:00"
 categories: ["linux"]
-tags: ["Disk space & inodes", "Email"]
+tags: ["Disk space & inodes", "Email", "Bash scripting"]
 image: "/blog/media/2021/01/email-3249062_1280.png"
 ---
 

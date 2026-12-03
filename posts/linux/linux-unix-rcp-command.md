@@ -1,9 +1,10 @@
 ---
-title: "Linux / Unix rcp command"
-description: "Copies files from one computer to another computer. Syntax Examples This command would copy the file myfile from mydirectory directory into the hope user…"
+title: "Linux rcp command: copy files between computers"
+description: "The rcp command copies files between computers: syntax, the -p and -r options and examples, plus why rcp is insecure and scp should be used instead."
 date: "2019-02-14T18:42:00+00:00"
 updated: "2021-02-14T18:44:53+00:00"
 categories: ["linux"]
+tags: ["Networking"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

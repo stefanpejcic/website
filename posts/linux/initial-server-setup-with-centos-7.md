@@ -1,10 +1,10 @@
 ---
-title: "Initial Server Setup with CentOS 7"
-description: "Here are the five basic configurations that I personally recommend doing after setting up a new CentOS 7 server."
+title: "Initial server setup with CentOS 7: 5 steps"
+description: "Five steps for a new CentOS 7 server: log in as root, create a user, give it sudo rights, add an SSH key and lock down the SSH daemon."
 date: "2022-02-03T01:30:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/centoshero.jpg"
-tags: ["SSH", "CentOS"]
+tags: ["SSH", "CentOS", "Security"]
 ---
 
 When you first create a new server, there are a few configuration steps that you should take early on as part of the basic setup. This will increase the security and usability of your server and will give you a solid foundation for subsequent actions.

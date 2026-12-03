@@ -1,10 +1,10 @@
 ---
-title: "Install Free 🔒Let’sEncrypt SSL Certificate on 📧 Zimbra Mail Server"
-description: "Recently I was tasked to install a free SSL certificate from LetsEncrypt on a local Linux machine that was running Zimbra Mail Server. The task seemed…"
+title: "Free Let's Encrypt SSL on Zimbra mail server"
+description: "Install a Let's Encrypt certificate on Zimbra: stop the proxy, generate the certificate, verify and deploy it with zmcertmgr, then redirect HTTP to HTTPS."
 date: "2020-07-19T09:32:26+00:00"
 updated: "2020-11-14T13:56:31+00:00"
 categories: ["linux"]
-tags: ["SSL/TLS", "Zimbra", "Git", "Let's Encrypt", "Nginx"]
+tags: ["SSL/TLS", "Zimbra", "Let's Encrypt"]
 image: "/blog/media/2020/07/certificate.png"
 ---
 

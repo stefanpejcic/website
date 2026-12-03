@@ -1,9 +1,9 @@
 ---
-title: "How to Whitelist a domain name in CSF"
-description: "csf.dyndns is a file that is specifically used for allowing hostnames in CSF. The domain names have to be FQDN and you can specify the interval in seconds to…"
+title: "Whitelist a hostname or dynamic DNS domain in CSF"
+description: "Whitelist a hostname instead of an IP in CSF on cPanel with csf.dyndns, so a dynamic home IP stays allowed, and why cPHulk still blocks it unless disabled."
 date: "2021-04-22T19:53:30+00:00"
 categories: ["cp"]
-tags: ["CSF Firewall"]
+tags: ["CSF Firewall", "Firewall", "DNS"]
 image: "/blog/media/2021/04/before_edits.png"
 ---
 

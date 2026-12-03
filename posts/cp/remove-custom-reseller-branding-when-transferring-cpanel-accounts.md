@@ -1,9 +1,10 @@
 ---
-title: "Remove custom reseller branding when transferring cPanel accounts"
-description: "Scenario: cPanel user X was under a reseller account that applied custom branding, so now when user X wants to migrate its cPanel account to another…"
+title: "Remove reseller branding when transferring a cPanel account"
+description: "A transferred cPanel account kept its old reseller's custom branding. Delete the files in var/cpanel/reseller/brand or revoke reseller privileges in WHM."
 date: "2022-04-27T13:13:00+00:00"
 updated: "2022-04-21T14:32:05+00:00"
 categories: ["cp"]
+tags: ["WHM"]
 image: "/blog/media/2022/04/cpanel-reseller-branding.png"
 ---
 

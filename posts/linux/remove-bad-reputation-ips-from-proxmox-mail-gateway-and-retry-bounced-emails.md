@@ -1,10 +1,10 @@
 ---
-title: "Remove Bad-Reputation IPs from Proxmox Mail Gateway and Retry Bounced Emails"
-description: "Proxmox Mail Gateway is an open-source email security solution that is designed to protect your mail server from spam, viruses, phishing attempts, and…"
+title: "Proxmox Mail Gateway: rotate bad-reputation IPs and retry bounced mail"
+description: "A Python script for Proxmox Mail Gateway that watches for bounced emails, removes the sending IP from Postfix, reloads it and retries the bounced messages."
 date: "2023-06-08T09:59:27+00:00"
 updated: "2026-07-05T19:06:23+00:00"
 categories: ["linux"]
-tags: ["Email", "Proxmox", "Postfix"]
+tags: ["Proxmox", "Postfix", "Python"]
 image: "/blog/media/2023/05/email-delivery-problem.png"
 ---
 

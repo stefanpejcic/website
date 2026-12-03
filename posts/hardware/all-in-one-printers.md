@@ -1,6 +1,6 @@
 ---
-title: "🖨️ All in One Printers"
-description: "Most computer users want to be able to print out documents, photos or other types of material, but it is also common to require other types of peripheral…"
+title: "All-in-one printers: what to look for"
+description: "What all-in-one printers do: printing, scanning, copying and fax in one device, and what to compare between models before you buy one for home or office."
 date: "2021-01-03T13:09:36+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

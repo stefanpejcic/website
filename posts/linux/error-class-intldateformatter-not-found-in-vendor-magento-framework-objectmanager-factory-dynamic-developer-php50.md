@@ -1,6 +1,6 @@
 ---
-title: "Error: Class ‘IntlDateFormatter’ not found in ../vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:50"
-description: "Error: Class 'IntlDateFormatter' not found in vendor/magento/framework/ObjectManager/Factory/Dynamic/Developer.php:50 - to fix this, make sure to enable the…"
+title: "Magento 2: Class 'IntlDateFormatter' not found"
+description: "After moving Magento 2.4 to a new server it failed with 'Class IntlDateFormatter not found'. Enable the missing intl and sodium PHP extensions to fix it."
 date: "2022-10-03T11:05:00+00:00"
 updated: "2022-09-14T11:08:25+00:00"
 categories: ["linux"]

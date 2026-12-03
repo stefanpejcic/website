@@ -1,11 +1,11 @@
 ---
-title: "Configuring smtp2go Email Relay on WHM/cPanel"
-description: "In this guide, I will set up an email relay on WHM/cPanel to smtp2go.com I choose smtp2go to register for free mail relay service because their free plan…"
+title: "Configure smtp2go email relay on WHM/cPanel"
+description: "Send all outgoing email from a cPanel server through smtp2go's free relay: create the account, set the smarthost in WHM Exim configuration and test delivery."
 date: "2022-10-26T09:59:00+00:00"
 updated: "2022-10-24T10:01:40+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/10/email-smtp2go-cpanel-test.png"
-tags: ["Email", "WHM", "Exim"]
+tags: ["Email", "WHM", "Exim", "SMTP"]
 ---
 
 In this guide, I will set up an email relay on WHM/cPanel to smtp2go.com

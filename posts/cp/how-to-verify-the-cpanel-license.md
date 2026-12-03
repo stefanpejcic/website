@@ -1,6 +1,6 @@
 ---
-title: "How to Verify the cPanel License ✔️"
-description: "If you suspect that your cPanel and WHM license is not functioning: Run either of the following commands from your server’s command line interface: Next…"
+title: "Verify a cPanel license and read the activation error codes"
+description: "Check your cPanel license from SSH and on verify.cpanel.net, and what the license activation error codes 500, 600 and 666 mean and how to resolve each of them."
 date: "2019-02-13T05:44:00+00:00"
 updated: "2021-03-06T08:00:44+00:00"
 categories: ["cp"]

@@ -1,6 +1,6 @@
 ---
-title: "Whitelist Dynamic IP in CSF and cPanel"
-description: "In this guide I will use cPanel’s Dynamic DNS feature to create a subdomain, then add that subdomain to CSF to automatically whitelist each IP that calls…"
+title: "Whitelist a dynamic IP in CSF with cPanel Dynamic DNS"
+description: "Keep a changing home IP whitelisted in CSF: create a Dynamic DNS subdomain in cPanel, add it to csf.dyndns and update it whenever your IP changes."
 date: "2022-05-03T11:49:00+00:00"
 categories: ["linux", "cp"]
 tags: ["cPanel", "CSF Firewall", "DNS"]

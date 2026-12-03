@@ -1,10 +1,10 @@
 ---
-title: "Introduction to Tomcat 🗃️Logging"
-description: "Upon starting Apache Tomcat will create several log files in the tomcat/logs directory. In this article, we’ll focus on the default and most common…"
+title: "Tomcat logging: log files, settings and levels"
+description: "Where Tomcat keeps its logs, what each log file contains, how logging.properties configures JULI logging, and the levels from SEVERE to FINEST."
 date: "2020-07-15T19:12:19+00:00"
 updated: "2020-08-06T08:05:59+00:00"
 categories: ["tomcat"]
-tags: ["Logs", "Apache"]
+tags: ["Tomcat", "Logs"]
 image: "/blog/media/2020/07/image-20.png"
 ---
 

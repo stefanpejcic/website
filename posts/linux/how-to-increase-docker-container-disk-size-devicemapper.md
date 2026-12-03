@@ -1,9 +1,10 @@
 ---
-title: "How to increase docker container disk size (devicemapper)"
-description: "Inside the docker container check the available disk space and get the path to the partition: Current allocated disk size for the container is 20GB and…"
+title: "Increase a Docker container's disk size (devicemapper)"
+description: "Grow a Docker container's 20 GB disk on the devicemapper storage driver: find its device, extend it and resize the file system without recreating it."
 date: "2023-12-27T10:10:32+00:00"
 updated: "2023-12-29T15:14:22+00:00"
 categories: ["linux", "docker"]
+tags: ["Disk space & inodes"]
 image: "/blog/media/2023/12/How-to-increase-docker-container-disk-size-devicemapper.png"
 ---
 

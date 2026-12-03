@@ -1,6 +1,6 @@
 ---
-title: "Set default Timezone via htaccess in cPanel"
-description: "Here in how to change the default Time Zone permanently in cPanel using the .htaccess file"
+title: "Set the PHP default timezone with .htaccess in cPanel"
+description: "Check PHP's current timezone with a small script and change it permanently in cPanel with one .htaccess line, or with date.timezone in php.ini."
 date: "2021-04-30T05:25:00+00:00"
 updated: "2021-04-24T06:04:19+00:00"
 categories: ["php", "apache", "cp", "linux"]

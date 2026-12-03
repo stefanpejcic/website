@@ -1,6 +1,6 @@
 ---
-title: "Change MySQL data directory in PHPMyAdmin"
-description: "In a recent article, I discussed many methods for removing the large ibdata file, one of which involves transferring the MySQL data directory to a…"
+title: "Move the MySQL data directory and keep phpMyAdmin working"
+description: "Moved the MySQL data directory to another partition and phpMyAdmin shows Access denied? Point my.cnf and phpMyAdmin to the new socket and restart."
 date: "2022-05-10T11:41:00+00:00"
 updated: "2022-04-12T11:42:30+00:00"
 categories: ["mysql", "cp", "linux", "php"]

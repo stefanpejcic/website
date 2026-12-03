@@ -1,9 +1,10 @@
 ---
-title: "Set up SWAT to configure Samba"
-description: "Here’s my swat file: By commenting out disable = yes, you allow xinetd to start SWAT. Notice that I allow access to SWAT only from the machine that SWAT…"
+title: "Set up SWAT to configure Samba in the browser"
+description: "Enable SWAT, Samba's web admin tool, in xinetd, limit who can reach it on port 901 and log in as root to edit the Samba configuration in a browser."
 date: "2021-01-27T10:11:32+00:00"
 updated: "2021-01-27T10:11:32+00:00"
 categories: ["linux"]
+tags: ["Networking"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

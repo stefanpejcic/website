@@ -1,6 +1,6 @@
 ---
-title: "Microsoft Analysis Services: 🕒 Time Dimensions"
-description: "I did a little research the other day with regards to Time Dimensions and I thought I would share my findings here. Background: Traditionally a data…"
+title: "Microsoft Analysis Services: designing time dimensions"
+description: "How to design the time dimension in an Analysis Services data warehouse: why one row per hour gets huge, and separate date and time dimensions instead."
 date: "2021-03-06T08:17:13+00:00"
 updated: "2021-03-06T08:17:13+00:00"
 categories: ["db"]

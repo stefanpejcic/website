@@ -1,8 +1,9 @@
 ---
-title: "Tip: Storing MD5 Values (and other string/binary representations)"
-description: "A common occurrence I have noticed in MySQL apps is that MD5 values are stored as 32 byte values rather than 16. Just to ‘rehash’, an MD5 value is a 16…"
+title: "Store MD5 hashes in MySQL as BINARY(16), not CHAR(32)"
+description: "Store MD5 and other hashes in MySQL as 16-byte binary instead of 32-character hex strings: half the space and faster lookups, with a benchmark in PHP."
 date: "2021-01-18T19:27:01+00:00"
 categories: ["mysql", "db", "php"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

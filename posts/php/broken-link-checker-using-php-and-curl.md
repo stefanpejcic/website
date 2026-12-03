@@ -1,6 +1,6 @@
 ---
-title: "Broken 🔗 Link Checker Using PHP and cURL"
-description: "Whether operating a commercial site, a directory, or a personal site, it is important to ensure you do not have ‘dead’ links on your website. Broken…"
+title: "Broken link checker in PHP and cURL"
+description: "A PHP script that uses cURL to check a list of links and reports their HTTP status, so you can find dead links to inactive domains or missing pages."
 date: "2021-03-06T08:07:14+00:00"
 updated: "2021-03-06T08:07:14+00:00"
 categories: ["php"]

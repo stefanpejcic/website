@@ -1,6 +1,6 @@
 ---
-title: "How to Install mod_cloudflare in cPanel"
-description: "When using Cloudflare, all the hits to your web server will come from a Cloudflare IP address. So in order to retrieve the actual IP address from the visitor…"
+title: "Install mod_cloudflare on cPanel to log real visitor IPs"
+description: "Behind Cloudflare, Apache logs only Cloudflare IPs. Compile and install mod_cloudflare on cPanel with apxs so logs and scripts see the real visitor IP again."
 date: "2022-08-12T09:35:45+00:00"
 updated: "2022-08-12T09:35:45+00:00"
 categories: ["cp"]

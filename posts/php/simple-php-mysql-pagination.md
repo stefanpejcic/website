@@ -1,6 +1,6 @@
 ---
-title: "Simple PHP & MySQL Pagination"
-description: "When looking at MySQL output, it is sometimes more convenient to split up the number of records returned into separate pages and include hyperlinks to…"
+title: "Simple pagination with PHP and MySQL"
+description: "Split MySQL results into pages with links to the others: a small PHP pagination example, and why big tables need a different approach for speed."
 date: "2021-01-18T19:37:44+00:00"
 updated: "2021-01-18T19:37:44+00:00"
 categories: ["php", "mysql"]

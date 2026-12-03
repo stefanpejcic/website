@@ -1,6 +1,6 @@
 ---
-title: "PHPMyAdmin Access denied for user X @ localhost"
-description: "When you can’t log in to PHPMyAdmin from within cPanel it’s mainly one of two reasons: When you reset the password for that user, MySQL password wasn’t…"
+title: "phpMyAdmin in cPanel: Access denied for user @ localhost"
+description: "Can't open phpMyAdmin from cPanel because of 'Access denied for user @ localhost'? Remove a custom .my.cnf, reset the cPanel password or set it in MySQL."
 date: "2022-05-21T11:06:00+00:00"
 categories: ["cp", "mysql"]
 image: "/blog/media/2022/04/error-phpmyadmin-cpanl.png"

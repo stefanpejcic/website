@@ -1,6 +1,6 @@
 ---
-title: "☑ Optimize a MySQL database"
-description: "If you want to quickly generate the optimize commands for every table in you database, executing the following MySQL statement."
+title: "Optimize all tables in a MySQL database"
+description: "After deleting or updating many rows, run OPTIMIZE TABLE. This query generates the optimize command for every table in your databases in one go."
 date: "2019-04-01T15:22:00+00:00"
 updated: "2022-01-29T11:18:59+00:00"
 categories: ["mysql"]

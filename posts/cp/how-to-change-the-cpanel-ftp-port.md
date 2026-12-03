@@ -1,6 +1,6 @@
 ---
-title: "How to Change the cPanel FTP port 🔢"
-description: "If you are looking to change the Ftp port on your server from 21 to a non-standard port say 2121, you need tweak the ‘bind’ option in the Ftp…"
+title: "Change the FTP port on a cPanel server"
+description: "Make Pure-FTPd on cPanel listen on a port other than 21: add a Bind line in pure-ftpd.conf, restart the service and confirm the port is listening with netstat."
 date: "2021-02-28T06:23:00+00:00"
 updated: "2021-03-06T08:47:22+00:00"
 categories: ["cp"]

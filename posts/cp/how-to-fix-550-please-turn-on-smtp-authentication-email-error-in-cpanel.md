@@ -1,6 +1,6 @@
 ---
-title: "How to fix 550 Please turn on SMTP Authentication email error in cPanel"
-description: "550 Please turn on SMTP Authentication in your mail client. mail-yw1-f48.google.com [209.85.161.48]:32858 is not permitted to relay through this server without…"
+title: "Fix '550 Please turn on SMTP Authentication' in cPanel"
+description: "After a cPanel transfer, incoming mail bounced with '550 Please turn on SMTP Authentication in your mail client'. Resetting Email Routing to Local fixed it."
 date: "2021-06-10T16:53:00+00:00"
 updated: "2021-06-13T17:05:58+00:00"
 categories: ["cp"]

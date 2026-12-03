@@ -1,9 +1,10 @@
 ---
-title: "🔍 Search text files for a particular word or phrase"
-description: "grep can search one or many files for a word or phrase. To search one file for the phrase “Libby the dog”, try this: Note that you use quotation marks…"
+title: "Search files for a word or phrase with grep"
+description: "Use grep to find a word or phrase in one file or a whole folder, ignore case, save the matches to a file and count how often a word appears."
 date: "2021-03-06T08:16:08+00:00"
 updated: "2021-03-06T08:16:08+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

@@ -1,11 +1,12 @@
 ---
-title: "ERROR 1227 (42000) at line X: Access denied; you need (at least one of) the SUPER privilege(s) for this operation"
-description: "When migrating a WordPress website database import failed with the error: ERROR 1227 (42000) at line 3258: Access denied; you need (at least one of) the…"
+title: "MySQL ERROR 1227 (42000): you need the SUPER privilege for this operation"
+seo_title: "Fix MySQL ERROR 1227: SUPER privilege needed on import"
+description: "A database import failed with 'ERROR 1227 (42000): Access denied; you need the SUPER privilege' on a view definer. Grant the privilege or import as root."
 date: "2022-06-12T12:05:00+00:00"
 updated: "2022-06-13T11:29:02+00:00"
 categories: ["mysql", "cp", "linux", "wp"]
 image: "/blog/media/2022/05/image-21.png"
-tags: ["File permissions"]
+tags: ["WordPress"]
 ---
 
 When migrating a WordPress website database import failed with the error:

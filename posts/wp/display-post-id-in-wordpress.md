@@ -1,9 +1,10 @@
 ---
-title: "Display post ID 🔢 in WordPress"
-description: "To dispaly post ID’s in your WordPress admin dashboard add the following php code in your theme’s functions.php file:"
+title: "Show post and page IDs in the WordPress admin"
+description: "Add an ID column to the posts and pages lists in the WordPress dashboard with a short snippet for your theme's functions.php file."
 date: "2018-02-08T21:26:00+00:00"
 updated: "2021-03-06T08:03:18+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2020/09/wordpress-background-web-design-scaled.jpg"
 ---
 

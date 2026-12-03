@@ -1,9 +1,10 @@
 ---
-title: "Malformed UTF-8 characters, possibly incorrectly encoded error after OJS upgrade/migration"
-description: "Recently I was dealing with migration of Open Journal Systems (OJS) website that wasn’t upgraded for 14 years but they decided that now is the time to do…"
+title: "OJS: Malformed UTF-8 characters after upgrade or migration"
+description: "After migrating an old OJS site, Submissions failed with 'Malformed UTF-8 characters, possibly incorrectly encoded'. Set the charsets to UTF-8 in config.inc.php."
 date: "2021-10-18T19:31:00+00:00"
 updated: "2021-10-22T06:56:54+00:00"
 categories: ["php"]
+tags: ["MySQL"]
 image: "/blog/media/2021/10/xy3zFZd.png"
 ---
 

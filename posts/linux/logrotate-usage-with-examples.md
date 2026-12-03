@@ -1,11 +1,11 @@
 ---
-title: "logrotate usage with examples"
-description: "For logrotate we create a configuration file inside /etc/logrotate.d/ directory and check if there is a logrotate file in /etc/cron.hourly/ – if not copy…"
+title: "logrotate examples for Apache, Nginx and MySQL logs"
+description: "Rotate logs by size or age with logrotate: example configs for Apache, Nginx and MySQL logs, running it hourly, and testing a config with a dry run."
 date: "2022-04-17T11:13:00+00:00"
 updated: "2022-04-29T11:09:49+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/03/image-18.png"
-tags: ["Apache", "Nginx", "MySQL"]
+tags: ["Logs", "Apache", "Nginx", "MySQL"]
 ---
 
 For logrotate we create a configuration file inside /etc/logrotate.d/ directory and check if there is a logrotate file in /etc/cron.hourly/ – if not copy it from cron.daily

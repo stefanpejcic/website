@@ -1,6 +1,6 @@
 ---
-title: "How to enable HTML mode for all email accounts ✉️ on Horde & RoundCube Webmail in cPanel"
-description: "How to enable HTML mode for all email accounts on Horde & RoundCube Webmail in cPanel"
+title: "Compose HTML emails by default in Roundcube and Horde on cPanel"
+description: "Roundcube and Horde on cPanel write plain-text emails by default. Edit one setting in each webmail's config to compose in HTML for all email accounts."
 date: "2021-02-27T06:49:44+00:00"
 updated: "2021-03-06T08:47:55+00:00"
 categories: ["cp"]

@@ -1,10 +1,10 @@
 ---
-title: "django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module. Did you install mysqlclient?"
-description: "[ ✔SOLVED] django.core.exceptions.ImproperlyConfigured: Error loading MySQLdb module. Did you install mysqlclient?"
+title: "Django: Error loading MySQLdb module. Did you install mysqlclient?"
+description: "Django on cPanel fails with 'Error loading MySQLdb module'. Install mysqlclient with pip in the virtualenv, and enable compiler access in WHM if pip can't build it."
 date: "2023-07-03T08:11:06+00:00"
 categories: ["py"]
 image: "/blog/media/2023/07/gcc-cpaenl-error.png"
-tags: ["WHM"]
+tags: ["Python", "MySQL", "cPanel", "WHM"]
 ---
 
 After installing django on shared cPanel the following error is recorded in passenger log:

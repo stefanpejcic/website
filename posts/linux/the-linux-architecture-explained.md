@@ -1,6 +1,6 @@
 ---
-title: "The 🐧 Linux Architecture Explained"
-description: "The above diagram provides a conceptual view of the Linux architecture. Like all conceptual views, it is not a perfect match to the full complexity of…"
+title: "The Linux architecture explained: kernel and user space"
+description: "How Linux is built: the protected kernel space, the user space where programs run, and how system calls connect them, from hardware up to the desktop."
 date: "2017-03-26T20:14:00+00:00"
 updated: "2021-03-10T21:04:13+00:00"
 categories: ["linux"]

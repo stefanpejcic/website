@@ -1,6 +1,6 @@
 ---
-title: "Murmurhash2 in PHP without the extension"
-description: "Murmurhash is a nice and speedy hashing algorithm that is handy for creating hash values based on strings. I use it often as benchmarks suggest it is one of…"
+title: "MurmurHash2 in pure PHP, without the extension"
+description: "A pure PHP implementation of the fast MurmurHash2 hash for shared hosting, plus how to install the murmurhash extension where you can add extensions."
 date: "2016-01-18T19:11:00+00:00"
 updated: "2021-01-18T19:17:31+00:00"
 categories: ["php"]

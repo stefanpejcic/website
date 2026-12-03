@@ -1,10 +1,10 @@
 ---
-title: "Add body_check to Proxmox MailGateway"
-description: "By default PostfixMG only scans the subject for bad words, but you can also enable body checks."
+title: "Add body_checks to Proxmox Mail Gateway"
+description: "Proxmox Mail Gateway only checks the subject for bad words. Enable Postfix body_checks with regexp or faster PCRE rules to filter by message body as well."
 date: "2022-11-09T12:56:00+00:00"
 updated: "2022-12-23T07:41:56+00:00"
 categories: ["linux"]
-tags: ["Postfix", "Proxmox"]
+tags: ["Postfix", "Proxmox", "Spam"]
 image: "/blog/media/2022/10/image-5.png"
 ---
 

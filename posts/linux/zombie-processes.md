@@ -1,6 +1,6 @@
 ---
-title: "How to find, count and kill 🐧 Zombie Processes"
-description: "If you have zombie processes it means those zombies have not been waited for by their parent (look at PPID displayed by ps -l). You have two choices: Fix…"
+title: "Find, count and kill zombie processes on Linux"
+description: "What zombie processes are, how to find and count them with ps, and how to get rid of them by fixing or killing their parent process on Linux."
 date: "2021-01-18T18:32:05+00:00"
 updated: "2021-04-01T19:00:35+00:00"
 categories: ["linux"]

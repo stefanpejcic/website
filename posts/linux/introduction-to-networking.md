@@ -1,11 +1,11 @@
 ---
-title: "Introduction to Networking"
-description: "Installing the Linux operating system is only the first step toward creating a fully functional departmental server or Web site. Almost all computers are…"
+title: "Introduction to networking for Linux admins"
+description: "Networking basics every Linux admin needs: the OSI model, TCP/IP, how TCP connects, UDP, ports, time to live and the ICMP protocol, explained simply."
 date: "2021-01-01T12:15:00+00:00"
 updated: "2021-01-27T20:42:01+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
-tags: ["Networking", "DNS", "FTP & SFTP"]
+tags: ["Networking"]
 ---
 
 Installing the Linux operating system is only the first step toward creating a fully functional departmental server or Web site. Almost all computers are now networked in some way to other devices therefore a basic understanding of networking and issues related to the topic will be essential to feeling comfortable with Linux servers.

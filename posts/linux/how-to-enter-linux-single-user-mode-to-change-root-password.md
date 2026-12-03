@@ -1,9 +1,10 @@
 ---
-title: "How to enter 🐧 Linux single user mode to change root password 🔑"
-description: "Enter single user mode: grub After entering the startup screen, type “e”, move the cursor to the kernel… line, type “e” again, add a space single at the…"
+title: "Reset the Linux root password in single user mode"
+description: "Forgot the root password? Boot Linux into single user mode from GRUB or LILO, set a new password with passwd and reboot, or use rescue mode if GRUB is locked."
 date: "2018-02-14T18:57:00+00:00"
 updated: "2021-03-06T08:03:45+00:00"
 categories: ["linux"]
+tags: ["Security"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

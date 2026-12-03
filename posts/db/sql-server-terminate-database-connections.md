@@ -1,6 +1,6 @@
 ---
-title: "⚠️ SQL server: Terminate database connections"
-description: "Each application taht uses your SQL Server database creates a connection on the database and this connection continues unless the session is killed or…"
+title: "SQL Server: kill all connections to a database"
+description: "Open connections block restores in SQL Server. A T-SQL script that finds every session using a database in sysprocesses and kills them one by one."
 date: "2021-02-13T14:47:25+00:00"
 updated: "2021-03-06T08:50:19+00:00"
 categories: ["db", "ms-sql"]

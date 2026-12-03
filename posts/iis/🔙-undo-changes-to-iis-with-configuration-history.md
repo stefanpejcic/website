@@ -1,9 +1,10 @@
 ---
-title: "🔙 Undo changes to IIS with Configuration History"
-description: "Did you save some changes in IIS that ended up breaking your website? Application Host Help Service is a Windows service that checks your IIS configuration…"
+title: "Undo IIS changes with Configuration History"
+description: "IIS keeps the last 10 versions of its configuration in inetpub\\history. Restore a working config after a bad change, and force a history snapshot with a script."
 date: "2020-07-14T19:46:39+00:00"
 updated: "2020-08-06T08:06:16+00:00"
 categories: ["iis"]
+tags: ["Windows", "Backups"]
 image: "/blog/media/2020/07/image-16.png"
 ---
 

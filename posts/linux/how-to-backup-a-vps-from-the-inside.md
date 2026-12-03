@@ -1,11 +1,11 @@
 ---
-title: "How to backup a VPS from the inside"
-description: "Here is how to backup a VPS “from the inside” Create a directory for the container: Create an archive vpsbackup.tar.gz of all files and place it in this…"
+title: "Back up a VPS from the inside with tar"
+description: "Back up a whole VPS from inside the server: archive the file system with tar while skipping proc and sys, copy it away with scp and extract it elsewhere."
 date: "2022-09-14T09:33:00+00:00"
 updated: "2022-08-10T09:33:20+00:00"
 categories: ["linux", "virtualbox", "virtualizor"]
 image: "/blog/media/2022/08/MobaXterm_Personal_20.3_L2R6UCkkiZ.png"
-tags: ["Backups"]
+tags: ["Backups", "SSH"]
 ---
 
 Here is how to backup a VPS “from the inside”

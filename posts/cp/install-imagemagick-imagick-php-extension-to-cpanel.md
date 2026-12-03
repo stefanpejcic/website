@@ -1,6 +1,6 @@
 ---
-title: "Install ImageMagick & imagick PHP extension to cPanel"
-description: "Step 1. Install imagemagick on the server: To check if installed: Step 2. Install the imagick PHP extension to all PHP versions on the cPanel server: Test…"
+title: "Install ImageMagick and the imagick PHP extension on cPanel"
+description: "Install ImageMagick on a cPanel server and add the imagick extension to every EasyApache PHP version with one pecl loop, then check that each version loads it."
 date: "2023-03-07T13:43:04+00:00"
 updated: "2023-03-09T13:26:33+00:00"
 categories: ["cp"]

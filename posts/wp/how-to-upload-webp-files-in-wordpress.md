@@ -1,9 +1,10 @@
 ---
-title: "How to Upload webp files 🖼️ in WordPress"
-description: "To enable webp file extension add the following code to your active theme's functions.php file:"
+title: "Allow WebP uploads and thumbnails in WordPress"
+description: "Enable WebP image uploads in older WordPress versions with a functions.php snippet that adds the MIME type and shows WebP thumbnails in the media library."
 date: "2021-01-01T21:00:00+00:00"
 updated: "2021-03-13T16:33:21+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/webp.png"
 ---
 

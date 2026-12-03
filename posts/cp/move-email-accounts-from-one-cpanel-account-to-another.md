@@ -1,6 +1,6 @@
 ---
 title: "Move email accounts from one cPanel account to another"
-description: "Moving email accounts along with all emails from one cPanel to another can be done in two ways: IMAPSync – you need access to a terminal and passwords for…"
+description: "Move email accounts with all their messages between two cPanel accounts: copy the mail folders with File Manager or FTP, or sync them over IMAP with imapsync."
 date: "2022-05-19T15:28:00+00:00"
 updated: "2022-04-29T15:53:30+00:00"
 categories: ["cp"]

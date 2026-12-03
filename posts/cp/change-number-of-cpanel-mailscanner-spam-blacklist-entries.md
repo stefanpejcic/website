@@ -1,6 +1,6 @@
 ---
-title: "Change number of cPanel MailScanner Spam Blacklist entries"
-description: "ConfigServer MailScanner by default enables maximum 30 entries per cPanel account in their Whitelist and Blacklist. To increase this setting.."
+title: "Raise the MailScanner blacklist and whitelist limit in cPanel"
+description: "ConfigServer MailScanner allows only 30 blacklist and whitelist entries per cPanel account by default. Where to raise the limit in the WHM front-end settings."
 date: "2021-08-30T18:24:15+00:00"
 updated: "2021-10-04T19:33:47+00:00"
 categories: ["cp"]

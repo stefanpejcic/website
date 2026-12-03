@@ -1,9 +1,10 @@
 ---
-title: "Scheduled restart 🔄 of SQL server"
-description: "As you may notice, Microsoft SQL Server will gradually consume more and more memory after it starts…Most people (myself included) will wonder if this…"
+title: "Scheduled restart of SQL Server with a batch file"
+description: "SQL Server keeps taking more memory, which is normal. A small batch file and Windows Task Scheduler restart SQL Server and SQL Agent during off-hours."
 date: "2021-02-23T14:55:00+00:00"
 updated: "2021-03-06T08:48:02+00:00"
 categories: ["db", "ms-sql"]
+tags: ["Windows"]
 image: "/blog/media/2021/02/SQL-Server-2016-release-What-new-does-it-have-to-offer-Analytics-....png"
 ---
 

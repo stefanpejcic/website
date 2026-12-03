@@ -1,9 +1,10 @@
 ---
-title: "yet another variation of the CMSmap – WordPress Shell"
-description: "Noticed a file named wp-logn.php file in the plugins directory that was trying to pass as a WordPress plugin, with the following code:"
+title: "A CMSmap WordPress shell variant hidden as wp-logn.php"
+description: "A variant of the CMSmap PHP web shell disguised as wp-logn.php in the WordPress plugins folder: its login page and what it lets an attacker do on the server."
 date: "2021-02-09T18:46:00+00:00"
 updated: "2021-03-15T18:47:47+00:00"
 categories: ["wp"]
+tags: ["Malware", "PHP"]
 image: "/blog/media/2021/03/shell.png"
 ---
 

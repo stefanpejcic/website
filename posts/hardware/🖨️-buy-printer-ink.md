@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Buy Printer Ink"
-description: "If you use a printer, then at some point you are going to run out of ink. You will need to replace your printer ink cartridge in order to keep printing.…"
+title: "Buying printer ink: original or compatible cartridges?"
+description: "Original or third-party ink cartridges? What to compare when buying printer ink, and why the cost of cartridges matters when you choose a new printer."
 date: "2021-01-03T13:13:55+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

@@ -1,6 +1,6 @@
 ---
 title: "aaPanel security log is vulnerable to stored XSS"
-description: "Aapanel has a Security log that records all bruteforce attempts and failed logins, however, if an attacker changes the request header, malicious code will be…"
+description: "aaPanel's Security log shows request headers of failed logins without escaping them, so an attacker can store JavaScript that runs when the admin opens the log."
 date: "2022-04-19T10:01:00+00:00"
 updated: "2022-04-13T10:02:37+00:00"
 categories: ["aapanel"]

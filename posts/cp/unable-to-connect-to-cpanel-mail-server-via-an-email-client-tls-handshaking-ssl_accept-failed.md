@@ -1,6 +1,7 @@
 ---
-title: "Unable to connect to cPanel mail server via an email client: TLS handshaking: SSL_accept() failed"
-description: "The message is pretty self-explanatory: the email client is trying to initiate a connection via older and unsafe protocol. In WHM you can set the minimum SSL &…"
+title: "Email client can't connect to cPanel: TLS handshaking SSL_accept() failed"
+seo_title: "Email client can't connect to cPanel: SSL_accept() failed"
+description: "Outlook can't connect to a cPanel mail server and the log shows 'TLS handshaking: SSL_accept() failed'. The client uses old protocols; the options are explained."
 date: "2020-04-07T18:09:00+00:00"
 updated: "2021-04-07T18:23:27+00:00"
 categories: ["cp"]

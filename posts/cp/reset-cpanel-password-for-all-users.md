@@ -1,8 +1,9 @@
 ---
-title: "Reset cPanel password for All users"
-description: "Script to change every cPanel password on the server and stores the credentials in a new file."
+title: "Reset the password of every cPanel user with a script"
+description: "A bash script that sets a new random password for every cPanel account on the server, updates their MySQL passwords and saves the credentials to a file."
 date: "2021-01-28T18:33:09+00:00"
 categories: ["cp"]
+tags: ["Bash scripting", "Security"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

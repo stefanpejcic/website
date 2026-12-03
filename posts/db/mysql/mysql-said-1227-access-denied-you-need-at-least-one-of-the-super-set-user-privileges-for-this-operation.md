@@ -1,8 +1,9 @@
 ---
-title: "MySQL said: #1227 – Access denied; you need (at least one of) the SUPER, SET USER privilege(s) for this operation"
-description: "MySQL said: #1227 - Access denied; you need (at least one of) the SUPER, SET USER privilege(s) for this operation"
+title: "phpMyAdmin #1227: you need the SUPER, SET USER privilege"
+description: "Adding a routine in phpMyAdmin on cPanel failed with '#1227 Access denied; you need the SUPER, SET USER privilege'. Enabling the event scheduler fixed it."
 date: "2023-04-04T18:49:27+00:00"
 categories: ["mysql", "cp"]
+tags: ["phpMyAdmin", "cPanel"]
 image: "/blog/media/2023/04/chrome_wdRKKXTBHJ.png"
 ---
 

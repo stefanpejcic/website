@@ -1,10 +1,10 @@
 ---
-title: "❌ Uninstall Apache Tomcat 10.0 Application Server"
-description: "You can uninstall Apache Tomcat from either a Windows or Linux server with the following steps: Step 1: Stop the Tomcat service On Windows: On the machine…"
+title: "Uninstall Apache Tomcat 10 on Windows or Linux"
+description: "Remove Apache Tomcat 10 completely: stop the Tomcat service, uninstall the program and delete the installation folder, on Windows and on Linux."
 date: "2020-07-15T20:03:28+00:00"
 updated: "2020-08-07T17:33:26+00:00"
 categories: ["tomcat", "apache"]
-tags: ["Apache"]
+tags: ["Tomcat", "Windows"]
 image: "/blog/media/2020/07/maxresdefault.jpg"
 ---
 

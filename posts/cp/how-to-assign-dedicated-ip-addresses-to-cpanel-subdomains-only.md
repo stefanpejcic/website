@@ -1,6 +1,6 @@
 ---
-title: "How to Assign Dedicated IP Addresses to cPanel Subdomains only"
-description: "Step 1. Add the dedicated IP address to the user’s subdomain file. Note: username represents the user who requires that each subdomain use a dedicated IP…"
+title: "Assign a dedicated IP to a cPanel subdomain only"
+description: "Give a subdomain its own IP on cPanel while the main domain stays shared: edit the subdomain's userdata file, rebuild Apache and reserve the IP in WHM."
 date: "2023-05-01T12:18:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/05/image.png"

@@ -1,6 +1,7 @@
 ---
-title: "PHP handlers Compared"
-description: "HP handlers are Apache modules that interpret and run PHP code. Using right PHP handler on your website can have a huge impact on the overall performance."
+title: "PHP handlers compared: CGI, DSO, suPHP, FastCGI, LSAPI, PHP-FPM"
+seo_title: "PHP handlers compared: DSO vs suPHP vs FastCGI vs PHP-FPM"
+description: "CGI, DSO, suPHP, FastCGI, LSAPI and PHP-FPM compared: how each PHP handler runs code on cPanel, who owns the processes, and which is fastest and most secure."
 date: "2021-06-14T19:01:35+00:00"
 updated: "2021-06-26T09:43:46+00:00"
 categories: ["cp", "apache", "linux", "php"]

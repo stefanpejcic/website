@@ -1,9 +1,10 @@
 ---
-title: "How to 🔄 re-install WordPress"
-description: "Here is how to re-install WordPress in under 5 minutes! From the current WordPress installation delete everything except the wp-content folder and the…"
+title: "Reinstall WordPress core in 5 minutes without losing content"
+description: "Reinstall WordPress core files by hand and keep your site: delete everything except wp-content and wp-config.php and upload a fresh WordPress copy."
 date: "2021-03-01T20:14:10+00:00"
 updated: "2021-03-06T08:46:51+00:00"
 categories: ["wp"]
+tags: ["Malware"]
 image: "/blog/media/2021/03/9.png"
 ---
 

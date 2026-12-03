@@ -1,8 +1,9 @@
 ---
-title: "Domain has an outgoing mail hold. Message will be reattempted later."
-description: "Here is how to solve the following error message: Domain has an outgoing mail hold. Message will be reattempted later. grep the cPanel username / email…"
+title: "Fix 'Domain has an outgoing mail hold' in cPanel"
+description: "Emails stuck with 'Domain has an outgoing mail hold. Message will be reattempted later'? Remove the hold from the cPanel hold files or release it with whmapi1."
 date: "2021-09-27T15:50:09+00:00"
 categories: ["cp"]
+tags: ["Email", "Exim"]
 image: "/blog/media/2021/09/image-5.png"
 ---
 

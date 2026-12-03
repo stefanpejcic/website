@@ -1,10 +1,10 @@
 ---
-title: "How to Install dig on Windows 10"
-description: "dig stands for Domain Information Groper and it’s a DNS lookup tool that is popular on Linux. The Windows NSLookup tool is the same DNS tool for Windows.…"
+title: "Install dig on Windows 10"
+description: "Get the dig DNS lookup tool on Windows 10: download BIND from ISC, install only the tools, add them to PATH and run dig queries from the command prompt."
 date: "2020-10-15T18:11:00+00:00"
 updated: "2020-10-24T10:36:11+00:00"
 categories: ["win"]
-tags: ["DNS", "BIND"]
+tags: ["DNS", "BIND", "Windows"]
 image: "/blog/media/2020/11/dig.png"
 ---
 

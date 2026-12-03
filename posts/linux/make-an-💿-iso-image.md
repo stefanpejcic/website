@@ -1,6 +1,6 @@
 ---
-title: "Make an 💿 ISO image"
-description: "To make an ISO from your CD/DVD, place the media in your drive but do not mount it. If it automounts, unmount it. To make an ISO from files on your hard…"
+title: "Make an ISO image on Linux with dd and mkisofs"
+description: "Create an ISO image from a CD or DVD with dd, or from a folder of files with mkisofs, then mount the ISO to check it, all from the Linux command line."
 date: "2021-01-27T09:34:10+00:00"
 updated: "2021-01-27T09:34:10+00:00"
 categories: ["linux"]

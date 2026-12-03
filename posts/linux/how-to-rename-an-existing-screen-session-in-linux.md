@@ -1,6 +1,6 @@
 ---
-title: "How to rename an existing screen session in Linux?"
-description: "To create a named session use: to list all session: to rename an active session use -X sessionname where: rename an existing session in linux"
+title: "Rename an existing screen session on Linux"
+description: "Create named screen sessions, list them with screen -ls, and rename a running session with screen -S old -X sessionname new without stopping it."
 date: "2021-05-20T19:04:00+00:00"
 updated: "2021-05-25T19:15:10+00:00"
 categories: ["linux"]

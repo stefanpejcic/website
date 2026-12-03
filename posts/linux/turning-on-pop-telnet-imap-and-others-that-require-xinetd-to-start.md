@@ -1,6 +1,6 @@
 ---
-title: "Turning on POP, telnet, IMAP & others that require xinetd to start"
-description: "This may be a small document but for the newbie, it’s painful trying to do it through a text screen. Here’s how: at the prompt type cd /etc/xinetd.d press…"
+title: "Enable POP3, IMAP and telnet services with xinetd"
+description: "Turn on POP3, IMAP, telnet and other xinetd services on older Linux: set disable = no in each file in /etc/xinetd.d and restart xinetd."
 date: "2021-01-27T08:21:27+00:00"
 categories: ["linux"]
 tags: ["Email"]

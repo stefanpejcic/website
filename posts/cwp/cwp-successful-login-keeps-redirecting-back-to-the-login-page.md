@@ -1,11 +1,11 @@
 ---
-title: "CWP Successful login keeps redirecting back to the login page"
-description: "A strange problem with the CentOS Web panel was caused by 100% disk usage. The user gets redirected to the login page despite the fact that the login was…"
+title: "CWP login keeps redirecting back to the login page"
+description: "CentOS Web Panel accepted the login but kept returning to the login page. A full disk and an nginx PID error in cwpsrv were the cause; here is the fix."
 date: "2022-04-07T09:19:00+00:00"
 updated: "2022-04-08T09:32:12+00:00"
 categories: ["cwp"]
 image: "/blog/media/2022/04/chrome_CbDAYeao73.png"
-tags: ["Nginx"]
+tags: ["Disk space & inodes", "Nginx"]
 ---
 
 A strange problem with the CentOS Web panel was caused by 100% disk usage. The user gets redirected to the login page despite the fact that the login was successful.

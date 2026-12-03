@@ -1,6 +1,6 @@
 ---
-title: "How to generate SSL and enable HTTPS protocol with Apache 2 on Ubuntu 21"
-description: "In this article We will generate SSL and then enable HTTPS on Apache with Ubuntu 21.04"
+title: "Enable HTTPS on Apache with a free SSL on Ubuntu"
+description: "Get a free SSL certificate with acme.sh on Ubuntu, add it to the Apache virtual host and enable the ssl and headers modules to serve the site over HTTPS."
 date: "2022-03-24T18:15:00+00:00"
 updated: "2022-03-25T15:28:50+00:00"
 categories: ["linux"]

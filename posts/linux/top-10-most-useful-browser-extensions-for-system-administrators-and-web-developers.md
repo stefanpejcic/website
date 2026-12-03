@@ -1,6 +1,6 @@
 ---
-title: "Top 10 most useful browser extensions for System Administrators and Web Developers"
-description: "Here is a list of the top 10 most useful browser extensions that I use daily, and hopefully some other System Administrators and Web Developers will find…"
+title: "10 browser extensions for sysadmins and web developers"
+description: "The browser extensions I use every day as a sysadmin: ad blocker, dark mode, IPvFoo, color picker, Grepper, SVG grabber, Grammarly, BuiltWith and kproxy."
 date: "2021-04-15T14:34:00+00:00"
 updated: "2022-04-13T14:24:00+00:00"
 categories: ["linux"]

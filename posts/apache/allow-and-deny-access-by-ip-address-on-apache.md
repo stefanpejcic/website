@@ -1,7 +1,6 @@
 ---
-title: "Allow and 🚫 Deny access by IP address on Apache"
-seo_title: "Allow and Deny access by IP address on Apache"
-description: "On Apache you can restrict access by IP address in either the virtualhost directives or the .htaccess files."
+title: "Allow and deny access by IP address on Apache"
+description: "How to block an IP address or allow only selected IPs on Apache, with Require and Allow/Deny rules for the virtual host or a .htaccess file, for 2.2 and 2.4."
 date: "2020-04-21T20:40:00+00:00"
 updated: "2021-03-06T07:52:05+00:00"
 categories: ["apache"]

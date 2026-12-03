@@ -1,11 +1,11 @@
 ---
-title: "Exclude ai1wm-backup folder from Softaculous backups"
-description: "How to exclude ai1wm-backup folder from Softaculous backups"
+title: "Exclude the ai1wm-backups folder from Softaculous backups"
+description: "Stop Softaculous backups from including All-in-One WP Migration .wpress files with a filter hook, on cPanel and other panels, to keep backups small."
 date: "2022-04-13T10:02:00+00:00"
 updated: "2022-03-10T10:35:02+00:00"
 categories: ["wp", "cp", "linux"]
 image: "/blog/media/2022/03/image-17.png"
-tags: ["Backups", "Softaculous"]
+tags: ["Softaculous", "Backups"]
 ---
 
 For WordPress websites that use both Softaculous backups and AllInOne Migration plugin backups, Softaculous backups include the .wpress files created by the ai1wm plugin and therefore this will significantly increase the size of Softaculous backup files. To exclude ai1wm-backup folder from Softaculous backups SSH into your server and navigate to the following path:

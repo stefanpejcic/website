@@ -1,6 +1,6 @@
 ---
-title: "High Physical Memory Usage for cPanel users without running processes"
-description: "Here is how to fix high physical memory usage for cPanel users without any running processes. Memory Usage cPanel In cPanel graphs on the right sidebar…"
+title: "High physical memory usage in cPanel with no processes running"
+description: "cPanel shows high Physical Memory Usage for a user with no running processes because the graph counts cached memory. How to check the LVE and drop the cache."
 date: "2021-06-29T17:15:10+00:00"
 updated: "2023-01-13T09:46:43+00:00"
 categories: ["cp", "linux"]

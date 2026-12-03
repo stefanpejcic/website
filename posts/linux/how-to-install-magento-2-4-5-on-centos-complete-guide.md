@@ -1,10 +1,10 @@
 ---
-title: "How to Install Magento 2.4.5 on CentOS (Complete Guide)"
-description: "In this guide, I will be installing Magento 2.4.5 on a cPanel server where ElasticSearch has been installed. Before proceeding to the next step make sure…"
+title: "Install Magento 2.4.5 on CentOS with cPanel"
+description: "Install Magento 2.4.5 on a CentOS cPanel server with Elasticsearch: get the Marketplace keys, create the project with Composer and a database, then install."
 date: "2022-11-14T12:24:00+00:00"
 updated: "2022-11-16T14:28:02+00:00"
 categories: ["linux"]
-tags: ["CentOS"]
+tags: ["CentOS", "PHP", "cPanel"]
 image: "/blog/media/2022/11/image-1.png"
 ---
 

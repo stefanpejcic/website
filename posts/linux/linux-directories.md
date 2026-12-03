@@ -1,6 +1,6 @@
 ---
-title: "Linux 📁 Directories"
-description: "/etc = system & application settings /etc/skel = “skeleton” files used to create user accounts /lib = security files, system modules, & libraries…"
+title: "Linux directories and what they are for"
+description: "A short list of the main Linux directories and what each one holds: /etc, /etc/skel, /lib, /opt, /usr/lib, the documentation folders and /var."
 date: "2022-08-12T09:25:47+00:00"
 updated: "2022-08-12T09:25:47+00:00"
 categories: ["linux"]

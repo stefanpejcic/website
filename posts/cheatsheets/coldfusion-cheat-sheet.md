@@ -1,6 +1,6 @@
 ---
 title: "ColdFusion Cheat Sheet"
-description: "This is a quick and dirty cheatsheet for Adobe ColdFusion 10+, many snippets can be used on the older version. Set Variables Use cfset to create a…"
+description: "ColdFusion cheat sheet for CF 10 and later: variables, output, arrays, loops, structures, queries, logging and security snippets in CFML, ready to copy."
 date: "2020-07-12T07:01:00+00:00"
 updated: "2022-08-13T09:47:33+00:00"
 categories: ["cheatsheets", "cf"]

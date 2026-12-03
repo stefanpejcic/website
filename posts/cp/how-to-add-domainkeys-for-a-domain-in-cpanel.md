@@ -1,9 +1,10 @@
 ---
-title: "How to add Domainkeys for a Domain in cPanel"
-description: "“DomainKeys” is an anti-spam software application that uses a public key, cryptography to authenticate the sender’s domain. cPanel offers a installer…"
+title: "Add DomainKeys (DKIM) for a domain in cPanel"
+description: "Create DomainKeys for one domain or every domain on a cPanel server with the domain_keys_installer script, and what to do when DNS is hosted elsewhere."
 date: "2021-01-13T06:24:00+00:00"
 updated: "2021-02-13T06:26:09+00:00"
 categories: ["cp"]
+tags: ["Email", "DNS", "Spam"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

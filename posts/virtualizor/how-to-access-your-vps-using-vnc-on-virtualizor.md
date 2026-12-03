@@ -1,8 +1,9 @@
 ---
-title: "How to access your VPS using VNC on Virtualizor (and common errors)"
-description: "In an emergency, such as when a firewall blocks your IP or the Internet connection on your VPS is down, and you are unable to access your VPS via SSH, you…"
+title: "Access a VPS with VNC in Virtualizor (and common errors)"
+description: "Can't SSH into your VPS? Connect through Virtualizor's noVNC console or a VNC viewer, find the VNC login details and fix the common VNC errors."
 date: "2022-11-27T19:11:42+00:00"
 categories: ["virtualizor", "linux"]
+tags: ["SSH", "Networking"]
 image: "/blog/media/2022/11/image-11.png"
 ---
 

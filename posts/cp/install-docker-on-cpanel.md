@@ -1,11 +1,11 @@
 ---
 title: "Install Docker on cPanel"
-description: "Side note: I think it’s a bad idea to run Docker on cPanel because, if a user is given root access inside the container, they are just one kernel exploit…"
+description: "Install Docker on a cPanel server with the official script, enable it at boot and whitelist the Docker network in CSF, plus why it can be a security risk."
 date: "2022-08-17T14:39:00+00:00"
 updated: "2022-08-05T14:47:41+00:00"
 categories: ["cp", "docker"]
 image: "/blog/media/2022/08/install-docker-on-cpanel.png"
-tags: ["CSF Firewall"]
+tags: ["CSF Firewall", "Security"]
 ---
 
 Side note: I think it’s a bad idea to run Docker on cPanel because, if a user is given root access inside the container, they are just one kernel exploit away from gaining control of the entire server.

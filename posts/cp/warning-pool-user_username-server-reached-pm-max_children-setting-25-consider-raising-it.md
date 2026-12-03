@@ -1,10 +1,10 @@
 ---
-title: "WARNING: [pool user_USERNAME] server reached pm.max_children setting (25), consider raising it"
-description: "On cPanel server customer reported issues accessing webmail: and cpanel error log shows: To resolve this, we cna either increase the default limit…"
+title: "cPanel: server reached pm.max_children setting, consider raising it"
+description: "Webmail stopped responding and PHP-FPM logged 'server reached pm.max_children setting (25)'. Raise the limit for one user with a .php-fpm.yaml file in cPanel."
 date: "2026-09-14T15:10:22+00:00"
 categories: ["cp"]
 image: "/blog/media/2026/09/Screen-Shot-2020-06-23-at-09.57.51.png"
-tags: ["PHP-FPM"]
+tags: ["PHP-FPM", "Logs"]
 ---
 
 On cPanel server customer reported issues accessing webmail:

@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Label Printing"
-description: "There are a number of different options for printing labels for identification purposes, addressing envelopes, placing barcodes on products, and for other…"
+title: "Label printing: label maker or normal printer?"
+description: "Print labels for envelopes, barcodes or products on label sheets with a normal printer or with a dedicated label printer, and when each one makes more sense."
 date: "2021-01-03T13:10:41+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

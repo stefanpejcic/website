@@ -1,10 +1,10 @@
 ---
-title: "Setting up an SMS server on Ubuntu 21.04 using Minicom"
-description: "I have an SMS booking app running on Ubuntu and will be setting up SMS autoresponder using a HUAWEI Mobile Modem E1550. Remove PIN from the SIM card SIM…"
+title: "Set up an SMS server on Ubuntu with a Huawei modem and Minicom"
+description: "Send SMS from Ubuntu with a Huawei E1550 USB modem: remove the SIM PIN, unlock the modem, set up Minicom as a service and send a test message."
 date: "2023-03-22T10:19:56+00:00"
 updated: "2023-02-24T09:50:46+00:00"
 categories: ["linux"]
-tags: ["Ubuntu", "Debian"]
+tags: ["Ubuntu"]
 image: "/blog/media/2022/05/modem-unlocker-huawei.png"
 ---
 

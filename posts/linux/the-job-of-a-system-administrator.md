@@ -1,9 +1,10 @@
 ---
-title: "The job of a 👨‍💻System Administrator"
-description: "A system administrator has quickly become one of the most important jobs in any company. Virtually all businesses these days rely heavily on their…"
+title: "What does a system administrator do?"
+description: "The duties of a system administrator, the skills and education the job needs, and what System Administrator Appreciation Day is about."
 date: "2018-01-18T12:27:00+00:00"
 updated: "2021-01-03T12:39:06+00:00"
 categories: ["linux"]
+tags: ["Security", "Networking"]
 image: "/blog/media/2018/01/matrix-434035_1920.jpg"
 ---
 

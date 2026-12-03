@@ -1,8 +1,9 @@
 ---
-title: "👨‍💻 Network Administrator"
-description: "A network administrator is a professional who works with computer networks, often alongside other networking specialists such as network engineers. The…"
+title: "What does a network administrator do?"
+description: "What a network administrator does day to day: keeping the network running, configuring and monitoring hardware and software, and how the role differs from an engineer."
 date: "2021-01-03T12:52:23+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

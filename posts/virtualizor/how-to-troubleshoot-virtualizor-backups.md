@@ -1,11 +1,11 @@
 ---
-title: "How to Troubleshoot Virtualizor backups"
-description: "Because the Virtualizor interface allows you to see backup logs only for the last 50 backups, I recommend using the terminal instead. To check if a backup…"
+title: "Troubleshoot Virtualizor VPS backups"
+description: "Find out why Virtualizor backups are missing or failing: check the .inf and .img files and logs in the terminal, and fix the common backup errors."
 date: "2022-06-26T10:53:22+00:00"
 updated: "2022-10-04T10:40:59+00:00"
 categories: ["virtualizor"]
 image: "/blog/media/2022/06/vps-log-error.png"
-tags: ["Backups", "Logs"]
+tags: ["Backups", "Logs", "Disk space & inodes"]
 ---
 
 Virtualizor saves backups for each VPS in two files:

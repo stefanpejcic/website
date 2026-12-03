@@ -1,6 +1,6 @@
 ---
-title: "Change Folder Permissions using PHP"
-description: "The following PHP script shows how you can do this using PHP’s ftp_site command. This script only changes the permissions one way (to 777), it doesn’t change…"
+title: "Change folder permissions from PHP over FTP"
+description: "Let visitors upload files by temporarily changing a folder's permissions from PHP: connect over FTP, run chmod with ftp_site, then log off."
 date: "2022-02-22T13:13:00+00:00"
 updated: "2022-01-01T13:23:23+00:00"
 categories: ["php"]

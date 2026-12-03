@@ -1,6 +1,6 @@
 ---
-title: "Failed to lookup mailbox status: Mailbox doesn’t exist"
-description: "Error Failed to lookup mailbox status: Mailbox doesn’t exist appears when trying to access the Email Disk Usage section in cPanel. This utility allows you…"
+title: "cPanel Email Disk Usage: Failed to lookup mailbox status"
+description: "cPanel's Email Disk Usage showed 'Failed to lookup mailbox status: Mailbox doesn't exist' for a deleted account. Leftover files in etc/domain were the cause."
 date: "2021-10-10T18:55:00+00:00"
 updated: "2021-10-07T19:18:34+00:00"
 categories: ["cp"]

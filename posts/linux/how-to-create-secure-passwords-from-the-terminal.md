@@ -1,9 +1,10 @@
 ---
-title: "How to Create Secure Passwords from the Terminal"
-description: "Studies on passwords show that people are still using the same passwords even through several years.The worst passwords are the same. This is a danger in…"
+title: "Generate secure passwords in the Linux terminal"
+description: "Create strong random passwords from the Linux command line with makepasswd and pwgen, including long passwords and secure mode for the strongest ones."
 date: "2022-01-04T00:14:00+00:00"
 updated: "2022-01-01T00:21:34+00:00"
 categories: ["linux"]
+tags: ["Security"]
 image: "/blog/media/2022/01/passwd-generate-terminal.png"
 ---
 

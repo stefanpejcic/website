@@ -1,6 +1,6 @@
 ---
-title: "How to Enable Basic cPanel End-User Security"
-description: "The following tips will help you increase your server’s security for end users, for both cPanel and FTP."
+title: "Basic cPanel security for end users: SSL, brute force, policies"
+description: "Protect cPanel users' accounts: force SSL for cPanel, WHM and Webmail logins, enable brute-force protection and set password and IP security policies in WHM."
 date: "2022-08-12T10:37:59+00:00"
 updated: "2022-08-12T10:37:59+00:00"
 categories: ["cp"]

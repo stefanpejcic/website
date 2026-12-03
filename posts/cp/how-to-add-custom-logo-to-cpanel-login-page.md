@@ -1,9 +1,10 @@
 ---
-title: "How to add custom logo to cPanel login page"
-description: "To add a custom logo to the cPanel login page you can either overwrite the default cPanel logo or upload a new one from WHM. How to overwrite cPanel login…"
+title: "Add a custom logo to the cPanel login page"
+description: "Put your own logo on the cPanel login page: overwrite cpanel-logo.png on the server or upload a new logo in WHM Customization, without editing the theme."
 date: "2022-06-17T11:11:20+00:00"
 updated: "2022-06-14T11:11:45+00:00"
 categories: ["cp"]
+tags: ["WHM"]
 image: "/blog/media/2022/06/chrome_cIwEe6Mvbr.png"
 ---
 

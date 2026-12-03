@@ -1,6 +1,6 @@
 ---
 title: "Bring back Paper Lantern icons to Jupiter cPanel theme"
-description: "Jupiter is the name of the new default cPanel theme, and one of the most hated things about the new theme is the new icon style: jupiter cpanel theme…"
+description: "Don't like the new icons in cPanel's Jupiter theme? Copy the Paper Lantern icon set over the Jupiter icons with one command and get the old look back."
 date: "2023-06-17T10:33:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/06/image-1.png"

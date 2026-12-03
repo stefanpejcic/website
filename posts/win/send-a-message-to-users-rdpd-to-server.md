@@ -1,9 +1,10 @@
 ---
-title: "Send a message to users RDP’d to server"
-description: "There are already 2 users logged on a server via remote desktop protocol (RDP) and We want to ask them nicely to logout so that We can join. We will be…"
+title: "Send a message to users logged in over RDP"
+description: "Ask users on a Windows server to log off: send a pop-up message to every RDP session with msg * /server, with a time limit to acknowledge it."
 date: "2022-01-22T09:43:00+00:00"
 updated: "2022-01-01T09:50:17+00:00"
 categories: ["win"]
+tags: ["Windows"]
 image: "/blog/media/2022/01/msg.png"
 ---
 

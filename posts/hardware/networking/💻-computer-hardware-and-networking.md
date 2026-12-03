@@ -1,8 +1,9 @@
 ---
-title: "💻 Computer Hardware and Networking"
-description: "Many computer users use some type of network, whether it is simply by connecting to the internet through a modem or router, or by creating a home or…"
+title: "Computer hardware for networking: modems, routers and more"
+description: "The hardware a home or office network needs: modems, routers, hubs, network cards and cables, and what each device does when you connect computers together."
 date: "2021-01-03T13:02:40+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"
 ---
 

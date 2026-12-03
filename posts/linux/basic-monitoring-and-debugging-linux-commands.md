@@ -1,9 +1,10 @@
 ---
-title: "Basic Monitoring and Debugging Linux commands"
-description: "Here is a list of the most commanly used Linux commands for performance monitoring and debugging that will be helpful when you are working on Linux…"
+title: "Linux commands for monitoring and debugging a server"
+description: "A list of Linux commands for performance monitoring and debugging: top, ps, free, vmstat, iostat, netstat, lsof, SMART disk checks and the system logs."
 date: "2021-02-14T20:01:47+00:00"
 updated: "2021-02-15T10:57:37+00:00"
 categories: ["linux"]
+tags: ["Logs"]
 image: "/blog/media/2021/02/htop.png"
 ---
 

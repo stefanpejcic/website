@@ -1,6 +1,6 @@
 ---
-title: "Move email accounts from G-Suite to cPanel"
-description: "In this guide I will be using IMAPSync tool to move emails from G-Suite to cPanel. Step 1. Enable less secure apps on G-Suite To move email accounts from…"
+title: "Move email accounts from G Suite (Google Workspace) to cPanel"
+description: "Copy all emails from G Suite to cPanel with imapsync: allow less secure apps in Google Admin, run the sync per mailbox, then point the MX record to cPanel."
 date: "2022-05-04T14:42:31+00:00"
 updated: "2022-08-15T10:47:05+00:00"
 categories: ["cp"]

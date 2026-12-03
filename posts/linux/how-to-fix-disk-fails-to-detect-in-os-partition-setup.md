@@ -1,6 +1,6 @@
 ---
-title: "How to fix: 💿 Disk fails to detect in OS Partition Setup"
-description: "This is due to an existing or previously existing RAID configuration typically found in onboard RAID and configured in the BIOS."
+title: "Disks contain BIOS RAID metadata: fix for the OS installer"
+description: "The Linux installer ignores disks that 'contain BIOS RAID metadata'. Switch SATA to AHCI in the BIOS, wipe the old RAID metadata and relabel the disk."
 date: "2018-11-14T14:07:00+00:00"
 updated: "2020-12-27T18:22:21+00:00"
 categories: ["linux"]

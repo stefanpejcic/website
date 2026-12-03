@@ -1,11 +1,11 @@
 ---
-title: "Troubleshooting Inodes Usage on cPanel and CloudLinux"
-description: "An Inode is a data structure used to store the metadata of a file. in cPanel - inode number represents the collective number of files and folders present in…"
+title: "Find and reduce inode usage on cPanel and CloudLinux"
+description: "Check inode usage in cPanel and over SSH, find the folders with the most files, and lower it by emptying trash, clearing cache and deleting old emails."
 date: "2021-10-19T17:55:00+00:00"
 updated: "2021-10-02T17:58:55+00:00"
 categories: ["linux", "cp", "lsws"]
 image: "/blog/media/2021/10/K3jiBTVg82.png"
-tags: ["Disk space & inodes", "cPanel", "CloudLinux", "Email", "SSH"]
+tags: ["Disk space & inodes", "cPanel", "CloudLinux", "Email"]
 ---
 
 An [Inode](https://en.wikipedia.org/wiki/Inode) is a data structure used to store the metadata of a file. in cPanel – inode number represents the collective number of files and folders present in your web hosting account.

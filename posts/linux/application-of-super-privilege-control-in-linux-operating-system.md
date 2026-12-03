@@ -1,9 +1,10 @@
 ---
-title: "Application of Super Privilege Control in Linux Operating System"
-description: "In the Linux operating system, root has the highest authority and is also known as the owner of super authority. Operations that ordinary users cannot…"
+title: "Root and sudo on Linux: how superuser privileges work"
+description: "How root and ordinary users differ on Linux, how UIDs map to users, when root access is really needed and how sudo and /etc/sudoers limit it."
 date: "2021-02-14T19:55:52+00:00"
 updated: "2021-02-14T19:55:52+00:00"
 categories: ["linux"]
+tags: ["Security", "File permissions"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

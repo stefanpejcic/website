@@ -1,6 +1,6 @@
 ---
-title: "Checking memory usage with free"
-description: "free utility shows the amount of free / used memory. free The biggest misinterpretations that I’ve seen on both Windows and Linux systems are with the…"
+title: "Linux free command: understand used, cached and available memory"
+description: "Read the output of free correctly: what used, buff/cache, swap and available memory mean, and why cached memory isn't really used memory on Linux."
 date: "2020-02-11T18:45:00+00:00"
 updated: "2021-05-11T19:18:38+00:00"
 categories: ["linux"]

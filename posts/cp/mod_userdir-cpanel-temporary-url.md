@@ -1,8 +1,9 @@
 ---
-title: "mod_userdir – cPanel temporary URL"
-description: "For servers where ‘mod_userdir’ module is enabled, you can access your websites via temporary URLs instead of the domain name. The format of this…"
+title: "cPanel temporary URL with mod_userdir (~user)"
+description: "Open a cPanel site before DNS points to it at https://server-ip/~user/ with mod_userdir, and allow it for selected users in WHM's mod_userdir Tweak."
 date: "2021-01-17T09:58:37+00:00"
 categories: ["cp"]
+tags: ["Apache"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

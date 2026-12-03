@@ -1,6 +1,6 @@
 ---
-title: "List all Subdomains, Addon domains and Aliases for a cPanel account"
-description: "Here are 2 ways to list all domaind for a cPanel account, including: Subdomains, Addon domains, Aliases and Parked domains."
+title: "List all subdomains, addon domains and aliases of a cPanel account"
+description: "See every domain a cPanel account has, including subdomains, addon domains, aliases and parked domains, in cPanel's Domains page or in the userdata main file."
 date: "2021-05-20T17:26:00+00:00"
 updated: "2022-08-15T10:41:31+00:00"
 categories: ["cp"]

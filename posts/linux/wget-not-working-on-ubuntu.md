@@ -1,6 +1,6 @@
 ---
-title: "wget not working on Linux 😲"
-description: "By default wget uses an uncommon user-agent Wget/VERSION, which due to various security policies some servers are blocking. To solve this, specify the…"
+title: "wget not working? Set a user agent"
+description: "Some servers block wget's default Wget/VERSION user agent. Pass a browser user agent like Mozilla/5.0 with wget -U and the download works again."
 date: "2021-05-25T19:01:47+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/05/998C1D22-1144-11E4-80EC-0DC15E2B53EB.png"

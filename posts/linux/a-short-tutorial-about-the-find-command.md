@@ -1,9 +1,10 @@
 ---
-title: "A short tutorial about the 🔍 find command"
-description: "I recently wrote a letter to my congressperson. I don’t remember the name of the file, but I created it less than 7 days ago, it was smaller than 100k…"
+title: "Linux find command: search files by size, age and content"
+description: "Find a file you can't remember the name of: combine find's size and age filters with grep to search contents, and how find differs from locate."
 date: "2021-03-06T08:20:13+00:00"
 updated: "2021-03-06T08:20:13+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

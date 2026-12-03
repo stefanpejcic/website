@@ -1,9 +1,9 @@
 ---
-title: "node[175421]: pthread_create: Resource temporarily unavailable"
-description: "To resolve the problem, simply terminate all node processes for the user and start the application from the cPanel > NodeJS Application Manager."
+title: "Node.js on cPanel: pthread_create: Resource temporarily unavailable"
+description: "A Node.js app on cPanel returned 503 with 'pthread_create: Resource temporarily unavailable' in stderr.log. Kill the user's node processes and restart the app."
 date: "2023-08-28T10:15:50+00:00"
 categories: ["cp"]
-tags: ["Node.js"]
+tags: ["Node.js", "CloudLinux"]
 image: "/blog/media/2023/08/2023-08-28_12-15.png"
 ---
 

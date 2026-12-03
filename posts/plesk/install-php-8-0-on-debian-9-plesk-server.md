@@ -1,11 +1,11 @@
 ---
-title: "Install PHP 8.0 on Debian 9 Plesk Server"
-description: "To install PHP 8 on Debian 9 Plesk Server, add sury.org repository"
+title: "Install PHP 8.0 on a Debian 9 Plesk server"
+description: "Add PHP 8.0 to Plesk on Debian 9: add the sury.org repository, install the PHP 8.0 packages with apt and register them as FastCGI and FPM handlers in Plesk."
 date: "2020-12-14T17:32:00+00:00"
 updated: "2021-03-14T17:38:14+00:00"
 categories: ["plesk"]
 image: "/blog/media/2021/03/wordpress-php8-rilis-home.jpg"
-tags: ["PHP", "Debian"]
+tags: ["PHP", "PHP-FPM", "Debian"]
 ---
 
 To install PHP 8 on Debian 9 Plesk Server, add sury.org repository

@@ -1,6 +1,6 @@
 ---
-title: "🐧 Linux / Unix cp command"
-description: "cp command copies files from one location to another. Syntax Examples Copies the file1.txt in the current directory to the newdir directory. Copies the…"
+title: "Linux cp command: syntax, options and examples"
+description: "The Linux cp command explained: its syntax, the most useful options like -a, -r and --backup, and examples for copying files and whole directories."
 date: "2018-04-05T18:46:00+00:00"
 updated: "2021-03-06T08:02:44+00:00"
 categories: ["linux"]

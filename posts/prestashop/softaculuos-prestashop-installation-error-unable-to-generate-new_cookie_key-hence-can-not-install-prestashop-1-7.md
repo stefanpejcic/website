@@ -1,11 +1,11 @@
 ---
-title: "Softaculuos Prestashop installation error: Unable to generate new_cookie_key, hence can not install Prestashop 1.7"
-description: "How to fix Softaculuos Prestashop installation error: Unable to generate new_cookie_key, hence can not install Prestashop 1.7"
+title: "Softaculous: Unable to generate new_cookie_key for PrestaShop 1.7"
+description: "Installing PrestaShop 1.7 with Softaculous fails with 'Unable to generate new_cookie_key'. An existing .htaccess blocks it; rename it and run the install again."
 date: "2022-04-01T09:38:00+00:00"
 updated: "2022-03-09T10:15:59+00:00"
 categories: ["prestashop", "cp"]
 image: "/blog/media/2022/03/image-11.png"
-tags: ["Softaculous"]
+tags: ["Softaculous", ".htaccess", "cPanel"]
 ---
 
 When installing PrestaShop 1.7 via Softaculous auto-installer the following error is displayed: *Unable to generate new_cookie_key, hence can not install Prestashop 1.7*

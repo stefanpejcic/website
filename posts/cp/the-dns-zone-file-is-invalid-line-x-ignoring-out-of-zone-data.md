@@ -1,11 +1,11 @@
 ---
-title: "The DNS zone file is invalid. Line X: ignoring out-of-zone data"
-description: "When adding a new DNS records in cPanel > Zone Editor there is an error: Error: The DNS zone file is invalid. (Line 20: ignoring out-of-zone data…"
+title: "cPanel: The DNS zone file is invalid, ignoring out-of-zone data"
+description: "Fix 'The DNS zone file is invalid (ignoring out-of-zone data)' in cPanel's Zone Editor: find bad lines with named-checkzone and fix the zone template."
 date: "2022-05-07T14:20:00+00:00"
 updated: "2022-04-05T14:22:20+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/dns-zone-error-cpanel.png"
-tags: ["DNS"]
+tags: ["DNS", "BIND"]
 ---
 
 When adding a new DNS records in **cPanel &gt; Zone Editor** there is an error:

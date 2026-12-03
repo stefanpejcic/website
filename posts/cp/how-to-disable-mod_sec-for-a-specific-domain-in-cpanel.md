@@ -1,8 +1,9 @@
 ---
-title: "How to disable Mod_Sec for a specific domain in cPanel"
-description: "To disable mod_security COMPLETELY on cPanel domain, add the following line to the .htaccess file"
+title: "Disable ModSecurity for one domain in cPanel"
+description: "Turn ModSecurity off for a single domain on cPanel with a .htaccess line, disable only POST scanning, or use SecRuleEngine Off in the Apache virtual host."
 date: "2021-06-10T17:55:35+00:00"
 categories: ["cp"]
+tags: ["ModSecurity", ".htaccess"]
 image: "/blog/media/2021/03/modsecurity-disable-url.png"
 ---
 

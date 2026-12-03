@@ -1,6 +1,6 @@
 ---
-title: "What Is 💻 Computer Hardware"
-description: "Computer hardware includes the electronic, mechanical, magnetic and electrical components which together form a computer system. Computer hardware is used…"
+title: "What is computer hardware?"
+description: "Computer hardware explained: the electronic and mechanical parts of a computer, how they work with software, and why software sets minimum hardware requirements."
 date: "2021-01-03T12:57:58+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"

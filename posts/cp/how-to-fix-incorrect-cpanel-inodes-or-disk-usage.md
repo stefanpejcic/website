@@ -1,6 +1,6 @@
 ---
-title: "Fix Incorrect cPanel Inodes or Disk Usage"
-description: "To refresh the data for a single cpanel account simply delete the .cpanel/datastore directory for that account."
+title: "Fix wrong inode or disk usage numbers in cPanel"
+description: "cPanel still shows old disk or inode usage after a package change. Delete the account's .cpanel/datastore folder, or run fixquotas for every account at once."
 date: "2023-12-10T12:35:43+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/12/image.png"

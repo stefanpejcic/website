@@ -1,10 +1,10 @@
 ---
-title: "How to enable remote access to MongoDB 🍃 in cPanel"
-description: "Here is how to enable remote access to MongoDB: open port on the firewall, edit mongodb.conf, create admin user for mongodb"
+title: "Enable remote access to MongoDB on a cPanel server"
+description: "Allow remote connections to MongoDB on cPanel: open port 27017 in CSF, enable remote access in mongodb.conf, create an admin user and test with Compass."
 date: "2021-05-20T18:58:41+00:00"
 updated: "2021-06-10T18:22:56+00:00"
 categories: ["mongodb"]
-tags: ["Firewall", "Networking", "cPanel"]
+tags: ["Firewall", "CSF Firewall", "cPanel"]
 image: "/blog/media/2021/05/compass.png"
 ---
 

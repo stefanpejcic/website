@@ -1,6 +1,6 @@
 ---
-title: "✔️ Spell check documents in Linux using ispell"
-description: "You should really only run this command on text documents, not binary (Word, StarOffice, etc.) documents. At the command line, enter: The following screen…"
+title: "Spell check text files on Linux with ispell"
+description: "Check the spelling of a text file from the Linux terminal with ispell, which highlights mistakes and suggests fixes, and install the English dictionary."
 date: "2022-08-12T09:24:07+00:00"
 updated: "2022-08-12T09:24:07+00:00"
 categories: ["linux"]

@@ -1,6 +1,6 @@
 ---
-title: "⚠️ Restrict PostgreSQL users to only one session each"
-description: "Recently we had a case where we needed to limit the PostgreSQL user activities to only a single connection per user, and in this article I’m going to…"
+title: "Limit PostgreSQL users to one connection each"
+description: "Allow each PostgreSQL user only one session with CONNECTION LIMIT on the role, how the limit applies to existing sessions, and why superusers ignore it."
 date: "2020-07-16T11:36:15+00:00"
 updated: "2021-03-06T07:53:48+00:00"
 categories: ["postgresql"]

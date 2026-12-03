@@ -1,8 +1,9 @@
 ---
 title: "cPanel information disclosure via env.cgi file"
-description: "File /backend/env.cgi is accessible to any logged-in cPanel user and displays information such as cpanel password and cp_security_token"
+description: "An env.cgi file on cPanel showed every logged-in user the cPanel password and security token from the CGI environment. How the leak works and how to check."
 date: "2022-04-05T10:29:16+00:00"
 categories: ["cp", "linux"]
+tags: ["Security"]
 image: "/blog/media/2022/03/image-41.png"
 ---
 

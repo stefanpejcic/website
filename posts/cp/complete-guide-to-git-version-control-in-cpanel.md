@@ -1,6 +1,6 @@
 ---
 title: "Complete guide to Git Version Control in cPanel"
-description: "On cPanel Git can be used in two ways: clone a remote repository (e.g. from GitHub) to cPanel create a repository on cPanel and use it in a remote…"
+description: "Use Git Version Control in cPanel: clone a GitHub repository to your account or create one on cPanel and push to it from your PC, with the steps the docs skip."
 date: "2022-05-12T14:09:00+00:00"
 updated: "2022-04-08T12:16:04+00:00"
 categories: ["cp"]

@@ -1,6 +1,6 @@
 ---
-title: "List all cronjobs for all cPanel users"
-description: "To list all cronjobs for all users on a cPanel server use the following command"
+title: "List all cron jobs for all cPanel users"
+description: "Print the cron jobs of every user on a cPanel server with one loop over crontab or by reading /var/spool/cron, and check a single user's crontab."
 date: "2022-03-01T13:58:00+00:00"
 updated: "2022-09-22T13:01:08+00:00"
 categories: ["cp", "linux"]

@@ -1,6 +1,6 @@
 ---
-title: "Setting up ✉️ Sendmail quick method"
-description: "Here is how to set up Sendmail the quick method, but also you may want to also check out the better method for setting up Sendmail. Allowing SMTP (open…"
+title: "Set up Sendmail quickly: open port 25 and relay your domain"
+description: "Make Sendmail accept mail from the network on port 25 instead of only localhost, and allow relaying for your own domain and local network."
 date: "2021-02-04T08:42:00+00:00"
 updated: "2021-01-27T08:54:40+00:00"
 categories: ["linux"]

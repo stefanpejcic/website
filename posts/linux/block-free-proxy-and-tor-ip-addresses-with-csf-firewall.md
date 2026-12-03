@@ -1,6 +1,6 @@
 ---
-title: "Block Free Proxy and Tor IP Addresses with CSF Firewall"
-description: "To block Block Free Proxy and Tor IP Addresses with CSF Firewall edit /etc/csf/csf.blocklists and add this code."
+title: "Block open proxies and Tor exit nodes with CSF"
+description: "Block known open proxies and Tor exit nodes on your server by adding public IP blocklists to csf.blocklists, then restarting CSF and LFD to load them."
 date: "2023-02-15T11:09:24+00:00"
 updated: "2023-02-04T11:10:35+00:00"
 categories: ["linux"]

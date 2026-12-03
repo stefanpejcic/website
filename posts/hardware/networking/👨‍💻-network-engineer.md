@@ -1,8 +1,9 @@
 ---
-title: "👨‍💻 Network Engineer"
-description: "A network computer engineer is a computer professional who works with computer networks. Network engineers can design, set up, and manage computer…"
+title: "What does a network engineer do?"
+description: "What a network engineer does: designing, setting up and securing computer networks and fixing problems, plus the hours and on-call work the job involves."
 date: "2021-01-03T12:51:07+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

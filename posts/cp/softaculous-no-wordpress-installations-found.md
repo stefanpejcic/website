@@ -1,6 +1,6 @@
 ---
-title: "Softaculous: No WordPress installations found !"
-description: "I recently moved a WordPress website, and after that I attempted using Softaculous to access the admin panel, however the installation doesn’t import: I…"
+title: "Softaculous: No WordPress installations found after a move"
+description: "Softaculous couldn't import a moved WordPress site because DB_HOST in wp-config.php used an environment variable. Setting it to localhost fixed the import."
 date: "2022-08-21T15:28:15+00:00"
 categories: ["cp"]
 tags: ["Softaculous", "WordPress"]

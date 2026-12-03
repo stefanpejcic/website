@@ -1,6 +1,6 @@
 ---
-title: "All domains on a server have SSL issues by DDoS-Filter.domain"
-description: "SSL's issued by DDoS-Filter.domain is an indicator of DDoS protection triggered by a large number of connections to the server/data center."
+title: "All sites show SSL certificates issued by DDoS-Filter.domain"
+description: "Every site on a cPanel server suddenly showed a certificate from DDoS-Filter.domain. It means the provider's DDoS mitigation is filtering traffic to your IP."
 date: "2022-12-10T09:27:41+00:00"
 categories: ["linux", "cp"]
 tags: ["DDoS", "SSL/TLS"]

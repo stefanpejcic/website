@@ -1,6 +1,7 @@
 ---
-title: "Ceph RuntimeError: Failed to execute command: env DEBIAN_FRONTEND=noninteractive DEBIAN_PRIORITY=critical"
-description: "Encountered an error when deploying ceph cluster with the command: [ceph-node][DEBUG ] Err:1 http://us.archive.ubuntu.com/ubuntu xenial-updates/main amd64…"
+title: "ceph-deploy RuntimeError: Failed to execute command env DEBIAN_FRONTEND"
+seo_title: "Fix ceph-deploy 'Failed to execute command' on Ubuntu"
+description: "ceph-deploy failed with 'RuntimeError: Failed to execute command: env DEBIAN_FRONTEND=noninteractive' because apt couldn't fetch packages. The fix."
 date: "2022-03-09T16:57:00+00:00"
 updated: "2022-02-24T16:59:40+00:00"
 categories: ["linux"]

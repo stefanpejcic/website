@@ -1,6 +1,6 @@
 ---
-title: "Numbering Google Search Results"
-description: "Sometimes it’s convenient when looking at Google search results, to know the position in the ranking order for a particular URL or domain."
+title: "Number Google search results with a bookmarklet"
+description: "A small JavaScript bookmarklet that adds a rank number to each Google search result, so you can see where a site ranks without counting by hand."
 date: "2021-01-18T19:08:21+00:00"
 categories: ["seo"]
 image: "/blog/media/2021/01/Google-SEO-1.jpg"

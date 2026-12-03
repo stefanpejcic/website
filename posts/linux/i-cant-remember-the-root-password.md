@@ -1,9 +1,10 @@
 ---
-title: "I can’t remember the root password!"
-description: "When the LILO: prompt appears (or boot: prompt if you inserted a boot disk), enter: or When the bash# prompt appears, enter: This will then prompt you for…"
+title: "Forgot the root password? Reset it from LILO single user mode"
+description: "Reset a forgotten root password on older Linux systems: boot with linux single at the LILO prompt, run passwd and continue booting with Ctrl+D."
 date: "2021-01-27T10:14:37+00:00"
 updated: "2021-01-27T10:14:37+00:00"
 categories: ["linux"]
+tags: ["Security"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

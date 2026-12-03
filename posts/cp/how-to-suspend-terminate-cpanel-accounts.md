@@ -1,9 +1,10 @@
 ---
-title: "How to suspend / terminate cPanel accounts"
-description: "If you have a larger churn rate you probably have multiple user accounts that are not in use. In order to check suspended accounts go to: WHM > List…"
+title: "Suspend, unsuspend and terminate cPanel accounts from SSH"
+description: "List suspended cPanel accounts, suspend one with a reason, lock it so resellers can't unsuspend it, unsuspend it again, or terminate it with killacct."
 date: "2021-02-01T20:33:59+00:00"
 updated: "2021-05-11T17:25:04+00:00"
 categories: ["cp"]
+tags: ["WHM"]
 image: "/blog/media/2021/02/gif.gif"
 ---
 

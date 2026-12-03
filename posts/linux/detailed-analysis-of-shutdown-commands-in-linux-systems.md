@@ -1,6 +1,6 @@
 ---
-title: "Detailed analysis of shutdown commands in 🐧 Linux systems"
-description: "Some commonly used shutdown/restart commands under Linux are shutdown, halt, reboot, and init. They can all achieve the purpose of restarting the system…"
+title: "Linux shutdown, halt, reboot and init compared"
+description: "How the Linux shutdown, halt, reboot and init commands differ, which one shuts down safely, and the options for scheduling and warning logged-in users."
 date: "2017-02-23T19:26:00+00:00"
 updated: "2021-03-06T08:05:14+00:00"
 categories: ["linux"]

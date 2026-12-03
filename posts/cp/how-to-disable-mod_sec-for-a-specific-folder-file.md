@@ -1,6 +1,6 @@
 ---
-title: "How to disable Mod_Sec for a specific folder/file"
-description: "To do this, add following code to Apache VirtualHost entry for this web site."
+title: "Disable ModSecurity for a specific folder or file"
+description: "ModSecurity flags Elementor and Gutenberg edits in wp-admin as XSS. Turn it off only for admin-ajax.php and similar URLs in the Apache virtual host."
 date: "2021-03-06T10:14:29+00:00"
 updated: "2021-06-10T17:57:15+00:00"
 categories: ["cp", "apache", "linux"]

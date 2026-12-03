@@ -1,6 +1,6 @@
 ---
-title: "How to Enable / Disable VPS rescue mode in Virtualizor?"
-description: "Rescue mode can be used for a variety of things, including data recovery and OS restoration. How to Enable VPS rescue mode in Virtualizor? Step 1. Log in…"
+title: "Enable or disable VPS rescue mode in Virtualizor"
+description: "Use Virtualizor rescue mode to recover data or repair a VPS: enable it, log in to the temporary OS, mount the disk to reach your files, then disable it."
 date: "2022-07-19T07:21:55+00:00"
 updated: "2022-09-17T10:57:59+00:00"
 categories: ["virtualizor"]

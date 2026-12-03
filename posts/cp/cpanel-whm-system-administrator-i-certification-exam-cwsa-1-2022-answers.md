@@ -1,6 +1,6 @@
 ---
-title: "cPanel & WHM System Administrator I Certification Exam (CWSA-1) 2022 Answers"
-description: "NOTE: for updated answers please visit https://cpanelplugins.com/exams/ cPanel & WHM System Administrator I Certification (CWSA-1) Exam Answers: In a…"
+title: "cPanel CWSA-1 certification exam answers (2022)"
+description: "Questions and answers from the cPanel & WHM System Administrator I (CWSA-1) certification exam, covering MySQL, Apache, Exim, BIND and WHM tools, 2022 edition."
 date: "2022-10-06T15:05:11+00:00"
 updated: "2022-11-09T16:59:44+00:00"
 categories: ["cp"]

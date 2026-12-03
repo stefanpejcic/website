@@ -1,9 +1,10 @@
 ---
-title: "What is a sticky Bit and how to set it in Linux"
-description: "In this tutorial we will see about Sticky Bit, so what is a sticky Bit and how to set it in Linux? The sticky bit is set on directories to forbid all the…"
+title: "What is the sticky bit and how to set it on Linux"
+description: "The sticky bit stops users from deleting or renaming other users' files in a shared directory. Set it with chmod +t and test it, with examples."
 date: "2022-02-09T01:52:00+00:00"
 updated: "2022-02-10T11:21:42+00:00"
 categories: ["linux"]
+tags: ["File permissions"]
 image: "/blog/media/2022/01/executable-sticky-bit-permission.jpg.webp"
 ---
 

@@ -1,10 +1,11 @@
 ---
-title: "⚠️ ERROR [ModSecurity] unknown server variable while parsing: MULTIPART_STRICT_ERROR"
-description: "After installing LiteSpeed in our server, new uploads in WordPress websites (wp-content/uploads directory) are showing “nobody” permissions. If switched…"
+title: "LiteSpeed ModSecurity error: unknown server variable MULTIPART_STRICT_ERROR"
+seo_title: "Fix ModSecurity MULTIPART_STRICT_ERROR on LiteSpeed"
+description: "After switching to LiteSpeed, WordPress uploads were owned by nobody and the log showed MULTIPART_STRICT_ERROR. The fix was LiteSpeed's suEXEC setting."
 date: "2021-02-19T20:30:53+00:00"
 updated: "2021-03-06T08:49:27+00:00"
 categories: ["cp", "linux"]
-tags: ["ModSecurity", "LiteSpeed"]
+tags: ["ModSecurity", "LiteSpeed", "File permissions"]
 image: "/blog/media/2021/02/suexec.png"
 ---
 

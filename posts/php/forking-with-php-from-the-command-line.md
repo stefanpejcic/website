@@ -1,6 +1,6 @@
 ---
-title: "Forking with PHP from the command line 👨‍💻"
-description: "Forking new processes is an extremely handy function in programming that allows you to run tasks in parallel to one another, from a single invocation of a…"
+title: "Run tasks in parallel with PHP forking (pcntl_fork)"
+description: "Fork PHP processes from the command line to run tasks in parallel, use every CPU core and split a long job between child processes without overlap."
 date: "2021-03-06T08:09:51+00:00"
 updated: "2021-03-06T08:09:51+00:00"
 categories: ["php"]

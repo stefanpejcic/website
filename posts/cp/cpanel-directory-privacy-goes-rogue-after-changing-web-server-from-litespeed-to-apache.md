@@ -1,6 +1,6 @@
 ---
-title: "cPanel Directory Privacy goes rogue after changing web server from LiteSpeed to Apache"
-description: "At one point cPanel user has password-protected the public_html folder using the cPanel Directory Privacy option. Then He removed it at one time, however…"
+title: "cPanel Directory Privacy returns after switching LiteSpeed to Apache"
+description: "A password prompt came back on a site after switching from LiteSpeed to Apache because cPanel never rebuilt the userdata cache. How to find and clear it."
 date: "2022-06-01T09:36:00+00:00"
 updated: "2022-05-05T09:43:29+00:00"
 categories: ["cp", "apache"]

@@ -1,7 +1,6 @@
 ---
-title: "⚙️ Apache Tomcat: Check Version"
-seo_title: "⚙️ Tomcat Check Version - How to determinate Apache Tomcat version"
-description: "Nn this quick article I'll show you how you can check Apache Tomcat version. We will be using only the cmd and a method from catalina.jar"
+title: "How to check the Apache Tomcat version"
+description: "Check which Apache Tomcat version a server runs from the command line with the ServerInfo class in catalina.jar, on Linux, Windows and VMware vSphere."
 date: "2020-07-10T09:34:09+00:00"
 updated: "2020-08-06T08:09:16+00:00"
 categories: ["apache", "tomcat"]

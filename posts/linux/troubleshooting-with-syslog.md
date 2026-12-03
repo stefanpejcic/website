@@ -1,11 +1,11 @@
 ---
-title: "Troubleshooting With Syslog"
-description: "There are hundreds of Linux applications on the market, each with their own configuration files and help pages. This variety makes Linux vibrant, but it…"
+title: "Troubleshooting Linux with syslog"
+description: "Use syslog to troubleshoot Linux: read /var/log, configure syslog.conf, watch new entries live, send logs to a remote syslog server and log Cisco devices."
 date: "2021-01-31T10:41:00+00:00"
 updated: "2021-01-27T20:41:54+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
-tags: ["Apache", "Logs", "Networking", "Cron jobs"]
+tags: ["Logs", "Networking"]
 ---
 
 There are hundreds of Linux applications on the market, each with their own configuration files and help pages. This variety makes Linux vibrant, but it also makes Linux system administration daunting. Fortunately, in most cases, Linux applications use the Syslog utility to export all their errors and status messages to files located in the /var/log directory.

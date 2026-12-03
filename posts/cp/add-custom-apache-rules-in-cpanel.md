@@ -1,6 +1,6 @@
 ---
 title: "Add custom Apache rules in cPanel"
-description: "You can customize Apache virtual hosts with Include Files, by creating new include.conf file for that user or for all vhosts on your server."
+description: "Add custom Apache directives in cPanel with include files that survive rebuilds: for one virtual host, all vhosts of a user or every vhost on the server."
 date: "2023-03-24T12:00:54+00:00"
 updated: "2023-02-24T09:30:39+00:00"
 categories: ["cp", "apache", "linux"]

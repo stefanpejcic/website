@@ -1,6 +1,6 @@
 ---
-title: "CyberPanel Disk Usage is stuck at 100%"
-description: "On CyberPanel the disk quota for the package was reached and then increased from 10000M to 20000M but the Disk Usage is still showing 100% usage. This…"
+title: "CyberPanel disk usage stuck at 100% after raising the quota"
+description: "CyberPanel still shows 100% disk usage after you raise a package quota because IncScheduler.py didn't run. Run it by hand, then update CyberPanel."
 date: "2023-02-09T20:23:36+00:00"
 updated: "2023-02-07T20:24:10+00:00"
 categories: ["cyberpanel"]

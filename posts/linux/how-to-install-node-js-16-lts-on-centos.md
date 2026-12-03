@@ -1,6 +1,6 @@
 ---
-title: "How To Install Node.js 16 LTS on CentOS"
-description: "How To Install Node.js 16 LTS on CentOS"
+title: "Install Node.js 16 LTS on CentOS"
+description: "Install Node.js 16 LTS on CentOS from the NodeSource repository: update the system, add the repo, install the build tools and then the nodejs package."
 date: "2023-06-11T14:57:13+00:00"
 updated: "2023-05-26T06:17:27+00:00"
 categories: ["linux"]

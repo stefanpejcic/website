@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Laser Printers"
-description: "Laser printers are one of the most common types of printers. They can produce high-quality printouts of text or images and they are also able to work very…"
+title: "Laser printers: how they work and when to buy one"
+description: "How laser printers work, why they are fast with sharp output, and when a laser printer is a better buy than an inkjet for the amount you print."
 date: "2021-01-03T13:06:41+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

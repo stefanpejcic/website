@@ -1,6 +1,6 @@
 ---
-title: "SQL Myth: Truncate table can not be rolled back"
-description: "I heard this one again last week, and I’m not sure why it’s still going around. Microsoft changed the behavior of Truncate Table to be able to be rolled…"
+title: "SQL Server myth: TRUNCATE TABLE can't be rolled back"
+description: "TRUNCATE TABLE can be rolled back inside a transaction since SQL Server 2005. Where the myth comes from and a test that shows the data coming back."
 date: "2015-11-13T14:27:00+00:00"
 updated: "2021-02-13T14:37:02+00:00"
 categories: ["db"]

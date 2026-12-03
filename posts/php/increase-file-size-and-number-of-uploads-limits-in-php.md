@@ -1,11 +1,11 @@
 ---
-title: "Increase file size and number of uploads limits in PHP"
-description: "Here I will cover two approaches to increase file size and number of uploads limits in PHP: using the .htaccess file using the php.ini Why you should use…"
+title: "Increase PHP upload size and max file uploads"
+description: "Raise upload_max_filesize, post_max_size and max_file_uploads in PHP with .htaccess, php.ini, cPanel's MultiPHP INI Editor or ini_set()."
 date: "2022-04-23T11:12:00+00:00"
 updated: "2022-04-12T11:16:35+00:00"
 categories: ["php", "cp", "linux"]
 image: "/blog/media/2022/04/image-75.png"
-tags: [".htaccess", "cPanel"]
+tags: ["PHP", ".htaccess", "cPanel"]
 ---
 
 Here I will cover two approaches to increase file size and number of uploads limits in PHP:

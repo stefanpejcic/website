@@ -1,10 +1,10 @@
 ---
-title: "🐧 Linux Virtual Server for the dim-witted (Redhat Version 8)"
-description: "This document only applies to the Director Requirements Download linux-2.4.18.tar.gz from http://www.kernel.org Download linux-2.4.18-ipvs-1.0.4.patch.gz…"
+title: "Linux Virtual Server (LVS) director setup on Red Hat 8"
+description: "Build a Linux Virtual Server load balancer director on Red Hat 8: patch kernel 2.4.18 with IPVS, configure it, install ipvsadm and set up LVS with NAT."
 date: "2021-01-30T08:38:00+00:00"
 updated: "2021-03-06T07:47:21+00:00"
 categories: ["linux"]
-tags: ["CentOS"]
+tags: ["Networking", "Firewall"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

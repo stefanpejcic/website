@@ -1,9 +1,9 @@
 ---
-title: "RoundCube (Internal Server Error) on CWP"
-description: "PHP Fatal error: Uncaught Error: Class ‘Spoofchecker’ not found in /usr/local/cwpsrv/var/services/roundcube/program/lib/Roundcube/rcube_spoofchecker.php:50…"
+title: "Roundcube Internal Server Error on CWP: Class Spoofchecker not found"
+description: "Roundcube on CentOS Web Panel returns Internal Server Error and logs 'Class Spoofchecker not found'. A one-line change in rcube_spoofchecker.php fixes it."
 date: "2023-07-31T12:53:39+00:00"
 categories: ["cwp-2"]
-tags: ["Roundcube"]
+tags: ["Roundcube", "PHP"]
 image: "/blog/media/2023/07/2023-07-31_14-52.png"
 ---
 

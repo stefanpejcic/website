@@ -1,8 +1,9 @@
 ---
-title: "How to Change root directory from public_html for the main domain in cPanel"
-description: "Here is a guide on how to change root directory from public_html for the main domain in cPanel."
+title: "Change the main domain's document root from public_html in cPanel"
+description: "Move a cPanel account's main domain out of public_html: edit documentroot in the userdata files, including the SSL one, rebuild the cache and httpd.conf."
 date: "2021-07-01T17:00:31+00:00"
 categories: ["cp"]
+tags: ["Apache"]
 image: "/blog/media/2021/07/nathu.png"
 ---
 

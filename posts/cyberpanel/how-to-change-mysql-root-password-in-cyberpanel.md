@@ -1,6 +1,6 @@
 ---
-title: "How to change MySQL root Password in CyberPanel"
-description: "To change MySQL root password in CyberPanel we need to update it’s configuration. CyberPanel stores MySQL root password into two files…"
+title: "Change the MySQL root password in CyberPanel"
+description: "Change the MySQL root password on a CyberPanel server and update it in the two files CyberPanel reads, mysqlPassword and settings.py, then restart lscpd."
 date: "2020-12-06T19:33:30+00:00"
 updated: "2021-01-28T19:37:35+00:00"
 categories: ["cyberpanel", "mysql"]

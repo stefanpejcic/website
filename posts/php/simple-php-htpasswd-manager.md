@@ -1,9 +1,10 @@
 ---
-title: "Simple PHP .htpasswd 🔑 Manager"
-description: "Sometimes simplicity is also convenient, and in the case of authentication on the most popular web server, Apache, .htpasswd fits the bill You may opt for…"
+title: "A simple .htpasswd manager in PHP"
+description: "A PHP class to add, update, check and delete users in an Apache .htpasswd file, for password protection without MySQL on cheap shared hosting."
 date: "2021-03-06T08:10:11+00:00"
 updated: "2021-03-06T08:10:11+00:00"
 categories: ["php", "db", "mysql"]
+tags: ["Apache", ".htaccess"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "CyberPanel Grid-style websites"
-description: "The following CSS will show the websites list as a grid in CyberPanel: To add this code: Go to the Design Tab Paste the code into the editor Press the…"
+title: "Show CyberPanel's website list as a grid with CSS"
+description: "Custom CSS for CyberPanel's Design tab that turns the long list of websites into a compact grid of cards, so you can see many sites at once."
 date: "2022-12-27T17:51:00+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2022/12/image-8.png"

@@ -1,9 +1,10 @@
 ---
-title: "Symbolic/soft links & hard 🔗 links"
-description: "Soft links Pointers to programs, files, or directories located elsewhere (just like Windows shortcuts) If the original program, file, or directory is…"
+title: "Symbolic (soft) links vs hard links on Linux"
+description: "How soft links and hard links differ on Linux, what happens when the original file moves or is deleted, and how to create each one with ln -s and ln."
 date: "2021-03-06T08:18:04+00:00"
 updated: "2021-03-06T08:18:04+00:00"
 categories: ["linux"]
+tags: ["File permissions"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

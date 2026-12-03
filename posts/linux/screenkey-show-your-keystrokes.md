@@ -1,6 +1,6 @@
 ---
-title: "Screenkey – show your keystrokes"
-description: "Screenkey gives us the possibility of showing on screen the keystrokes in a nice way and with enough customization options so that the pop-up windows looks…"
+title: "Screenkey: show your keystrokes on screen in Linux"
+description: "Screenkey shows the keys you press on screen while recording tutorials or screencasts on Linux. Install it on Ubuntu or Debian and customize how it looks."
 date: "2021-12-31T23:41:44+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/12/screenkeyh1.png"

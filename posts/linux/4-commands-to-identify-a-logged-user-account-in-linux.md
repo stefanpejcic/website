@@ -1,9 +1,10 @@
 ---
-title: "4 commands to identify a logged user account in Linux"
-description: "If multiple users use a single system, then everyone may have their own user account. At this time, it will be helpful to know who is logged in and the user…"
+title: "See who is logged in on Linux: whoami, who, w and id"
+description: "Four Linux commands to see who is logged in and as which user: whoami, who, w to see what users are doing, and id for user and group IDs."
 date: "2020-01-01T10:03:00+00:00"
 updated: "2022-01-01T10:11:23+00:00"
 categories: ["linux"]
+tags: ["SSH"]
 image: "/blog/media/2022/01/whoami.png"
 ---
 

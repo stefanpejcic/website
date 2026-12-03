@@ -1,6 +1,6 @@
 ---
-title: "Linux: Run level and restart"
-description: "Learn to shut down or restart your Linux system, warn users that the system is shutting down, and switch to a somewhat restrictive run level. This process…"
+title: "Linux runlevels, shutdown and restart explained"
+description: "Switch Linux runlevels, shut down or restart the system safely, warn logged-in users first, and go to single-user mode with telinit for maintenance."
 date: "2021-02-14T19:12:15+00:00"
 updated: "2021-02-14T19:12:15+00:00"
 categories: ["linux"]

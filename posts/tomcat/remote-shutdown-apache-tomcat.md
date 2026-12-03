@@ -1,10 +1,10 @@
 ---
-title: "📴 Remote Shutdown Apache Tomcat"
-description: "In this article, I’m going to talk about the usage of Apache Tomcat’s shutdown functionality and how one can use it to remotely shutdown multiple Tomcat…"
+title: "Shut down Apache Tomcat remotely via the shutdown port"
+description: "How Tomcat's shutdown port works, how to change it and its command, and a Java example that stops Tomcat instances remotely on Linux or Windows."
 date: "2020-07-17T11:20:04+00:00"
 updated: "2020-08-06T08:04:34+00:00"
 categories: ["tomcat"]
-tags: ["Apache", "Networking"]
+tags: ["Tomcat", "Networking", "Security"]
 image: "/blog/media/2020/07/image-27.png"
 ---
 

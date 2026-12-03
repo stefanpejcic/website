@@ -1,6 +1,6 @@
 ---
-title: "Where are individual email filter files on a cPanel server"
-description: "Recently I did an article on Where are autoresponders and forwarders files on a cPanel server but what about email filters? Filter files for individual…"
+title: "Where cPanel stores individual email filter files"
+description: "cPanel creates an email account's filter file only once a filter is added, in etc/domain/user/filter. Where to find it and how to list all accounts with filters."
 date: "2022-06-20T18:39:15+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/06/chrome_7KylPVg1w7.png"

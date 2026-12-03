@@ -1,6 +1,6 @@
 ---
-title: "OWASP Disabled rules for Magento2"
-description: "Here is a list of all OWASP rules that should be disabled for the MAgento2 admin to work properly: To disable the rules on CWP edit the file…"
+title: "OWASP ModSecurity rules to disable for Magento 2 admin"
+description: "The OWASP ModSecurity rule IDs that break the Magento 2 admin, ready to paste as SecRuleRemoveById lines, and where to disable them on CentOS Web Panel."
 date: "2023-02-22T12:56:32+00:00"
 categories: ["magento"]
 image: "/blog/media/2023/02/image-17.png"

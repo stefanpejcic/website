@@ -1,6 +1,6 @@
 ---
-title: "⚠️ cPanel pure-ftpd: [ERROR] Illegal load limit: 0"
-description: "If you receive the following error message in the /var/log/messages file while restarting the pure-ftpd service, the problem is in the ftp configuration…"
+title: "Fix pure-ftpd 'Illegal load limit: 0' on cPanel"
+description: "pure-ftpd won't start on cPanel and logs 'Configuration error: Illegal load limit: 0'. The MaxLoad value in /etc/pure-ftpd.conf causes it; here is the fix."
 date: "2021-02-17T05:54:00+00:00"
 updated: "2021-03-06T08:49:40+00:00"
 categories: ["cp"]

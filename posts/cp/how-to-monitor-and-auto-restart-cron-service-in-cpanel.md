@@ -1,6 +1,6 @@
 ---
-title: "How to monitor and 🔄 auto restart cron service in cPanel"
-description: "cPanel/WHM do not provide an option to include the ‘crond’ service under the monitoring daemon, so following are the steps you can follow to achieve it"
+title: "Monitor and auto-restart crond with cPanel's chkservd"
+description: "cPanel's chkservd doesn't watch crond by default. Add a crond service file so chkservd restarts cron automatically when it stops, then test it in the logs."
 date: "2022-08-12T10:44:34+00:00"
 updated: "2022-08-12T10:44:34+00:00"
 categories: ["cp"]

@@ -1,8 +1,9 @@
 ---
-title: "👨‍💻 Network Consulting"
-description: "Network consulting is a professional service that provides trained networking professionals to help set up, upgrade or maintain computer networks.…"
+title: "Network consulting: what a network consultant does"
+description: "What network consulting services offer, from designing new networks to troubleshooting existing ones, and what network consultants and engineers do."
 date: "2021-01-03T12:53:14+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

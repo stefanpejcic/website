@@ -1,6 +1,6 @@
 ---
-title: "Postgres DB backup script"
-description: "To export a postgres database We use the pg_dump command: And to import it back we use psql: Now that we know these commands We can easily create a bash…"
+title: "Back up and restore a PostgreSQL database with pg_dump"
+description: "Export a PostgreSQL database to an SQL file with pg_dump and import it again with psql, the two commands to build a simple Postgres backup script on."
 date: "2022-03-04T12:34:00+00:00"
 updated: "2022-01-29T12:40:16+00:00"
 categories: ["linux", "postgresql"]

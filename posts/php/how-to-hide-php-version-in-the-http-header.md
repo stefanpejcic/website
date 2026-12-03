@@ -1,10 +1,10 @@
 ---
-title: "How to hide PHP version in the HTTP Header"
-description: "The x-powered-by option is included within the HTTP response header by default, which reveals exactly which version of PHP your site uses. So that not…"
+title: "Hide the PHP version in the X-Powered-By header"
+description: "Stop PHP from showing its version in the X-Powered-By header: set expose_php = Off in php.ini, unset the header in .htaccess, or remove it in PHP code."
 date: "2022-04-26T12:41:00+00:00"
 categories: ["php"]
 image: "/blog/media/2022/01/image-28.png"
-tags: [".htaccess"]
+tags: [".htaccess", "Security"]
 ---
 
 The x-powered-by option is included within the HTTP response header by default, which reveals exactly which version of PHP your site uses. So that not everyone else knows that we are using PHP or maybe an older version of PHP, we can hide this information from the answer header. As far as security is concerned, this is a very good thing because we do not want to show our vulnerable information in the response header.

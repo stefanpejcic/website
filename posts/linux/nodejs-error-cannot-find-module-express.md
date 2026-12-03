@@ -1,6 +1,6 @@
 ---
-title: "NodeJS Error: Cannot find module ‘express’"
-description: "Error: Cannot find module ‘express’ Solution:"
+title: "Node.js Error: Cannot find module 'express'"
+description: "Node.js throws 'Error: Cannot find module express' when the package isn't installed in the project. Install it with npm install express and run again."
 date: "2023-04-29T11:00:34+00:00"
 updated: "2023-04-20T11:04:32+00:00"
 categories: ["linux"]

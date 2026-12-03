@@ -1,6 +1,6 @@
 ---
-title: "💻 Computer Hardware Components"
-description: "Computer hardware can take many different forms. As well as the basic components that make up the basic laptop or desktop computer system, there are many…"
+title: "Computer hardware components explained"
+description: "The main components of a computer and what they do: motherboard, CPU, memory, storage and peripherals, and how the motherboard decides what you can add."
 date: "2021-01-03T12:59:42+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"

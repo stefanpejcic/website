@@ -1,7 +1,7 @@
 ---
-title: "How to enable 🔐 SSH on VMware ESXi 6.0"
-seo_title: "Enable SSH on VMware ESXi 6.0 via vSphere client or ESXi Host directly"
-description: "There are two ways to enable SSH access on VMware ESXi host: via vSphere Client, or on a VMware ESXi 6.0 host directly."
+title: "Enable SSH on VMware ESXi 6.0"
+seo_title: "Enable SSH on VMware ESXi 6.0 from vSphere or the host"
+description: "Turn on SSH on a VMware ESXi 6.0 host in two ways: the Security Profile in the vSphere Client, or Troubleshooting Options on the host console."
 date: "2020-07-13T06:11:09+00:00"
 updated: "2020-08-06T08:08:28+00:00"
 categories: ["vmware"]

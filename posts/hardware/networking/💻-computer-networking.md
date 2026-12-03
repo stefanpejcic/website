@@ -1,8 +1,9 @@
 ---
-title: "💻 Computer Networking"
-description: "Computer networking is a term that refers both to the use of wired and wireless connections between computers and hardware devices for the purpose of…"
+title: "What is computer networking?"
+description: "Computer networking explained: wired and wireless connections between computers and devices, and why businesses and homes rely on networks and the internet."
 date: "2021-01-03T12:50:00+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Install PIP 🐍 on CentOS 8"
-description: "PIP is part of Extra Packages for Enterprise Linux (EPEL), so we first need to install EPEL: Confirm the install and hit enter to complete the install…"
+title: "Install pip on CentOS 8"
+description: "Install pip on CentOS 8: enable the EPEL repository, install python-pip with yum and check that it works with pip --help. Python must be installed first."
 date: "2021-02-27T20:11:10+00:00"
 updated: "2021-03-06T08:47:44+00:00"
 categories: ["linux"]

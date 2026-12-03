@@ -1,6 +1,6 @@
 ---
-title: "How to allow remote connections to 🍃 MongoDB"
-description: "If you are using MongoDB for development or you are running MongoDB database on the same server as your application, you probably do not want to expose…"
+title: "Allow remote connections to MongoDB on Linux"
+description: "Make MongoDB accept remote connections on Ubuntu or CentOS: set bindIp in mongod.conf, restart the service and open port 27017 in the firewall."
 date: "2020-12-27T18:40:09+00:00"
 updated: "2021-01-27T09:07:36+00:00"
 categories: ["mongodb"]

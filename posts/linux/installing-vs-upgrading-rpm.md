@@ -1,9 +1,10 @@
 ---
-title: "Installing vs. Upgrading RPM"
-description: "What’s the difference between installing and upgrading an RPM? And what happens if you upgrade even though you haven’t installed first? If you install an…"
+title: "rpm -i vs rpm -U: installing vs upgrading packages"
+description: "The difference between installing an RPM with rpm -ivh and upgrading with rpm -Uvh, and why an upgrade installs the package when it isn't there yet."
 date: "2021-01-27T09:44:39+00:00"
 updated: "2021-01-27T09:44:39+00:00"
 categories: ["linux"]
+tags: ["CentOS"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

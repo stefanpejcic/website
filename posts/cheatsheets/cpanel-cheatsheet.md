@@ -1,6 +1,6 @@
 ---
-title: "cPanel CheatSheet"
-description: "This is a practical cPanel cheatsheet for beginners, with focus on the commands that may be useful to new sysadmins. Basic Setup Install Installatron…"
+title: "cPanel cheat sheet: commands for sysadmins"
+description: "cPanel and WHM command-line cheat sheet for sysadmins: setup, backups, security, email, accounts, malware scans, SSL and DNS, with the commands ready to copy."
 date: "2020-11-15T08:25:30+00:00"
 updated: "2022-08-13T09:52:36+00:00"
 categories: ["cheatsheets", "cp"]

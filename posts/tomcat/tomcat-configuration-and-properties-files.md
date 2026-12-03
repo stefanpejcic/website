@@ -1,9 +1,10 @@
 ---
-title: "Tomcat ⚙️ Configuration and properties files"
-description: "The following are the configuration files that are located in the Tomcat's /conf directory."
+title: "Tomcat configuration files: server.xml and properties"
+description: "What the files in Tomcat's conf directory do: catalina.properties for shared libraries and properties, logging.properties and the main server.xml."
 date: "2020-07-15T19:17:55+00:00"
 updated: "2020-08-06T08:05:45+00:00"
 categories: ["tomcat"]
+tags: ["Tomcat"]
 image: "/blog/media/2020/07/image-23.png"
 ---
 

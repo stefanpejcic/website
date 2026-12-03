@@ -1,6 +1,6 @@
 ---
-title: "Purge Varnish Cache from wp-admin in OpenPanel"
-description: "OpenPanel has a built-in Varnish module that allows you to enable Varnish Cache with a single click: By default, Varnish caches every GET request on your…"
+title: "Purge Varnish cache from wp-admin on OpenPanel"
+description: "Turn on Varnish in OpenPanel, then purge its cache from the WordPress dashboard with the Proxy Cache Purge plugin pointed at the Varnish IP."
 date: "2026-02-28T00:24:13+00:00"
 categories: ["wp", "openpanel"]
 image: "/blog/media/2026/02/Снимак-екрана-направљен-дана-2026-02-28-00-21-36.png"

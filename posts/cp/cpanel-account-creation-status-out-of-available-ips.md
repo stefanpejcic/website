@@ -1,9 +1,10 @@
 ---
-title: "cPanel Account Creation Status: out of available IP`s"
-description: "Account Creation Status: failed (Your system has run out of available ip addresses, or you do not have permission to use any more ip addresses. (Unable to…"
+title: "cPanel account creation failed: out of available IP addresses"
+description: "Fix 'Account Creation Status: failed, your system has run out of available ip addresses' in WHM: the package has Dedicated IP enabled; turn it off with IP=n."
 date: "2018-02-13T06:05:00+00:00"
 updated: "2022-08-12T10:41:45+00:00"
 categories: ["cp"]
+tags: ["WHM", "Networking"]
 image: "/blog/media/2022/08/image-33.png"
 ---
 

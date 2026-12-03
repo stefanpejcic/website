@@ -1,6 +1,6 @@
 ---
-title: "cPanel Email Migration"
-description: "The mail for an individual cPanel account is stored in /home/$username/mail/$domain/$mailbox/, while metadata for the account (mailbox passwords and…"
+title: "Migrate email accounts between cPanel servers manually"
+description: "Where cPanel stores mail and mailbox metadata, and how to move a domain's mailboxes, passwords and quotas to another account or server by copying two folders."
 date: "2021-01-18T18:34:49+00:00"
 updated: "2021-01-24T19:18:06+00:00"
 categories: ["cp"]

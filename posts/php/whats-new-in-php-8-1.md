@@ -1,6 +1,6 @@
 ---
-title: "What’s new in PHP 8.1"
-description: "PHP 8.1 introduces Enums - one of the most requested features in PHP, and Fibers that are a significant step towards separating PHP from the traditional…"
+title: "What's new in PHP 8.1: enums, fibers, readonly"
+description: "PHP 8.1 brings enums, fibers, readonly properties and faster page rendering. The new features, the deprecated functions and what to test before upgrading."
 date: "2021-12-09T19:45:55+00:00"
 updated: "2022-04-07T12:17:48+00:00"
 categories: ["php"]

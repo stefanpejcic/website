@@ -1,8 +1,9 @@
 ---
-title: "How to fix Cannot Read License File cPanel error and verify cPanel License"
-description: "If you suspect that your cPanel and WHM license is not functioning: Run either of the following commands from your server’s command line interface: Next…"
+title: "Fix 'Cannot Read License File' and verify a cPanel license"
+description: "Check that your cPanel license is valid: find the server's public IP, look it up on verify.cpanel.net, refresh the license and test that auth.cpanel.net resolves."
 date: "2021-12-27T11:27:34+00:00"
 categories: ["cp"]
+tags: ["Networking"]
 image: "/blog/media/2021/08/ShareX_2bAQM2dHYE.png"
 ---
 

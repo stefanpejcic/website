@@ -1,10 +1,10 @@
 ---
-title: "Vimattack: Get database credentials when changing config files on a 🐧 Linux server"
-description: "When you edit files using Vim, it makes .swp files in the same directory as the files you are editing, and these files contain all changes you've made."
+title: "Vim .swp files can leak database passwords"
+description: "When you edit wp-config.php with Vim on a live server, its .swp file can be downloaded from the web and reveal your database credentials. A proof of concept."
 date: "2020-07-18T07:48:21+00:00"
 updated: "2021-03-06T07:50:45+00:00"
 categories: ["linux", "wp"]
-tags: ["SSL/TLS", "WordPress"]
+tags: ["Security", "WordPress"]
 image: "/blog/media/2020/07/vim.png"
 ---
 

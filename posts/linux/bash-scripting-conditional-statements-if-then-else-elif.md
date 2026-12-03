@@ -1,6 +1,6 @@
 ---
-title: "BASH Scripting – Conditional Statements (if-then, else, elif)"
-description: "In this tutorial, we will be discussing some of the conditional statements (aka structured commands). Firstly, what are Conditional statements ? In a BASH…"
+title: "Bash scripting: if, then, else and elif explained"
+description: "How conditional statements work in bash scripts: if-then, if-then-else, nested if statements and elif, with short example scripts you can run yourself."
 date: "2022-12-14T11:16:30+00:00"
 updated: "2022-06-14T11:18:50+00:00"
 categories: ["linux"]

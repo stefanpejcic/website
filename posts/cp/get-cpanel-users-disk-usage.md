@@ -1,6 +1,6 @@
 ---
-title: "Get cPanel User’s Disk Usage"
-description: "Here is how to get a user’s disk space usage on a cPanel user."
+title: "Check a cPanel user's disk usage from WHM or SSH"
+description: "Five ways to check how much disk space a cPanel user uses: WHM List Accounts, du, the repquota cache, the quota command and cPanel's own datastore file."
 date: "2020-12-10T18:59:00+00:00"
 updated: "2021-01-28T19:08:31+00:00"
 categories: ["cp"]

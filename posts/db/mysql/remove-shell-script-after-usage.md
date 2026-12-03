@@ -1,11 +1,11 @@
 ---
-title: "Remove shell script after usage"
-description: "Here is a small script that does two things: Determinate script’s location Delete the file"
+title: "Make a bash script delete itself after it runs"
+description: "A small bash snippet that finds the directory the script runs from and deletes the script file when it finishes, useful for one-time setup scripts."
 date: "2022-01-06T16:15:00+00:00"
 updated: "2022-01-02T16:26:14+00:00"
 categories: ["mysql", "linux"]
 image: "/blog/media/2022/01/remove-script.png"
-tags: ["Bash scripting", "Malware"]
+tags: ["Bash scripting"]
 ---
 
 Here is a small script that does two things:

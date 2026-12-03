@@ -1,11 +1,11 @@
 ---
-title: "How to change WordPress HOME and 🔗 SITE URL"
-description: "You can change the settings in the WordPress admin, hardcode them in your wp-config.php file, edit the database, or use WP-CLI."
+title: "Change the WordPress home and site URL"
+description: "Six ways to change the WordPress Address and Site Address: wp-admin, phpMyAdmin, wp-config.php, a MySQL replace, vim or WP-CLI, plus the old-domain redirect."
 date: "2020-11-09T20:42:41+00:00"
 updated: "2020-11-15T07:53:48+00:00"
 categories: ["wp"]
 image: "/blog/media/2020/11/change-site-url.png"
-tags: ["MySQL", "phpMyAdmin", "SSL/TLS", "PHP"]
+tags: ["MySQL", "phpMyAdmin", ".htaccess"]
 ---
 
 ## **Using wp-admin**:

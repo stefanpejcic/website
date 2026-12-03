@@ -1,6 +1,6 @@
 ---
-title: "How to add uuid-ossp extension to PostgreSQL"
-description: "Here is how to install postgresql-contrib-12 and add uuid-ossp extension to PostgreSQL."
+title: "Add the uuid-ossp extension to PostgreSQL"
+description: "Enable uuid-ossp in PostgreSQL to generate UUIDs: install postgresql-contrib for your version and run CREATE EXTENSION from psql or from pgAdmin 4."
 date: "2021-12-14T18:05:23+00:00"
 categories: ["postgresql", "db"]
 image: "/blog/media/2021/12/chrome_v4Ol1D719y.png"

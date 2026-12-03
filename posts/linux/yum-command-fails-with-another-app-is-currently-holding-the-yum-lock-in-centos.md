@@ -1,6 +1,6 @@
 ---
-title: "Yum Command Fails with “Another app is currently holding the yum lock” in CentOS 🐧"
-description: "While issuing any yum command if you are experiencing the following error: This means that another instance of yum update is running yum update, and you…"
+title: "yum: Another app is currently holding the yum lock"
+description: "yum waits forever with 'Another app is currently holding the yum lock'. Usually PackageKit is running; wait, kill it, or disable the PackageKit plugin."
 date: "2021-01-16T16:54:35+00:00"
 updated: "2021-03-06T07:48:03+00:00"
 categories: ["linux"]

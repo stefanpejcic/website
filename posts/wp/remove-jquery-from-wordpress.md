@@ -1,9 +1,10 @@
 ---
-title: "Remove jQuery from WordPress ✔️"
-description: "To completely remove jQuery from your WordPress website add the following code in the functions.php file in your active theme folder: and to remove jQuery…"
+title: "Remove jQuery from WordPress"
+description: "Stop WordPress from loading jQuery on the front end, or in the admin too, with a short wp_deregister_script snippet in your theme's functions.php."
 date: "2021-02-19T20:52:00+00:00"
 updated: "2021-03-06T08:49:15+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/jquery.jpeg"
 ---
 

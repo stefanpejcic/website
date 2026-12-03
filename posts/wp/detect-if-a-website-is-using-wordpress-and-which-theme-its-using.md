@@ -1,6 +1,6 @@
 ---
-title: "Detect if a website is using WordPress and which theme it’s using"
-description: "Okay, first let’s find out if a website is using WordPress CMS, here is how: Detect WordPress by checking the page code Check the source code of the…"
+title: "Check if a site runs WordPress and which theme it uses"
+description: "Tell whether a website is built with WordPress from its page source or /wp-admin, and find the theme it uses in the code or with an online detector."
 date: "2021-01-29T11:09:21+00:00"
 categories: ["wp"]
 image: "/blog/media/2020/09/wordpress-background-web-design-scaled.jpg"

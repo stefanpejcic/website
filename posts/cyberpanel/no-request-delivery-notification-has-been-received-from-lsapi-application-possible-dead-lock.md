@@ -1,11 +1,12 @@
 ---
-title: "No request delivery notification has been received from LSAPI application, possible dead lock."
-description: "On a small VPS runing CyberPanel and NextCloud the NextCloud pages were loading forever. When checking the cyberpanel error log the following error stood…"
+title: "LiteSpeed: No request delivery notification from LSAPI application, possible dead lock"
+seo_title: "Fix LSAPI 'possible dead lock' error on LiteSpeed"
+description: "Nextcloud on CyberPanel hung with 'No request delivery notification has been received from LSAPI application, possible dead lock'. Recreate /tmp/lshttpd to fix it."
 date: "2022-04-21T14:15:00+00:00"
 updated: "2022-03-11T14:52:39+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2022/03/image-3.png"
-tags: ["LiteSpeed"]
+tags: ["LiteSpeed", "File permissions"]
 ---
 
 On a small VPS runing CyberPanel and NextCloud the NextCloud pages were loading forever. When checking the cyberpanel error log the following error stood out:

@@ -1,11 +1,11 @@
 ---
-title: "(Useless) cPanel Tips & Tricks"
-description: "These are some tips that I picked up over the years working with cPanel & WHM. Set Unlimited email quota in cPanel In cPanel email quota is saved for each…"
+title: "cPanel tips and tricks for sysadmins"
+description: "cPanel tricks I picked up over the years: unlimited email quota, accounts and databases, find the SSH port, list dedicated IPs, and hidden scripts like env.cgi."
 date: "2021-07-14T11:15:00+00:00"
 updated: "2023-12-20T11:00:40+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/03/image-41.png"
-tags: ["Networking", "Email", "PHP", "SSL/TLS", "SSH"]
+tags: ["Email", "MySQL", "SSH", "Networking"]
 ---
 
 These are some tips that I picked up over the years working with cPanel & WHM.

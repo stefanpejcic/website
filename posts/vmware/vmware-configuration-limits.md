@@ -1,6 +1,6 @@
 ---
-title: "VMware ⚠️ Configuration Limits"
-description: "Here is a list of VMware vSphere Configuration limits for the latest VMware vSphere version and some previous releases. Virtual Machine Limits Host Limits…"
+title: "VMware vSphere configuration limits, 5.0 to 7.0"
+description: "VMware vSphere maximums from 5.0 to 7.0 in one place: VM, host, network, storage, Fault Tolerance, vSAN, vCenter and cluster limits side by side."
 date: "2020-07-13T07:14:30+00:00"
 updated: "2020-08-09T19:29:51+00:00"
 categories: ["vmware"]

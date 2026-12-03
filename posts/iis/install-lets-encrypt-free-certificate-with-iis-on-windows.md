@@ -1,6 +1,6 @@
 ---
-title: "Install 🔒 Let’s Encrypt Free Certificate with win-acme on Windows IIS"
-description: "https:// on a website is a must these days as it secures the data exchanged between the server and client. It also affects the SEO score as search…"
+title: "Free Let's Encrypt SSL on Windows IIS with win-acme"
+description: "Secure an IIS site with a free Let's Encrypt certificate: add the site bindings, download win-acme, generate and install the certificate and test HTTPS."
 date: "2020-07-13T12:50:57+00:00"
 updated: "2020-08-13T11:13:32+00:00"
 categories: ["iis", "win"]

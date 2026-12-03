@@ -1,6 +1,6 @@
 ---
-title: "How to install PERC/LSI MegaCLI on Dell"
-description: "Here is how to install PERCS (LSI) MegaCLI utility on a Dell machine"
+title: "Install the PERC/LSI MegaCLI utility on Dell servers"
+description: "Install the MegaCLI tool for Dell PERC (LSI) RAID controllers on Linux, add a permanent alias and check the virtual disks and their cache policy."
 date: "2020-07-01T13:13:00+00:00"
 updated: "2021-06-12T13:32:10+00:00"
 categories: ["linux"]

@@ -1,6 +1,7 @@
 ---
-title: "How to fix Failed to start MariaDB error “Failed at step NAMESPACE spawning /bin/sh: Invalid argument”"
-description: "How to fix Failed to start MariaDB error \"Failed at step NAMESPACE spawning /bin/sh: Invalid argument\""
+title: "MariaDB fails: Failed at step NAMESPACE spawning /bin/sh: Invalid argument"
+seo_title: "Fix MariaDB 'Failed at step NAMESPACE spawning /bin/sh'"
+description: "MariaDB won't start on an OpenVZ VPS with 'Failed at step NAMESPACE spawning /bin/sh: Invalid argument'. Comment out PrivateDevices in the service file to fix it."
 date: "2021-11-30T20:02:42+00:00"
 updated: "2022-01-29T11:21:59+00:00"
 categories: ["cyberpanel", "linux", "mysql"]

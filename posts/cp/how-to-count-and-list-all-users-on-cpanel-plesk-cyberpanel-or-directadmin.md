@@ -1,9 +1,11 @@
 ---
-title: "How to Count and List all users on cPanel, Plesk, CyberPanel, DirectAdmin or OpenPanel"
-description: "One-line commands to count and list hosting accounts on cPanel, Plesk, DirectAdmin, CyberPanel and OpenPanel servers, run as root over SSH."
+title: "Count and list all users on cPanel, Plesk, CyberPanel, DirectAdmin or OpenPanel"
+seo_title: "Count and list users on cPanel, Plesk, DirectAdmin, OpenPanel"
+description: "One-line commands to count and list all hosting accounts on cPanel, Plesk, DirectAdmin, CyberPanel and OpenPanel servers, run as root over SSH."
 date: "2023-04-29T15:10:03+00:00"
 updated: "2026-12-03T15:00:00+01:00"
 categories: ["cp", "openpanel", "aapanel", "cyberpanel", "directadmin", "plesk"]
+tags: ["Bash scripting"]
 image: "/blog/media/2023/04/chrome_9h5zFZbRwx.png"
 ---
 

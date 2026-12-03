@@ -1,6 +1,6 @@
 ---
-title: "Switch from Windows to Ubuntu – complete customization guide"
-description: "So, the first thing that I did after setting up ubuntu 21.04 is to configure it to match my habits, and here are a few tools and software that I've used to do…"
+title: "Switching from Windows to Ubuntu: my customization guide"
+description: "How I made Ubuntu 21.04 work like my Windows setup: minimize on click, a wallpaper per screen, CopyQ, Flameshot instead of ShareX and saved SSH sessions."
 date: "2021-12-22T20:15:24+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/12/6565985.png"

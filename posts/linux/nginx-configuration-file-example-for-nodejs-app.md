@@ -1,10 +1,10 @@
 ---
-title: "Nginx Configuration file example for NodeJS App"
-description: "Nginx Configuration file example for NodeJS App:"
+title: "Nginx reverse proxy config for a Node.js app"
+description: "A complete Nginx server block for a Node.js app: redirect HTTP to HTTPS, Let's Encrypt SSL, gzip, proxy to the app with caching and long-lived static files."
 date: "2022-12-10T16:42:54+00:00"
 updated: "2022-12-02T16:48:05+00:00"
 categories: ["linux", "nginx"]
-tags: ["Nginx", "Node.js"]
+tags: ["Node.js", "SSL/TLS"]
 image: "/blog/media/2022/12/nginx-nodejs-configuration.png"
 ---
 

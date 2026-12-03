@@ -1,6 +1,6 @@
 ---
-title: "Create a .zip or .tar.gz archive in Ubuntu Linux (command line)"
-description: "With Gnome, this is as easy as opening a file browser > select file(s) > right click > Compress… Here are the simple cases for the command line. For many…"
+title: "Create and extract .zip and .tar.gz archives on Linux"
+description: "Compress a folder into a .zip or .tar.gz archive from the Linux command line with zip and tar, and extract it again with unzip or tar -xvf."
 date: "2019-02-16T13:12:00+00:00"
 updated: "2021-02-16T13:14:16+00:00"
 categories: ["linux"]

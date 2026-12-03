@@ -1,9 +1,9 @@
 ---
-title: "Exim log files and exigrep"
-description: "/var/log/exim_mainlog – logs every email that is processed by Exim /var/log/exim_rejectlog information about all rejected emails /var/log/exim_paniclog…"
+title: "Exim log files and exigrep: read the logs on cPanel"
+description: "Where Exim logs delivered, rejected and failed emails on cPanel, how exigrep returns whole message entries unlike grep, and what every log flag and field means."
 date: "2021-08-29T13:36:11+00:00"
 categories: ["cp", "linux"]
-tags: ["Exim", "Logs"]
+tags: ["Exim", "Logs", "Email"]
 image: "/blog/media/2021/08/Exim.jpg"
 ---
 

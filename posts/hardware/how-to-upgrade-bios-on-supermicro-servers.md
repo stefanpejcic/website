@@ -1,6 +1,6 @@
 ---
-title: "How to upgrade BIOS on Supermicro servers"
-description: "To upgrade BIOS on SUPERMICRO servers first find the newest BIOS version by looking up your motherboard model and googling it."
+title: "Upgrade the BIOS on a Supermicro server"
+description: "Update the BIOS on a Supermicro server: find the latest version for your board, make a bootable FreeDOS USB with Rufus, run the flash script and verify it."
 date: "2021-11-08T11:22:00+00:00"
 updated: "2022-10-04T13:58:26+00:00"
 categories: ["hardware"]

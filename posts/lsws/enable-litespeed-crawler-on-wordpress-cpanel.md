@@ -1,6 +1,6 @@
 ---
-title: "Enable LiteSpeed crawler on WordPress & cPanel"
-description: "To enable LiteSpeed Crawler option server-wide n cPanel, edit the following file /etc/apache2/conf.d/includes/pre_main_global.conf"
+title: "Enable the LiteSpeed cache crawler for WordPress on cPanel"
+description: "Turn on the LiteSpeed cache crawler server-wide on cPanel with safe load limits, then enable it in the LiteSpeed Cache plugin to warm the WordPress cache."
 date: "2021-10-21T18:23:30+00:00"
 updated: "2021-12-29T18:03:24+00:00"
 categories: ["lsws", "cp", "wp"]

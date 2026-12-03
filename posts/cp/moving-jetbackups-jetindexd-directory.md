@@ -1,9 +1,9 @@
 ---
-title: "Moving Jetbackup’s jetindexd directory"
-description: "On Jetbackup < v5.3.0 there is a known bug with WiredTiger that jetindex is based upon, causing the jetindexd directory to grow in size when using S3…"
+title: "Move JetBackup's jetindexd directory to another partition"
+description: "On JetBackup below 5.3.0 the jetindexd directory keeps growing with S3 storage. Move it off a full /usr partition safely, step by step, then restart services."
 date: "2023-03-30T08:57:04+00:00"
 categories: ["cp"]
-tags: ["JetBackup"]
+tags: ["JetBackup", "Backups", "Disk space & inodes"]
 image: "/blog/media/2023/03/2023-03-27_09-50_1.png"
 ---
 

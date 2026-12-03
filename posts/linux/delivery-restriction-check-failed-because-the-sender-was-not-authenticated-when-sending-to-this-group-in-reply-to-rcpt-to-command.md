@@ -1,8 +1,9 @@
 ---
-title: "Delivery restriction check failed because the sender was not authenticated when sending to this group (in reply to RCPT TO command)"
-description: "Email sent from one cpanel email account to another user is rejected with the error message: 550 5.7.133 RESOLVER.RST.SenderNotAuthenticatedForGroup…"
+title: "550 5.7.133: sender not authenticated when sending to this group"
+description: "Mail from cPanel bounced with \"550 5.7.133 sender was not authenticated when sending to this group\". The recipient is a group that accepts only authenticated senders."
 date: "2023-02-24T09:08:05+00:00"
 categories: ["linux"]
+tags: ["Email"]
 image: "/blog/media/2023/02/image-18.png"
 ---
 

@@ -1,11 +1,11 @@
 ---
-title: "DadaMail Error: SQL Server Connection"
-description: "After installing DadaMail via Softaculous auto-installer on cPanel the application is not accessible: DadaMail application error log file can be found at…"
+title: "DadaMail error: SQL Server Connection (Can't locate DBD/mysql.pm)"
+description: "DadaMail installed with Softaculous wouldn't load and logged 'Can't locate DBD/mysql.pm'. Installing the DBD::mysql Perl module fixed the connection."
 date: "2022-03-30T10:39:00+00:00"
 updated: "2022-04-15T15:20:41+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/03/image-16.png"
-tags: ["MySQL"]
+tags: ["MySQL", "Softaculous"]
 ---
 
 After installing DadaMail via Softaculous auto-installer on cPanel the application is not accessible:

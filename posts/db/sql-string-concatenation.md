@@ -1,6 +1,6 @@
 ---
-title: "SQL String Concatenation"
-description: "Here is simple yet effective method without having to rely on cursors, while loops, or other complex structures."
+title: "SQL Server: concatenate rows into one string"
+description: "Join the values of a column from many rows into one string in SQL Server with a single SELECT, without cursors or loops, and why the variable must not be NULL."
 date: "2021-03-10T15:20:00+00:00"
 updated: "2021-02-13T15:41:07+00:00"
 categories: ["db", "ms-sql"]

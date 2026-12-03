@@ -1,9 +1,10 @@
 ---
-title: "How to contribute to Open Source without coding"
-description: "Actually, there are plenty of ways to contribute without coding: Submit bug reports Suggest new features and options Make other comments on how to improve…"
+title: "How to contribute to open source without coding"
+description: "Ways to help open-source projects without writing code: bug reports, feature ideas, documentation, translations and testing, plus tips for your first patch."
 date: "2018-01-27T09:12:00+00:00"
 updated: "2022-08-12T10:42:38+00:00"
 categories: ["linux"]
+tags: ["Git"]
 image: "/blog/media/2021/01/opensource-practices.jpg"
 ---
 

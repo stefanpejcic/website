@@ -1,10 +1,10 @@
 ---
-title: "🚫 Disable multiple identities in ✉️ Roundcube"
-description: "To disable multiple identities in Roundcube you need to edit the following file: config/main.inc.php and in it locate this section: Setting the value of…"
+title: "Disable multiple identities in Roundcube"
+description: "Stop Roundcube users from adding identities or changing their From address by setting identities_level in the Roundcube config, with every level explained."
 date: "2020-04-04T21:24:00+00:00"
 updated: "2021-03-06T07:52:32+00:00"
 categories: ["cp"]
-tags: ["Roundcube"]
+tags: ["Roundcube", "Email"]
 image: "/blog/media/2021/02/roundcube-html.png"
 ---
 

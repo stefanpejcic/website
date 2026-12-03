@@ -1,6 +1,6 @@
 ---
-title: "How to Change SSH port 🔢 in cPanel"
-description: "In order to change the SSH port and protocol, you will have to edit sshd_config file, uncomment the port lien and add new port number."
+title: "Change the SSH port on a cPanel server"
+description: "Move SSH off port 22 on a cPanel server: uncomment Port in sshd_config, set a new port number and Protocol 2, then restart the sshd service to apply it."
 date: "2022-08-12T09:42:32+00:00"
 updated: "2022-08-12T09:42:32+00:00"
 categories: ["cp"]

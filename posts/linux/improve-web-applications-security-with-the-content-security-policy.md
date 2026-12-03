@@ -1,6 +1,6 @@
 ---
-title: "Improve web applications security with the Content Security Policy"
-description: "Content Security Policy (CSP) is a security layer that can help you detect and mitigate Cross Site Scripting (XSS) and data injection attacks."
+title: "Content Security Policy (CSP): stop XSS in web applications"
+description: "Use the Content-Security-Policy header to block inline scripts and untrusted sources, so XSS and data injection attacks fail, plus browser support for CSP."
 date: "2021-05-02T14:32:40+00:00"
 categories: ["linux", "win"]
 image: "/blog/media/2021/05/csp-error.png"

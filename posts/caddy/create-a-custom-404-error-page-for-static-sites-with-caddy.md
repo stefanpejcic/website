@@ -1,6 +1,6 @@
 ---
 title: "Create a custom 404 error page for static sites with Caddy"
-description: "If you are using Caddy 2 web server, the handle_errors directive allows creating a new rule for serving a custom page on a 404 error. In this example I…"
+description: "Serve your own 404 page for a static site on Caddy 2 with the handle_errors directive and a rewrite to a custom template, with the full Caddyfile example."
 date: "2022-08-08T08:26:00+00:00"
 updated: "2022-08-02T08:31:13+00:00"
 categories: ["caddy"]

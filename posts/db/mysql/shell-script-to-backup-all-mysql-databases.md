@@ -1,11 +1,11 @@
 ---
-title: "Shell Script to Backup All MySQL databases"
-description: "Here is a simple bash script that I use to backup all mysql databases from the server: Save it as backup-mysql.sh, make it executable and create a cron to…"
+title: "Bash script to back up all MySQL databases"
+description: "A bash script that dumps every MySQL database into a dated folder, and the cron job that runs it every night and writes a log of each backup."
 date: "2022-01-14T15:37:00+00:00"
 updated: "2022-01-02T16:06:43+00:00"
 categories: ["mysql", "linux"]
 image: "/blog/media/2022/01/mysql-backup-script.png"
-tags: ["Backups", "Bash scripting", "Malware"]
+tags: ["Backups", "Bash scripting", "Cron jobs"]
 ---
 
 Here is a simple bash script that I use to backup all mysql databases from the server:

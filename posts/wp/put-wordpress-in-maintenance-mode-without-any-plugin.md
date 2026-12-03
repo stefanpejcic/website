@@ -1,8 +1,9 @@
 ---
-title: "Put WordPress in maintenance mode without any plugin"
-description: "If for whatever reason you need to prevent your visitors from seeing a broken version of the site during maintenance, and to give them a heads up on the…"
+title: "Put WordPress in maintenance mode without a plugin"
+description: "Use WordPress's built-in maintenance mode: create a .maintenance file in the site root, or add a constant to wp-config.php, and show your own page."
 date: "2021-03-17T18:26:45+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/03/two-colleagues-factory.jpg"
 ---
 

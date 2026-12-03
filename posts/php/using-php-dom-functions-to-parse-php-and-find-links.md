@@ -1,6 +1,6 @@
 ---
-title: "Using PHP DOM Functions to Parse PHP and Find Links"
-description: "When developing websites, there are a million and one reasons that you will find yourself needing to parse some HTML to find snippets of information. On…"
+title: "Parse HTML and find links with PHP DOM functions"
+description: "Regular expressions break on real-world HTML. Use PHP's DOMDocument to load a page and list every link and its anchor text reliably instead."
 date: "2021-01-18T19:41:49+00:00"
 updated: "2021-01-18T19:41:49+00:00"
 categories: ["php"]

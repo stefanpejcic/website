@@ -1,6 +1,6 @@
 ---
-title: "Proxmox MailGateway login via Curl"
-description: "Proxmox MailGateway login via Curl: Example response:"
+title: "Log in to the Proxmox Mail Gateway API with curl"
+description: "Get an authentication ticket and CSRF token from the Proxmox Mail Gateway API with one curl command, to use in later API calls, with an example response."
 date: "2023-09-25T11:28:39+00:00"
 categories: ["linux"]
 tags: ["Proxmox"]

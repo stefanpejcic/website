@@ -1,9 +1,10 @@
 ---
-title: "Unable to generate a URL for the named route “metrics_page” as such route does not exist."
-description: "500 Internal Server Error on PrestaShop admin login: The first step when troubleshooting any application is to check the error logs, in my case all logs…"
+title: "PrestaShop: Unable to generate a URL for the named route metrics_page"
+description: "PrestaShop admin login gave a 500 error. Debug mode showed 'Unable to generate a URL for the named route metrics_page', caused by the Metrics module."
 date: "2022-06-11T14:25:00+00:00"
 updated: "2022-06-12T08:25:09+00:00"
 categories: ["prestashop"]
+tags: ["PHP", "Logs"]
 image: "/blog/media/2022/05/image-25.png"
 ---
 

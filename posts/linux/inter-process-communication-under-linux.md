@@ -1,6 +1,6 @@
 ---
-title: "Inter-process communication under Linux 🐧"
-description: "There are roughly the following types of inter-process communication under Linux: socket Pipes (including anonymous pipes for parent and child processes…"
+title: "Inter-process communication on Linux: pipes, sockets and more"
+description: "The ways Linux processes talk to each other: sockets, anonymous and named pipes, semaphores, shared memory and message queues, and the functions each uses."
 date: "2020-02-14T19:00:00+00:00"
 updated: "2021-03-06T07:56:20+00:00"
 categories: ["linux"]

@@ -1,8 +1,9 @@
 ---
-title: "du and df show different sizes"
-description: "Notable differences between du and df output usually happen because a file was deleted, but the processes that were writing data into that file are still…"
+title: "Why du and df show different disk usage"
+description: "du and df disagree when a deleted file is still open by a process. Find those files with lsof +L1, restart the service and empty logs safely with truncate."
 date: "2021-05-20T18:37:34+00:00"
 categories: ["linux"]
+tags: ["Disk space & inodes", "Logs"]
 image: "/blog/media/2021/05/df.png"
 ---
 

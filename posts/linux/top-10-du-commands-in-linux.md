@@ -1,6 +1,6 @@
 ---
-title: "Top 10 du commands in Linux"
-description: "Here are my top 10 du commands with examples: Disk usage for all files in dir This is the most basic usage of the du command: Human Readable format By…"
+title: "10 du commands to check disk usage on Linux"
+description: "Ten du commands for finding what fills your disk: human-readable sizes, folder totals, sorting by size or date, the top 5 largest files and exclusions."
 date: "2021-07-07T18:22:54+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/07/du9.png"

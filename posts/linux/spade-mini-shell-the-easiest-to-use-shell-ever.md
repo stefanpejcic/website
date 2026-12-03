@@ -1,10 +1,10 @@
 ---
-title: "Spade Mini Shell – the easiest to use shell ever ! 😂🤣"
-description: "During a regular anaysis of a WordPress website for a new user I’ve noticed a file named wp-blogs.php in the public_html folder. As an experienced…"
+title: "Spade Mini Shell: a PHP web shell found on WordPress"
+description: "Analysis of Spade Mini Shell, a PHP web shell hidden as wp-blogs.php in a WordPress site: what it does and why a file name like that should raise alarms."
 date: "2021-02-11T19:02:05+00:00"
 updated: "2021-03-06T08:50:56+00:00"
 categories: ["linux", "cp"]
-tags: ["WordPress"]
+tags: ["WordPress", "Malware", "PHP"]
 image: "/blog/media/2021/02/SPADE-SHELL.png"
 ---
 

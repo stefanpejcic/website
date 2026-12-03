@@ -1,6 +1,6 @@
 ---
-title: "Sample postwwwacct.dir scripts"
-description: "This directory contains some sample scripts that can be dropped into /etc/postwwwacct.dir. Note that you need to be root to set up this stuff, which means…"
+title: "Sample postwwwacct scripts for cPanel account creation"
+description: "Sample scripts for cPanel's /etc/postwwwacct.dir that run automatically after a new account is created: what each one does and how to install them."
 date: "2021-02-12T20:16:23+00:00"
 updated: "2021-02-12T20:16:23+00:00"
 categories: ["cp"]

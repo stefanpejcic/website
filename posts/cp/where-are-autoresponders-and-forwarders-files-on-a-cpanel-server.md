@@ -1,9 +1,10 @@
 ---
-title: "Where are autoresponders and forwarders files on a cPanel server"
-description: "On cPanel servers user forwarders and autoresponders are located in the /etc/valiases/ directory and separate for each domain (Forwarders and…"
+title: "Where cPanel stores autoresponder and forwarder files"
+description: "cPanel keeps every domain's forwarders and autoresponders in one /etc/valiases file. What each line in that file means and how to read it for a domain."
 date: "2022-02-12T13:43:00+00:00"
 updated: "2022-06-20T13:40:15+00:00"
 categories: ["cp"]
+tags: ["Email"]
 image: "/blog/media/2022/01/image-16.png"
 ---
 

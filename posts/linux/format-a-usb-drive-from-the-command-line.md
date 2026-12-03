@@ -1,6 +1,6 @@
 ---
-title: "Format a USB drive from the Command Line"
-description: "Although we have applications to format USB drives like “gparted” in Linux, knowing the process in the command line is useful when working remotely or…"
+title: "Format a USB drive from the Linux command line"
+description: "Format a USB drive on any Linux distribution without gparted: find the drive's device name, unmount it, create a new file system and check the result."
 date: "2022-01-19T00:57:00+00:00"
 updated: "2022-01-01T01:05:55+00:00"
 categories: ["linux"]

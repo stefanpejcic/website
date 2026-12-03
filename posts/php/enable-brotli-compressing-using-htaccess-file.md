@@ -1,6 +1,6 @@
 ---
-title: "Enable Brotli Compressing using .htaccess file"
-description: "To check if Brotli is enabled on the server for the current PHP version: To use it on the website add the following to the beginning of the .htaccess…"
+title: "Enable Brotli compression with .htaccess"
+description: "Check that Brotli is available in PHP, serve Brotli-compressed CSS and JS through .htaccess rewrite rules and confirm the content-encoding: br header."
 date: "2023-04-16T21:09:15+00:00"
 categories: ["php", "cp", "linux", "wp"]
 image: "/blog/media/2023/04/image.png"

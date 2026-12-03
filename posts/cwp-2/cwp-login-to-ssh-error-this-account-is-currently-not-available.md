@@ -1,6 +1,6 @@
 ---
-title: "CWP Login to SSH error: This account is currently not available"
-description: "The SSH login error This account is currently not available indicates that the user does not have a proper shell set."
+title: "CWP SSH login error: This account is currently not available"
+description: "SSH login to a CWP user fails with 'This account is currently not available' because the user has no valid shell. Enable shell access and set one with chsh."
 date: "2023-02-27T09:22:31+00:00"
 updated: "2023-02-21T09:23:13+00:00"
 categories: ["cwp-2"]

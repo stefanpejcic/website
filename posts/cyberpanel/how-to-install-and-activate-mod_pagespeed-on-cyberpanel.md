@@ -1,6 +1,6 @@
 ---
-title: "How to install and activate mod_pagespeed on Cyberpanel"
-description: "In this guide I will be adding the PageSpeed Module from the WebAdmin Console."
+title: "Install and enable mod_pagespeed on CyberPanel (OpenLiteSpeed)"
+description: "Add Google's PageSpeed module to OpenLiteSpeed on CyberPanel from the WebAdmin console, enable it and check in the page source that it optimizes the site."
 date: "2021-10-02T16:56:37+00:00"
 categories: ["cyberpanel", "lsws"]
 image: "/blog/media/2021/10/mod_pagespeed.png"

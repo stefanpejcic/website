@@ -1,6 +1,6 @@
 ---
-title: "💻 Computer Hardware Shop"
-description: "The hardware that you need for your computer will be determined largely by what you want to be able to do with your computer. It is fairly obvious that if…"
+title: "Shopping for computer hardware: what to consider"
+description: "How to choose computer hardware for what you do: the obvious devices like webcams and drawing pads, and the less obvious specs that decide how well they work."
 date: "2021-01-03T13:00:45+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"

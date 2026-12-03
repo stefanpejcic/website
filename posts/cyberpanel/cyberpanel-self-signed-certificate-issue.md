@@ -1,6 +1,6 @@
 ---
-title: "CyberPanel Self-Signed Certificate issue [SOLVED]"
-description: "Here is a quick fix to generate a new SSL and replace the self signed certificate in CyberPanel using ZeroSSL."
+title: "CyberPanel generates self-signed certificates instead of Let's Encrypt"
+description: "New CyberPanel domains got self-signed certificates because ACME switched to ZeroSSL. Issue a real certificate manually and add it in CyberPanel."
 date: "2021-06-25T17:09:16+00:00"
 updated: "2021-12-21T15:48:56+00:00"
 categories: ["cyberpanel", "lsws"]

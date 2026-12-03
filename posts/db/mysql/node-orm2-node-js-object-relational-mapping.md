@@ -1,6 +1,6 @@
 ---
-title: "node-orm2 — Node.js Object Relational Mapping 🧭"
-description: "ORM Package for Node.js. Works with MySQL, PostgreSQL and SQLite."
+title: "node-orm2: ORM for Node.js with MySQL, PostgreSQL and SQLite"
+description: "An example of node-orm2, an object-relational mapper for Node.js: connect to MySQL, define a model with types and methods, then find and save records."
 date: "2020-01-18T19:52:00+00:00"
 updated: "2021-03-06T07:57:25+00:00"
 categories: ["mysql", "db", "postgresql"]

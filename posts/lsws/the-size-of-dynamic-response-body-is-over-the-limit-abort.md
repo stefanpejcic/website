@@ -1,9 +1,10 @@
 ---
-title: "The size of dynamic response body is over the limit, abort!"
-description: "When downloading large files in NextCloud from a LiteSpeed server the download fails after 500mb. The following error is recorded in error logs: The size…"
+title: "LiteSpeed: The size of dynamic response body is over the limit"
+description: "Large Nextcloud downloads stopped at 500 MB on LiteSpeed with 'dynamic response body is over the limit'. Lift the limit for one site with a .htaccess rule."
 date: "2022-09-06T09:11:00+00:00"
 updated: "2022-08-22T09:12:04+00:00"
 categories: ["lsws", "apache", "cp"]
+tags: [".htaccess"]
 image: "/blog/media/2022/08/wKf59EFJNH.png"
 ---
 

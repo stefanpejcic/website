@@ -1,9 +1,10 @@
 ---
-title: "cPanel WebDav not working for a single cPanel account"
-description: "cPanel WebDav not working for a single cPanel account: PROPFIND: / -> 400 ‘Bad Request’ {Can’t locate Cpanel/Carp.pm in @INC (you may need to install the…"
+title: "cPanel WebDAV not working for one account: Can't locate Cpanel/Carp.pm"
+description: "WebDAV failed for one cPanel account with 400 Bad Request and 'Can't locate Cpanel/Carp.pm in @INC'. Deleting a stale webdav_locks.bin.lock file fixed it."
 date: "2023-02-11T15:56:07+00:00"
 updated: "2023-03-23T10:21:46+00:00"
 categories: ["cp"]
+tags: ["Logs"]
 image: "/blog/media/2023/01/image-5.png"
 ---
 

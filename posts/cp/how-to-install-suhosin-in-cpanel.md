@@ -1,9 +1,10 @@
 ---
-title: "How to Install Suhosin in cPanel"
-description: "Suhosin is an advanced protection system for PHP installations. It was designed to protect servers and users from known and unknown flaws in PHP…"
+title: "Install the Suhosin PHP extension on cPanel"
+description: "Compile the Suhosin hardening extension for PHP on a cPanel server with phpize and make, then load it from php.ini by setting the right extension_dir."
 date: "2021-02-13T06:35:57+00:00"
 updated: "2021-02-13T06:35:57+00:00"
 categories: ["cp"]
+tags: ["PHP", "Security"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

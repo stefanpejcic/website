@@ -1,8 +1,9 @@
 ---
-title: "Networking Basics"
-description: "Computer networks are sets of computers and other hardware devices that are connected to one another."
+title: "Computer networking basics"
+description: "What a computer network is, which devices can be part of one, and how computers, printers and drives communicate over wired and wireless connections."
 date: "2021-01-03T12:47:54+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

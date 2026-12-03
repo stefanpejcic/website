@@ -1,8 +1,9 @@
 ---
-title: "👨‍💻 Network Companies"
-description: "Network companies offer services that can help with the design and maintenance of effective computer networks. They enable small businesses and other…"
+title: "Network companies: when to outsource your network"
+description: "What network companies do for small businesses, designing and maintaining computer networks, and when it makes sense to hand the network to an outside company."
 date: "2021-01-03T12:54:39+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

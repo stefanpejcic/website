@@ -1,6 +1,6 @@
 ---
-title: "Install 🛡️ CSF Firewall on RHEL / CentOS 8"
-description: "ConfigServer (CSF) is advanced open-source firewall for Linux and here is how to install it on CENTOS 8 1. Disable firewalld 2. Install iptables 3. Start…"
+title: "Install CSF firewall on RHEL / CentOS 8"
+description: "Install ConfigServer Firewall on CentOS 8 or RHEL 8: disable firewalld, install and enable iptables, install CSF and test the kernel modules with csftest."
 date: "2019-01-28T18:44:00+00:00"
 updated: "2021-03-06T08:01:47+00:00"
 categories: ["cp"]

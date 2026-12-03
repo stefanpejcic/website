@@ -1,6 +1,6 @@
 ---
-title: "PHP Script to check for open ports"
-description: "Here is a simple PHP script that you can use to test if a port is open on the server or not."
+title: "PHP script to check open ports on a server"
+description: "A small PHP script that tests common ports with fsockopen and shows which are open, on your own server or another IP, right in the browser."
 date: "2021-04-24T05:22:30+00:00"
 updated: "2021-09-04T07:59:05+00:00"
 categories: ["php", "apache", "cp", "linux"]

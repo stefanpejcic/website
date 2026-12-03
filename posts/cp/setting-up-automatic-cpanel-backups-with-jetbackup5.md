@@ -1,6 +1,6 @@
 ---
-title: "Setting up automatic cPanel backups with JetBackup5"
-description: "In this guide, I will be setting JetBackup5 on a new server, with a remote (SSH) destination, and scheduling daily cPanel backups."
+title: "Automatic cPanel backups with JetBackup 5 to an SSH destination"
+description: "Install JetBackup 5 on cPanel, add a remote SSH destination and schedule daily backups, then limit CPU and IO and fix the PostgreSQL config it needs."
 date: "2022-12-03T11:38:29+00:00"
 updated: "2022-12-09T16:21:16+00:00"
 categories: ["cp"]

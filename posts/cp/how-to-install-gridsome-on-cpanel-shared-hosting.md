@@ -1,6 +1,6 @@
 ---
-title: "How to install Gridsome on cPanel shared hosting"
-description: "Gridsome is a Vue.js static site generaqtor that requires yarn, nodejs and NPM in order to generate website files. I recommend using two separate devices…"
+title: "Install and build Gridsome on cPanel shared hosting"
+description: "Build a Gridsome (Vue.js) static site on cPanel shared hosting: create a Node.js 14+ app, upload the project, install modules and run yarn build in the terminal."
 date: "2021-01-25T10:50:46+00:00"
 updated: "2022-06-20T13:41:36+00:00"
 categories: ["cp"]

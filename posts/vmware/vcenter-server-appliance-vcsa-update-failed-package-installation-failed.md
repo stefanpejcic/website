@@ -1,9 +1,10 @@
 ---
-title: "vCenter Server Appliance (VCSA) update failed: package installation failed"
-description: "When VCSA (vCenter Server Appliance) update failed during a package installation, it is impossible to start/stop VAMI operation. Also rebooting VSCA VM…"
+title: "VCSA update failed: package installation failed"
+description: "A failed vCenter Server Appliance update leaves VAMI stuck. Delete software_update_state.conf over SSH and VCSA works again, ready to retry the update."
 date: "2022-05-30T10:27:00+00:00"
 updated: "2022-04-28T10:49:17+00:00"
 categories: ["vmware"]
+tags: ["SSH"]
 image: "/blog/media/2022/04/image-119.png"
 ---
 

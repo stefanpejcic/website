@@ -1,8 +1,9 @@
 ---
-title: "Delete a bunch of rows from MySQL database without table locking"
-description: "Running a DELETE FROM table query in a database with millions of records would lock the table and cause the website to halt. This is where LIMIT clause…"
+title: "Delete millions of rows in MySQL without locking the table"
+description: "A big DELETE locks the table and stalls the site. Delete rows in batches with LIMIT instead, from plain SQL, a PHP loop or a Laravel command."
 date: "2021-01-18T18:56:43+00:00"
 categories: ["mysql"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/php___mysql_wallpaper_by_milesandryprower_d9o6yat-fullview.jpg"
 ---
 

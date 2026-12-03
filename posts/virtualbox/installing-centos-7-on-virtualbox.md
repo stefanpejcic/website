@@ -1,6 +1,6 @@
 ---
-title: "Installing CentOS 7 🐧 on VirtualBox"
-description: "the VirtualBox and VMware images are created in such a way that they are less in size but contains all the standard packages required for instant run."
+title: "Install CentOS 7 on VirtualBox from a ready-made image"
+description: "Get CentOS 7 running in VirtualBox in minutes: download a prebuilt VM image, import it into VirtualBox and set the network adapter to Bridged."
 date: "2021-01-16T10:48:48+00:00"
 updated: "2021-03-06T07:48:15+00:00"
 categories: ["virtualbox", "linux"]

@@ -1,10 +1,11 @@
 ---
-title: "✅ How to Fix Briefly Unavailable for Scheduled Maintenance – WordPress"
-seo_title: "✅ How to Fix Briefly Unavailable for Scheduled Maintenance WordPress"
-description: "The Briefly Unavailable for Scheduled Maintenance page is visible when WordPress core, theme and/or plugin updates are running. But from time to time…"
+title: "Fix WordPress stuck in 'Briefly unavailable for scheduled maintenance'"
+seo_title: "Fix 'Briefly unavailable for scheduled maintenance' in WordPress"
+description: "WordPress stays stuck on 'Briefly unavailable for scheduled maintenance' after a failed update. Delete the .maintenance file, or customize the message."
 date: "2021-02-14T19:27:00+00:00"
 updated: "2021-03-13T16:32:19+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/02/maintenance.png"
 ---
 

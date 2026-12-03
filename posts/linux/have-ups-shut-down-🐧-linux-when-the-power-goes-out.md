@@ -1,10 +1,10 @@
 ---
-title: "Have UPS shut down 🐧 Linux when the power goes out"
-description: "I’ll share with you my experience in setting up \"a graceful shutdown\" for a Linux machine that is connected to a UPS (Smart-UPS SC620) using NUT software."
+title: "Shut down Linux safely from a UPS with NUT"
+description: "Shut a Linux server down cleanly when a long power outage drains the UPS: connect the UPS, compare apcupsd, NUT and WinPower, and configure NUT step by step."
 date: "2020-08-05T09:10:44+00:00"
 updated: "2020-08-06T08:12:22+00:00"
 categories: ["linux"]
-tags: ["SSL/TLS"]
+tags: ["Networking"]
 image: "/blog/media/2020/08/shutdown-linux.png"
 ---
 

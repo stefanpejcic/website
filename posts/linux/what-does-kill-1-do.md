@@ -1,9 +1,10 @@
 ---
-title: "🐧 What does kill %1 do"
-description: "It means to kill job number 1, not process number one. Jobs can be listed with the jobs command. More broadly, it relates to whichever shell you are…"
+title: "What does kill %1 do in bash?"
+description: "kill %1 sends a signal to job number 1 of your shell, not to process ID 1. How bash job control works and how to list jobs with the jobs command."
 date: "2021-02-19T20:38:39+00:00"
 updated: "2021-03-06T07:46:44+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2021/02/Screenshot-13.png"
 ---
 

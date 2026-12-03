@@ -1,8 +1,9 @@
 ---
-title: "Windows – How to paste Print Screen on MS Paint automatically when press “PrtSc” button"
-description: "How to paste Print Screen on MS Paint automatically when press “PrtSc” button? If you use Windows you are used to pressing the PrtSc button and then…"
+title: "Open Print Screen in MS Paint automatically with AutoHotkey"
+description: "An AutoHotkey script that opens MS Paint and pastes the screenshot every time you press PrtSc, and how to run it at startup from the shell:startup folder."
 date: "2021-02-19T20:55:39+00:00"
 categories: ["win"]
+tags: ["Windows"]
 image: "/blog/media/2021/02/ahk.png"
 ---
 

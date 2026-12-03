@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Printer Ink Cartridges"
-description: "Inkjet printers use ink cartridges that are filled with black or colored ink. The printer sprays tiny drops of ink onto the paper or other medium, which…"
+title: "How printer ink cartridges work"
+description: "How inkjet cartridges place tiny drops of ink on paper, why some cartridges include the print head, and what that means for the cost of replacing them."
 date: "2021-01-03T13:12:33+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"

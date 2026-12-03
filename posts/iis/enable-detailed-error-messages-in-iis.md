@@ -1,9 +1,10 @@
 ---
-title: "Enable 📄 Detailed Error Messages in IIS"
-description: "By default, due to security reasons, IIS hides detailed information about all errors, but you can enable them when needed. Open the web.config file for…"
+title: "Enable detailed error messages in IIS"
+description: "IIS hides error details by default. Show detailed errors for one site or application with a web.config setting while debugging, and why not on production."
 date: "2020-07-14T18:34:28+00:00"
 updated: "2020-11-14T13:59:14+00:00"
 categories: ["iis"]
+tags: ["Windows", "Security"]
 image: "/blog/media/2020/07/Untitled.png"
 ---
 

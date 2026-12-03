@@ -1,9 +1,10 @@
 ---
-title: "⚠️ SQL 2012 Reporting not starting"
-description: "Error Message: Microsoft.Reporting.WinForms.ReportServerException: The Report Server Windows service ‘ReportServer$SCE’ is not running. The service must…"
+title: "SQL Server 2012 Reporting Services won't start"
+description: "Fix 'The Report Server Windows service ReportServer is not running' when SSRS 2012 won't start: raise ServicesPipeTimeout in the registry and restart."
 date: "2021-03-06T08:08:12+00:00"
 updated: "2021-03-06T08:08:12+00:00"
 categories: ["ms-sql", "db"]
+tags: ["Windows"]
 image: "/blog/media/2021/02/sqljpg.jpg"
 ---
 

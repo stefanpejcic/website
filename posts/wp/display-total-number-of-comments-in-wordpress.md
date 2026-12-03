@@ -1,9 +1,10 @@
 ---
-title: "Display total number of 💬 comments in WordPress"
-description: "Add the following code to your active theme’s functions.php file and then add this shortcode [wpm_total_comments] anywhere on your website where you want…"
+title: "Show the total number of comments in WordPress"
+description: "Display the total count of approved comments anywhere on a WordPress site with a small shortcode added to your theme's functions.php file."
 date: "2018-11-25T21:22:00+00:00"
 updated: "2021-03-06T08:02:30+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/comment.jpg"
 ---
 

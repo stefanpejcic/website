@@ -1,9 +1,10 @@
 ---
-title: "Working with the 🐧 Linux Shell"
-description: "The shell is probably the most important tool you will use in GNU/Linux. Besides using it to enter simple commands, the shell will allow you to take…"
+title: "Working with the Linux shell: the basics"
+description: "What the Linux shell does: shortcuts for commands and file names, redirecting output, the user environment, background jobs and simple shell programs."
 date: "2020-08-18T20:20:00+00:00"
 updated: "2021-03-06T07:49:51+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

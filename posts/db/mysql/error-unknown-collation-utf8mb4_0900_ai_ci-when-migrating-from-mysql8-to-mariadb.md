@@ -1,6 +1,6 @@
 ---
-title: "Error: Unknown collation utf8mb4_0900_ai_ci when migrating from MySQL8 to MariaDB"
-description: "When importing a database from MySQL8 server to MariaDB the following error is displayed: Error: Unknown collation utf8mb4_0900_ai_ci What is the meaning…"
+title: "Unknown collation utf8mb4_0900_ai_ci: MySQL 8 dump into MariaDB"
+description: "Importing a MySQL 8 dump into MariaDB fails with 'Unknown collation: utf8mb4_0900_ai_ci'. What the collation means and the quick search and replace fix."
 date: "2022-11-20T15:56:00+00:00"
 updated: "2022-11-07T15:56:29+00:00"
 categories: ["mysql", "db"]

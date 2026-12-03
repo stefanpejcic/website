@@ -1,6 +1,6 @@
 ---
-title: "UID MOVE: IMAP session state is inconsistent, please relogin."
-description: "On cPanel emails are stored by default in Maildir format where each email is stored as a separate file in the /home/user/mail/domain/email//cur directory.…"
+title: "UID MOVE: IMAP session state is inconsistent, please relogin"
+description: "Moving or deleting mail failed with 'UID MOVE: IMAP session state is inconsistent' because of a corrupt mbox file. Convert it to Maildir and find others."
 date: "2022-04-04T08:32:00+00:00"
 updated: "2022-03-14T08:56:14+00:00"
 categories: ["cp"]

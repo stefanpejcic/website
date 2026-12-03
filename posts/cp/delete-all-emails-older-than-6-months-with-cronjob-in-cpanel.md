@@ -1,11 +1,11 @@
 ---
-title: "Delete all emails older than 6 months with Cronjob in cPanel"
-description: "Here is how to delete all emails older than 6 months from cPanel using a cronjob."
+title: "Delete emails older than 6 months in cPanel with a cron job"
+description: "Free up mailbox space on cPanel automatically: a cron job with find that deletes emails older than 6 months from the new and cur folders of every mailbox."
 date: "2021-05-11T16:39:20+00:00"
 updated: "2021-05-12T17:32:29+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/05/tmpwatch-remove-emails.png"
-tags: ["Email"]
+tags: ["Email", "Cron jobs", "Disk space & inodes"]
 ---
 
 Here is how to delete all emails older than 6 months from cPanel using a cronjob.

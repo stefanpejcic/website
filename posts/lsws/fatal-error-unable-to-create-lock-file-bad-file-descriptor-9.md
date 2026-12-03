@@ -1,9 +1,10 @@
 ---
-title: "Fatal Error Unable to create lock file: Bad file descriptor (9)"
-description: "503 error on user websites caused by CageFS Check the logs Fri Apr 29 12:32:02 2022 (95855): Fatal Error Unable to create lock file: Bad file descriptor…"
+title: "503 error: Unable to create lock file: Bad file descriptor (9)"
+description: "Sites returned 503 and the log showed 'Fatal Error Unable to create lock file: Bad file descriptor (9)'. Disabling and re-enabling CageFS for the user fixed it."
 date: "2022-04-28T10:34:00+00:00"
 updated: "2022-04-29T10:47:52+00:00"
 categories: ["lsws", "apache", "cp", "php"]
+tags: ["CloudLinux", "Logs"]
 image: "/blog/media/2022/04/image-130.png"
 ---
 

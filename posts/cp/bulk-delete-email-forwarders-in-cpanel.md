@@ -1,6 +1,6 @@
 ---
-title: "Bulk delete ✉️ email forwarders in cPanel"
-description: "Email forwarders in cPanel are stored in file /etc/valiases/domain *Where domain is the domain name under which email forwarders are created. To bulk…"
+title: "Bulk delete email forwarders in cPanel"
+description: "cPanel stores a domain's email forwarders in /etc/valiases/domain. Edit that file to delete many forwarders at once instead of removing them one by one."
 date: "2021-03-04T21:16:24+00:00"
 updated: "2021-03-06T08:46:00+00:00"
 categories: ["cp"]

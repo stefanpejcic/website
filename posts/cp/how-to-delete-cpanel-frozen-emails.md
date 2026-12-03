@@ -1,6 +1,6 @@
 ---
-title: "How to Delete 🚮 cPanel Frozen ✉️ Emails"
-description: "Howto check number of emails in the mail queue: To check the email ID, sender and receiver of the each email: To delete frozen emails from the mail queue…"
+title: "Delete frozen emails from the Exim queue on cPanel"
+description: "Count the emails in the Exim mail queue on cPanel and delete all frozen messages, or mail sent by scripts with an empty sender, with one exim command."
 date: "2022-08-12T10:20:36+00:00"
 updated: "2022-08-12T10:20:36+00:00"
 categories: ["cp"]

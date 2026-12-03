@@ -1,8 +1,9 @@
 ---
-title: "WHO deleted files in cPanel and where from"
-description: "Check the following log files:/var/log/messages - to check if the files were deleted using FTP, file manager or using shell access."
+title: "Find who deleted files in cPanel and how"
+description: "Find out who deleted files from a cPanel account: check the FTP log, the cPanel File Manager error_log and the shell history to see how the files were removed."
 date: "2021-04-05T16:23:03+00:00"
 categories: ["cp"]
+tags: ["Logs"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

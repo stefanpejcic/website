@@ -1,6 +1,6 @@
 ---
-title: "Install Redis daemon and Redis PHP extension in cPanel"
-description: "Here is how to install Redis daemon on cPanel/WHM server and add the Redis PHP extension to each EasyApache PHP version."
+title: "Install Redis and the Redis PHP extension on cPanel"
+description: "Install the Redis server on cPanel/WHM from the Remi repo and add the redis extension to every EasyApache PHP version, then verify Redis support in each one."
 date: "2023-02-21T13:21:36+00:00"
 updated: "2023-07-05T09:37:13+00:00"
 categories: ["cp"]

@@ -1,11 +1,11 @@
 ---
-title: "📍 Display User’s IP Address 🌍 in WordPress"
-description: "Add the following code to your active theme’s functions.php file and then add this shortcode [show_ip] anywhere on your website where you want the IP to…"
+title: "Show the visitor's IP address in WordPress"
+description: "A [show_ip] shortcode for WordPress that displays the visitor's IP address, including visitors behind a proxy, added to your theme's functions.php."
 date: "2019-06-17T21:17:00+00:00"
 updated: "2021-03-06T07:59:23+00:00"
 categories: ["wp"]
 image: "/blog/media/2021/01/ip.jpg"
-tags: ["Networking"]
+tags: ["PHP"]
 ---
 
 Add the following code to your active theme’s functions.php file and then add this shortcode **[show_ip]** anywhere on your website where you want the IP to display.

@@ -1,9 +1,10 @@
 ---
-title: "💾 Storing InnoDB Tables on Multiple 📁 Directories and 💿 Disks"
-description: "InnoDB by default stores all data in one large file, typically referred to as the InnoDB tablespace. Without customisation, A file named ibdata1 at the…"
+title: "Store InnoDB tables on multiple directories and disks"
+description: "Spread InnoDB tables across several disks with innodb_file_per_table and symlinked database folders, so one big ibdata1 doesn't fill a single disk."
 date: "2015-06-24T19:27:00+00:00"
 updated: "2021-03-06T08:06:54+00:00"
 categories: ["mysql", "db"]
+tags: ["Disk space & inodes"]
 image: "/blog/media/2021/01/mysql_wallpaper_by_milesandryprower_d9o6y9z-fullview.jpg"
 ---
 

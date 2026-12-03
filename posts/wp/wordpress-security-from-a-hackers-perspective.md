@@ -1,10 +1,10 @@
 ---
-title: "WordPress Security from a 👨‍💻 Hackers perspective"
-description: "A few months ago I was approached by blank from blank on Fiverr regarding “WordPress Development” job, but actually, it had nothing to do with…"
+title: "WordPress security from a hacker's perspective"
+description: "What a PBN builder taught me about attacking WordPress, and how to defend: hide the login, strong passwords, 2FA, table prefix, SSL and a Cloudflare layer."
 date: "2019-08-23T06:10:00+00:00"
 updated: "2021-03-06T07:58:40+00:00"
 categories: ["wp"]
-tags: ["Security", "Backups", "DDoS", "SSL/TLS", "Cloudflare"]
+tags: ["Security", "Cloudflare", "SSL/TLS"]
 image: "/blog/media/2020/08/wp.png"
 ---
 

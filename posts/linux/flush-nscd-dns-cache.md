@@ -1,10 +1,10 @@
 ---
-title: "Flush nscd DNS cache"
-description: "name service cache daemon (nscd) cache is persistent by default on CentOS 7, to flush it, you need to run: -i stands for invalidate. You can also check if…"
+title: "Flush the nscd DNS cache on Linux"
+description: "nscd keeps a persistent DNS cache on CentOS 7. Flush it with nscd -i hosts and check the hosts cache settings with nscd -g to see if it is persistent."
 date: "2022-05-18T12:30:00+00:00"
 updated: "2022-04-12T12:35:25+00:00"
 categories: ["linux"]
-tags: ["DNS"]
+tags: ["DNS", "CentOS"]
 image: "/blog/media/2022/04/image-82.png"
 ---
 

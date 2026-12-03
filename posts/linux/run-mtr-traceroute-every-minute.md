@@ -1,8 +1,9 @@
 ---
-title: "Run MTR (traceroute) every minute"
-description: "From time to time I’m experiencing Connection timed out errors in cPanel > Sent Summary and I need a way to run MTR at that exact time to troubleshoot the…"
+title: "Run MTR every minute to catch network timeouts"
+description: "Catch intermittent 'Connection timed out' errors: run mtr in report mode from cron every minute, log the output and check the log when the error appears."
 date: "2022-07-31T18:21:40+00:00"
 categories: ["linux"]
+tags: ["Networking", "Cron jobs", "Logs"]
 image: "/blog/media/2022/07/mtr.png"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "How to disable the Welcome panel in cPanel 94 ✔️"
-description: "Back in December 2020, cPanel introduced the Welcome panel for new cPanel accounts in the cPanel version 94. This feature by default shows Creating an…"
+title: "Disable the Welcome panel in cPanel 94 and newer"
+description: "cPanel 94 added a Welcome panel to new accounts. Hide it for a user with one uapi NVData command that marks the panel as dismissed, no theme edits needed."
 date: "2021-02-12T20:27:01+00:00"
 updated: "2021-03-06T08:50:25+00:00"
 categories: ["cp"]

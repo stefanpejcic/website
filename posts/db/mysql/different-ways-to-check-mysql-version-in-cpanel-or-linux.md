@@ -1,10 +1,10 @@
 ---
-title: "Different Ways to Check MySQL version in cPanel or Linux"
-description: "Here are different ways to check the version of the MySQL server installed on your WHM/ cPanel (or any Linux)"
+title: "Check the MySQL version in cPanel or on Linux: 6 ways"
+description: "Six ways to check your MySQL or MariaDB version: cPanel Server Information, phpMyAdmin, mysql -V, the MySQL client, SHOW VARIABLES and the status command."
 date: "2021-06-26T09:30:49+00:00"
 categories: ["mysql", "cp", "linux"]
 image: "/blog/media/2021/06/notepad_23Z4fPgsFR.png"
-tags: ["cPanel", "phpMyAdmin"]
+tags: ["cPanel", "phpMyAdmin", "MariaDB"]
 ---
 
 By far MySQL is the most popular Relational database management system and knowing which MySQL version you are running can be important in some situations.

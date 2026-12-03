@@ -1,9 +1,10 @@
 ---
-title: "Editing Magento Database Configuration File"
-description: "From the root of your Magento installation enter the app/etc/ folder and edit env.php file which contains all the information related to your database…"
+title: "Change the database settings in Magento 2 (env.php)"
+description: "Change Magento 2's database host, name, user or password in app/etc/env.php, then flush the Magento cache so the store uses the new connection."
 date: "2023-02-07T09:42:52+00:00"
 updated: "2023-02-03T09:44:32+00:00"
 categories: ["magento"]
+tags: ["PHP"]
 image: "/blog/media/2023/02/image-1.png"
 ---
 

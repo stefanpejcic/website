@@ -1,9 +1,10 @@
 ---
-title: "dupeguru – find and remove duplicate files"
-description: "DupeGuru is a simple application to locate all the duplicate files on your PC and delete them easily. The hard disk may be filled with duplicate files…"
+title: "dupeGuru: find and remove duplicate files on Linux"
+description: "dupeGuru scans folders for duplicate files and deletes them in a few clicks. How to install it on Linux and use it; it freed 40 GB on my disk."
 date: "2022-06-05T23:54:00+00:00"
 updated: "2022-05-09T10:31:54+00:00"
 categories: ["linux"]
+tags: ["Disk space & inodes"]
 image: "/blog/media/2021/12/select-folders.png"
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "How to Install CloudFlare cPanel Plugin"
-description: "Back in 2017 Cloudflare released a cPanel plugin making it easier than ever to setup and manage Cloudflare directly from within cPanel. Cloudflare cPanel…"
+title: "Install the Cloudflare cPanel plugin"
+description: "Install Cloudflare's cPanel plugin with one command so users can enable Cloudflare in two clicks, and turn on full zone provisioning to edit all DNS records."
 date: "2020-12-12T15:42:57+00:00"
 updated: "2021-03-06T12:26:09+00:00"
 categories: ["cp"]
-tags: ["Cloudflare"]
+tags: ["Cloudflare", "DNS"]
 image: "/blog/media/2020/12/screencapture-54-244-113-231-2083-cpsess4831232703-frontend-paper_lantern-cloudflare-index-live-php-1460137488617.png"
 ---
 

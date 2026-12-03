@@ -1,6 +1,6 @@
 ---
-title: "Connect to an atomic clock and set the time 🕒"
-description: "Insert this line at the end of /etc/rc.d/rc.local: You can use any Network Time Protocol (NTP) server. For a full list, try…"
+title: "Set the Linux clock from an atomic clock with rdate"
+description: "Sync the Linux system time with an atomic clock by running rdate against an NTP server, by hand or at every boot from rc.local, as root."
 date: "2021-01-27T09:41:06+00:00"
 updated: "2021-01-27T09:41:06+00:00"
 categories: ["linux"]

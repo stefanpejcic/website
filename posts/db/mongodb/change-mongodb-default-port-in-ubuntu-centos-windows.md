@@ -1,6 +1,6 @@
 ---
-title: "How to Change MongoDB Default Port in 🐧 Ubuntu/CentOS/Windows"
-description: "The default port that MongoDB runs on is 27017 and to change it we have to edit MongoDB's main configuration file /etc/mongod.conf"
+title: "Change the MongoDB default port on Ubuntu, CentOS or Windows"
+description: "Move MongoDB off port 27017: change the port in mongod.conf or mongod.cfg, restart the service and allow the new port in SELinux on CentOS."
 date: "2020-09-24T21:16:00+00:00"
 updated: "2021-03-06T07:50:15+00:00"
 categories: ["mongodb"]

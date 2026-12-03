@@ -1,8 +1,9 @@
 ---
-title: "[ERROR] Aria engine is not enabled or did not start. The Aria engine must be enabled to continue as mysqld was configured with –with-aria-tmp-tables"
-description: "[ERROR] Aria engine is not enabled or did not start. The Aria engine must be enabled to continue as mysqld was configured with --with-aria-tmp-tables"
+title: "MariaDB won't start: Aria engine is not enabled or did not start"
+description: "MariaDB failed to start with 'Aria engine is not enabled or did not start'. Moving the aria_log_control file out of /var/lib/mysql and restarting fixed it."
 date: "2022-02-04T14:57:21+00:00"
 categories: ["mysql"]
+tags: ["MariaDB"]
 image: "/blog/media/2022/02/MobaXterm_Personal_20.3_yNKz86a65v.png"
 ---
 

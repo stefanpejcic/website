@@ -1,11 +1,11 @@
 ---
-title: "[ERROR] Unknown/unsupported storage engine: InnoDB"
-description: "MariaDB service failed due to insufficient space on /var partition. After removing the log/backup files, MySQL failed to start with the error: Jan 24…"
+title: "MariaDB: Unknown/unsupported storage engine: InnoDB after a full disk"
+description: "After /var filled up, MariaDB refused to start with 'Unknown/unsupported storage engine: InnoDB'. Start it once with innodb_force_recovery, then remove it."
 date: "2023-01-28T07:47:59+00:00"
 updated: "2023-01-24T08:01:03+00:00"
 categories: ["mysql", "db"]
 image: "/blog/media/2023/01/image-2.png"
-tags: ["MariaDB"]
+tags: ["MariaDB", "Disk space & inodes"]
 ---
 
 MariaDB service failed due to insufficient space on /var partition. After removing the log/backup files, MySQL failed to start with the error:

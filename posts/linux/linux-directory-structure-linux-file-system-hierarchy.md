@@ -1,6 +1,6 @@
 ---
-title: "🐧 Linux Directory Structure (Linux File System 📁 Hierarchy)"
-description: "Linux creates many directories upon installation, but many of Linux users are not aware of the use of all those directories. In this article, you will…"
+title: "Linux directory structure: the file system hierarchy explained"
+description: "What every top-level Linux directory is for, from /bin, /boot and /dev to /etc, /home, /tmp, /usr and /var, in one table with a short explanation each."
 date: "2018-01-03T13:34:00+00:00"
 updated: "2021-03-06T08:04:21+00:00"
 categories: ["linux"]

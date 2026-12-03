@@ -1,6 +1,6 @@
 ---
-title: "🕒 5-minute guide to cPanel Email Migration and IMAPSync"
-description: "The two most frequently used storage methods for email server side are mbox and maildir. The mbox format is older and much less common, since its…"
+title: "cPanel email migration with imapsync: 5-minute guide"
+description: "Move mailboxes to a cPanel server by copying maildir files or syncing over IMAP with imapsync, then switch the MX records without losing a single email."
 date: "2021-02-20T06:20:29+00:00"
 updated: "2021-03-06T08:48:51+00:00"
 categories: ["cp", "linux"]

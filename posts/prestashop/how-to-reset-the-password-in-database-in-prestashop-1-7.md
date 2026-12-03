@@ -1,9 +1,10 @@
 ---
-title: "How to reset the password in database in Prestashop 1.7"
-description: "1. Navigate to /app/config folder and open the parameters.php file: or NOTE: On PrestaShop 1.5 this key is named cookie_key and is stored in…"
+title: "Reset a PrestaShop 1.7 admin password in the database"
+description: "Locked out of PrestaShop 1.7? Copy the secret key from parameters.php and set a new MD5 password for the employee in phpMyAdmin, or with one SQL query."
 date: "2021-10-22T15:18:00+00:00"
 updated: "2021-10-16T15:21:20+00:00"
 categories: ["prestashop"]
+tags: ["phpMyAdmin", "MySQL"]
 image: "/blog/media/2021/10/P6h1hUUAYA.png"
 ---
 

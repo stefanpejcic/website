@@ -1,6 +1,6 @@
 ---
-title: "Real-time 👀 viewing using pg_activity and pgAdmin"
-description: "pg_activity is a great command-line tool for PostgreSQL server activity monitoring., and we are gonna show you how to install it and use it on a Linux…"
+title: "Monitor PostgreSQL activity in real time with pg_activity and pgAdmin"
+description: "Watch PostgreSQL activity live: install pg_activity on the server for the terminal, or give others a view of connections, locks and queries in pgAdmin with adminpack."
 date: "2020-07-16T06:44:33+00:00"
 updated: "2020-08-06T08:05:15+00:00"
 categories: ["postgresql"]

@@ -1,6 +1,6 @@
 ---
 title: "Allow SMTP Relay in cPanel / WHM"
-description: "To allow sending emails from another server (to use your server as a relay), you need to allow access to that IP address. Step 1. Whitelist IP address on…"
+description: "Let another server send email through your cPanel server: whitelist its IP in CSF and add it to Exim's relay hosts in WHM Exim Configuration Manager."
 date: "2022-12-31T12:47:56+00:00"
 updated: "2022-12-28T12:49:01+00:00"
 categories: ["cp"]

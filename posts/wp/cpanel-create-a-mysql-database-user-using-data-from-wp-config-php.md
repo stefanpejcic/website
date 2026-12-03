@@ -1,11 +1,11 @@
 ---
-title: "cPanel: Create a MySQL database & user using data from wp-config.php"
-description: "cPanel: Create a MySQL database & user using data from wp-config.php then import database and add new logins to wp-config.php file"
+title: "cPanel: create the MySQL database and user from wp-config.php"
+description: "A script for WordPress migrations to cPanel: read the database details from wp-config.php, create the database and user, import the dump and update the config."
 date: "2023-03-12T13:24:26+00:00"
 updated: "2023-03-09T13:33:28+00:00"
 categories: ["wp", "cp", "linux"]
 image: "/blog/media/2023/03/chrome_sai1VB3Iin.png"
-tags: ["cPanel", "MySQL", "PHP"]
+tags: ["cPanel", "MySQL", "Bash scripting"]
 ---
 
 Here is a small script that I use when migrating WordPress websites from some other panel to cPanel.

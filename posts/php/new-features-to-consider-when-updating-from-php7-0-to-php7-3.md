@@ -1,6 +1,6 @@
 ---
-title: "New features to consider when updating from PHP7.0 to PHP7.3"
-description: "PHP 7.0 PHP7.0 new features 1. Combination comparison character (<=>) Can’t compare 2. Null merge operator Due to the large number of simultaneous use of…"
+title: "Upgrading PHP 7.0 to 7.3: new features and changes"
+description: "What changed from PHP 7.0 to 7.3: the spaceship and null coalescing operators, nullable types and other new features, plus changes that can break code."
 date: "2021-03-21T12:27:00+00:00"
 updated: "2021-04-11T11:36:21+00:00"
 categories: ["php"]

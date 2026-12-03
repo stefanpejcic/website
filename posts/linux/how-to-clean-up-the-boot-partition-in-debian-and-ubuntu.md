@@ -1,10 +1,10 @@
 ---
-title: "How to clean up the /boot Partition in Debian and Ubuntu 🐧"
-description: "When upgrading within the same OS version, old kernels don’t typically get cleaned up automatically. This is to enable you to safely \"rollback\" to an older…"
+title: "Clean up a full /boot partition on Ubuntu, Debian and CentOS"
+description: "Old kernels fill /boot until updates fail. Remove unused kernels on Ubuntu, Debian and CentOS, with a cleanup script and yum's installonly_limit."
 date: "2020-11-28T09:20:57+00:00"
 updated: "2021-03-06T07:48:58+00:00"
 categories: ["linux"]
-tags: ["Debian", "Ubuntu", "CentOS"]
+tags: ["Ubuntu", "Debian", "CentOS", "Disk space & inodes"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "MySQL: ERROR 1153 (08S01): Got a packet bigger than ‘max_allowed_packet’ bytes"
-description: "MySQL: ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_packet' bytes"
+title: "MySQL ERROR 1153: Got a packet bigger than max_allowed_packet"
+description: "Big imports fail with 'ERROR 1153 (08S01): Got a packet bigger than max_allowed_packet bytes'. Check the current limit and raise max_allowed_packet in my.cnf."
 date: "2023-02-17T11:14:41+00:00"
 updated: "2023-02-18T12:04:31+00:00"
 categories: ["mysql"]

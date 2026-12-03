@@ -1,9 +1,9 @@
 ---
-title: "WordPress SMTP settings via functions.php"
-description: "Like many other PHP scripts, WordPress also uses PHPmailer to send transactional emails. If no email is set for sending emails, WordPress will use the…"
+title: "Send WordPress email over SMTP with functions.php"
+description: "Make WordPress send mail through an SMTP account instead of the default server address: set PHPMailer's host, port, login and TLS in functions.php."
 date: "2023-02-02T08:19:40+00:00"
 categories: ["wp"]
-tags: ["Email", "PHP", "SMTP"]
+tags: ["SMTP", "Email", "PHP"]
 image: "/blog/media/2023/02/chrome_q93DfQYoyT.png"
 ---
 

@@ -1,9 +1,9 @@
 ---
-title: "IOptimization – Malicious WordPress plugin"
-description: "Okay, it’s not really a WordPress plugin, but rather a malicious script that is trying to pass as one. Upon a regular security scan of one of the websites…"
+title: "IOptimization: a malicious fake WordPress plugin"
+description: "IOptimization pretends to be a WordPress optimization plugin but is malware: what its index.php and IOptimize.php files do and why to check your sites for it."
 date: "2021-01-18T17:41:42+00:00"
 categories: ["wp"]
-tags: ["Malware"]
+tags: ["Malware", "Security", "PHP"]
 image: "/blog/media/2021/01/Malicious-WordPress-plugin-IOptimization.png"
 ---
 

@@ -1,8 +1,9 @@
 ---
-title: "Dumping specific tables in MySQL using mysqldump"
-description: "For high-traffic websites, I advise developing a stagging website if you make significant updates or even switch the WordPress theme entirely. But one…"
+title: "Dump only specific tables with mysqldump"
+description: "Export only the tables you need with mysqldump, or all tables except some with --ignore-table, for example to push a WordPress staging site without losing orders."
 date: "2022-11-07T15:41:13+00:00"
 categories: ["mysql", "db"]
+tags: ["Backups", "WordPress"]
 image: "/blog/media/2021/01/mysql_wallpaper_by_milesandryprower_d9o6y9z-fullview.jpg"
 ---
 

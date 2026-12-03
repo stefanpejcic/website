@@ -1,6 +1,6 @@
 ---
-title: "Serve an 💿 ISO image over a network"
-description: "Let’s say you want to serve an ISO image of Red Hat 7.3 over a network so that others can mount and use it. To accomplish this goal, do the following: Now…"
+title: "Serve an ISO image over the network on Linux"
+description: "Share an ISO image on your network: copy the CD with dd, loop-mount the ISO into a folder and serve that folder over HTTP, FTP, NFS or Samba."
 date: "2021-01-27T09:36:59+00:00"
 updated: "2021-01-27T09:36:59+00:00"
 categories: ["linux", "kali"]

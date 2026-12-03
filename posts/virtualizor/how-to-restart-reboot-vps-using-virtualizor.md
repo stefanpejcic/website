@@ -1,6 +1,6 @@
 ---
-title: "How to Restart/Reboot VPS using Virtualizor?"
-description: "To restart a VPS from Virtualizor GUI, locate the VPS and click on Manage > Restart To restart VPS from the Virtualizor node terminal, run: To restart VPS…"
+title: "Restart a VPS in Virtualizor"
+description: "Three ways to reboot a Virtualizor VPS: Manage > Restart in the panel, virsh shutdown and start on the node, or shutdown -r now inside the VPS."
 date: "2021-02-22T12:35:37+00:00"
 updated: "2022-02-22T12:45:20+00:00"
 categories: ["virtualizor"]

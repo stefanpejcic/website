@@ -1,11 +1,11 @@
 ---
-title: "Backup WordPress files and database via SSH"
-description: "This one-liner will backup your WordPress files and database into a directory name with today’s date."
+title: "Back up WordPress files and database over SSH"
+description: "One command that backs up a WordPress site over SSH: dumps the database named in wp-config.php and copies the files into a folder with today's date."
 date: "2023-03-16T13:45:44+00:00"
 updated: "2023-02-24T09:33:17+00:00"
 categories: ["wp", "linux", "mysql"]
 image: "/blog/media/2023/02/chrome_fv2MgTNCAE.png"
-tags: ["Backups", "SSH"]
+tags: ["Backups", "SSH", "MySQL"]
 ---
 
 This one-liner will backup your WordPress files and database into a directory name with today’s date.

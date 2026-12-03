@@ -1,6 +1,6 @@
 ---
-title: "Max retries has been reached, 503!"
-description: "503 Service Unavailable error on a shop hosted on shared cPanel server, apache error log: 2022-04-29 11:04:21.728438 [T0]…"
+title: "LiteSpeed 503: Max retries has been reached"
+description: "A shop on cPanel with LiteSpeed returned 503 and logged 'Max retries has been reached'. Restart CageFS, raise suEXEC limits, disable suEXEC or change PHP."
 date: "2022-05-02T09:55:00+00:00"
 updated: "2022-06-22T06:55:16+00:00"
 categories: ["lsws", "cp", "linux", "php"]

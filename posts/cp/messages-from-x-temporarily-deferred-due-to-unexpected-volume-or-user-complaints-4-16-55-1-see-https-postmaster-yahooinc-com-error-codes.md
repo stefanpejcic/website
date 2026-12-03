@@ -1,11 +1,11 @@
 ---
-title: "Messages from X temporarily deferred due to unexpected volume or user complaints – 4.16.55.1; see https://postmaster.yahooinc.com/error-codes"
-description: "Messages from X temporarily deferred due to unexpected volume or user complaints - 4.16.55.1; see https://postmaster.yahooinc.com/error-codes"
+title: "Yahoo 4.16.55.1: messages temporarily deferred due to user complaints"
+description: "Yahoo defers mail with '4.16.55.1 temporarily deferred due to unexpected volume or user complaints'. Check if the IP is listed, request removal and set up FBL."
 date: "2022-06-10T08:25:00+00:00"
 updated: "2022-05-26T08:25:58+00:00"
 categories: ["cp", "linux"]
 image: "/blog/media/2022/05/image-42.png"
-tags: ["SSL/TLS"]
+tags: ["Email", "Spam"]
 ---
 
 Emails sent from cPanel to yahoo users are being rejected with the following error:

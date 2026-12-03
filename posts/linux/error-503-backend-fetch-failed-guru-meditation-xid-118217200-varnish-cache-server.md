@@ -1,6 +1,6 @@
 ---
-title: "Error 503 Backend fetch failed Guru Meditation: XID: 118217200 Varnish cache server"
-description: "A 503 error means that the webserver trying to be reached is unavailable overloaded, down for maintenance, or not fully functional for another reason.…"
+title: "Varnish: Error 503 Backend fetch failed (Guru Meditation)"
+description: "Fix Varnish 'Error 503 Backend fetch failed, Guru Meditation': test the backend, find the cause in varnishlog and fix the backend address or timeouts."
 date: "2022-03-21T11:50:00+00:00"
 updated: "2022-03-16T12:52:35+00:00"
 categories: ["linux"]

@@ -1,9 +1,10 @@
 ---
-title: "View/Delete Metadata in 🖼️ Image Files on Linux with ExifTool"
-description: "If you want to share some of your pictures over the internet but you are worried that they might have metadata like location embedded in them, here’s how to…"
+title: "View and remove image metadata on Linux with ExifTool"
+description: "See the metadata in your photos with ExifTool and strip it before sharing them: remove all EXIF data or just the GPS location from every JPG in a folder."
 date: "2020-07-18T18:50:52+00:00"
 updated: "2020-11-14T13:59:06+00:00"
 categories: ["linux"]
+tags: ["Security"]
 image: "/blog/media/2020/07/ExifTool.jpg"
 ---
 

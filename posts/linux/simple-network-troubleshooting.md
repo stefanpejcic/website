@@ -1,11 +1,11 @@
 ---
-title: "🐧 Simple Network Troubleshooting"
-description: "You will eventually find yourself trying to fix a network related problem which usually appears in one of two forms. The first is slow response times from…"
+title: "Simple network troubleshooting on Linux"
+description: "Find the cause of slow or broken network connections on Linux: duplex and speed mismatches, cables and links, NIC errors, interfaces and DNS."
 date: "2020-07-27T13:36:00+00:00"
 updated: "2021-03-06T07:50:37+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
-tags: ["Networking", "Firewall", "DNS", "Windows", "Malware"]
+tags: ["Networking", "DNS"]
 ---
 
 You will eventually find yourself trying to fix a network related problem which usually appears in one of two forms. The first is slow response times from the remote server, and the second is a complete lack of connectivity. These symptoms can be caused by:

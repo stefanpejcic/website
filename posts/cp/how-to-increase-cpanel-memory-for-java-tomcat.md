@@ -1,6 +1,6 @@
 ---
-title: "How to Increase cPanel Memory for Java TomCat"
-description: "In order to increase the memory limit for Java, perform the following steps, create a new file: /var/cpanel/tomcat.options"
+title: "Increase Java memory for Tomcat on cPanel"
+description: "Raise the Java heap for Tomcat on a cPanel server by setting Xmx and Xms in /var/cpanel/tomcat.options and restarting Tomcat with restartsrv."
 date: "2022-08-12T10:09:19+00:00"
 updated: "2022-08-12T10:09:19+00:00"
 categories: ["cp"]

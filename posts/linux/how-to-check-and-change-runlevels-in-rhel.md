@@ -1,6 +1,6 @@
 ---
-title: "How to check and change runlevels in RHEL"
-description: "A runlevel is one of the modes that a Unix-based OS will run on. Each runlevel has a certain number of services stopped or started, giving the user…"
+title: "Check and change the runlevel on RHEL 6, 7 and 8"
+description: "What the Linux runlevels mean, how to check and change them on RHEL 6 with runlevel and init, and with systemd targets on RHEL 7 and RHEL 8."
 date: "2022-02-18T09:14:00+00:00"
 updated: "2022-02-22T12:49:38+00:00"
 categories: ["linux"]

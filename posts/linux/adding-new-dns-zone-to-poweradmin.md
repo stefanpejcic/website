@@ -1,6 +1,6 @@
 ---
-title: "Adding new DNS zone to Poweradmin"
-description: "First log into Poweradmin and click on Add master zone: In this example, I will use 18.21.22.0/24 so the zone name is: 22.21.18.in-addr.arpa Click on the…"
+title: "Add a reverse DNS zone in Poweradmin"
+description: "Add a reverse DNS (in-addr.arpa) zone for an IP range in Poweradmin, set its nameservers and register it at RIPE NCC, plus the not-authoritative error."
 date: "2026-04-27T12:43:12+00:00"
 updated: "2026-07-05T19:06:46+00:00"
 categories: ["linux"]

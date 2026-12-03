@@ -1,6 +1,6 @@
 ---
-title: "Connection refused PHP error in WordPress"
-description: "While troubleshooting a newish WordPress installation running on LSWS and cPanel I’ve noticed a pretty big error_log file with the following lines: Dozens…"
+title: "Fix 'Connection refused' PHP errors in WordPress error_log"
+description: "Dozens of 'Connection refused' lines a minute in a WordPress error_log on LiteSpeed and cPanel came from a cache plugin set to the wrong Redis port."
 date: "2021-06-15T17:09:00+00:00"
 updated: "2021-06-13T17:21:09+00:00"
 categories: ["cp", "wp"]

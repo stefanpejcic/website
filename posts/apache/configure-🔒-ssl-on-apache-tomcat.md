@@ -1,6 +1,6 @@
 ---
-title: "Configure 🔒 SSL on Apache Tomcat"
-description: "To set SSL on Tomcat, we need a digital certificate that can be created using Java keytool for the development environment. For the production…"
+title: "Configure SSL on Apache Tomcat"
+description: "Create a keystore with Java keytool, enable the HTTPS connector in Tomcat's server.xml and redirect all HTTP traffic to HTTPS, step by step with the commands."
 date: "2020-07-14T17:31:24+00:00"
 updated: "2020-08-06T08:07:08+00:00"
 categories: ["apache"]

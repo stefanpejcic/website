@@ -1,6 +1,6 @@
 ---
-title: "cPanel DNS Issue: cant add CNAME if TXT exists?"
-description: "Error: The request failed. (Error ID: xxxxxx) Ask your hosting provider to research this error in cPanel & WHM's main error log."
+title: "cPanel Zone Editor: can't add a CNAME when a TXT record exists"
+description: "cPanel's Zone Editor refused a CNAME with 'The request failed, ask your hosting provider to research this error'. A TXT record on the same name was the cause."
 date: "2021-10-24T19:23:00+00:00"
 updated: "2021-10-07T19:41:19+00:00"
 categories: ["cp"]

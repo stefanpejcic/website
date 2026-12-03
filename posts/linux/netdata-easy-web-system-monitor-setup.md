@@ -1,6 +1,6 @@
 ---
-title: "Netdata – Easy web system monitor setup"
-description: "Netdata is a free and open source application developed to offer users a real-time monitor of the performance of a Linux system as well as the state of the…"
+title: "Netdata: real-time server monitoring in the browser"
+description: "Install Netdata on Ubuntu to watch CPU, memory, disks and network in real time in your browser on port 19999, with no configuration needed."
 date: "2022-01-12T00:33:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/netdata-local.png"

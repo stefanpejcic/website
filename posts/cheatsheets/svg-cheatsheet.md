@@ -1,6 +1,6 @@
 ---
-title: "SVG CheatSheet"
-description: "SVG is XML. You can put any of the following SVG examples in an HTML file, and open the file in browser. SVG logo The logo combines 2 entities displayed…"
+title: "SVG cheat sheet: shapes, paths and strokes"
+description: "SVG cheat sheet with examples you can paste into an HTML file: basic shapes, polylines, paths with lineto and cubic curves, stroke styles and coordinates."
 date: "2020-08-05T13:50:41+00:00"
 updated: "2022-08-13T10:12:03+00:00"
 categories: ["cheatsheets"]

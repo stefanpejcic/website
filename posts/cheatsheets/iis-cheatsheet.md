@@ -1,6 +1,6 @@
 ---
-title: "APPCMD CheatSheet"
-description: "The IIS 7 configuration system contains 50+ configuration sections, 477 attributes, and 57 collections. Listing Objects The LIST command is the most…"
+title: "IIS APPCMD cheat sheet"
+description: "APPCMD cheat sheet for IIS 7 and later: list, start and stop sites, manage app pools, applications, virtual directories, backups and configuration from cmd."
 date: "2020-07-18T14:41:10+00:00"
 updated: "2022-08-13T09:45:17+00:00"
 categories: ["cheatsheets", "iis"]

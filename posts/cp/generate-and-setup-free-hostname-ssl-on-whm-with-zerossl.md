@@ -1,6 +1,6 @@
 ---
-title: "Generate and setup free hostname SSL on WHM with ZeroSSL"
-description: "Step 1. Navigate to zerossl website and create a free account: Start the process of generating an SSL by filling in the domain name: For Validity select…"
+title: "Free hostname SSL for WHM with ZeroSSL"
+description: "Secure your WHM hostname with a free ZeroSSL certificate: verify the domain by HTTP file upload, then install the certificate for cPanel services in WHM."
 date: "2021-12-07T11:03:42+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/12/ShareX_DuY824Xbvg.png"

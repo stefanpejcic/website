@@ -1,6 +1,6 @@
 ---
-title: "Arch Linux: What Makes Arch Linux a Great Lightweight Linux Distribution"
-description: "The choice to use Linux is a complex one. It is not merely enough to select it as your operating system, but also to pick which distribution you wish to…"
+title: "Why Arch Linux is a great lightweight distribution"
+description: "What makes Arch Linux different from other distributions: a minimal base you build up yourself, rolling releases and a balance of control and ease of use."
 date: "2016-01-03T12:22:00+00:00"
 updated: "2021-01-03T12:27:16+00:00"
 categories: ["linux"]

@@ -1,9 +1,10 @@
 ---
-title: "Basic 🐧 Linux commands"
-description: "Basic 🐧 Linux commands"
+title: "Basic Linux commands for beginners"
+description: "The basic Linux commands every beginner needs: list and change folders, mount drives, copy, move and delete files, check disk space and switch users with su."
 date: "2020-01-27T08:09:00+00:00"
 updated: "2021-01-27T14:37:36+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

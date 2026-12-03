@@ -1,9 +1,10 @@
 ---
-title: "A Simple Generic PHP cURL Class"
-description: "I use a very short generic class that can deal with the majority of my network requests, which is available to you below."
+title: "A simple, generic PHP cURL class"
+description: "A short reusable PHP class around cURL that fetches a URL with any cURL options and keeps the response body, headers and info, enough for most HTTP requests."
 date: "2017-09-04T19:17:00+00:00"
 updated: "2021-01-18T19:20:02+00:00"
 categories: ["php"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

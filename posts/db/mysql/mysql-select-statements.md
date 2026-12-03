@@ -1,6 +1,6 @@
 ---
-title: "MySQL Select Statements"
-description: "The SELECT statement is used to select or fetch data from a your MySQL Database. It’s the most common type of query issued to a database. There are many…"
+title: "MySQL SELECT statement explained with examples"
+description: "The MySQL SELECT statement step by step: choose columns, filter with WHERE, sort, group, limit results and join tables, with example queries and their output."
 date: "2020-01-17T13:36:00+00:00"
 updated: "2022-01-01T13:56:07+00:00"
 categories: ["mysql"]

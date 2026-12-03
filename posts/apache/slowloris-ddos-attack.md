@@ -1,6 +1,6 @@
 ---
-title: "🦥 Slowloris DDoS Attack"
-description: "Slowloris is a denial-of-service attack program that allows an attacker to overwhelm a targeted server by opening and maintaining many simultaneous HTTP…"
+title: "Slowloris DDoS attack: how it works and how to stop it"
+description: "How the Slowloris attack takes down a web server by holding many slow HTTP connections open, a Python script to test your server and three ways to defend against it."
 date: "2020-07-03T13:25:05+00:00"
 updated: "2020-08-06T08:10:21+00:00"
 categories: ["apache"]

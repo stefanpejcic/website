@@ -1,9 +1,10 @@
 ---
-title: "Connection to [/tmp/lshttpd/lsphp5.sock] on request #0, confirmed, 0, associated process: -1, running: 0, error: Connection reset by peer!"
-description: "Simply open the php.ini file and remove the bad directive (in my case register_globals)."
+title: "LiteSpeed lsphp5.sock: Connection reset by peer"
+description: "LiteSpeed logs 'Connection to /tmp/lshttpd/lsphp5.sock ... Connection reset by peer'. The cause was register_globals in php.ini; remove that directive."
 date: "2021-10-14T18:40:00+00:00"
 updated: "2021-12-23T10:34:23+00:00"
 categories: ["php"]
+tags: ["LiteSpeed", "Logs"]
 image: "/blog/media/2021/09/notepad_dz3IcnBzXZ.png"
 ---
 

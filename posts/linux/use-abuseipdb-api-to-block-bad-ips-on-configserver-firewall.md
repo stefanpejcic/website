@@ -1,10 +1,10 @@
 ---
-title: "Use AbuseIPDB API to block bad IP’s on ConfigServer Firewall"
-description: "Use AbuseIPDB API to block bad IP's on ConfigServer Firewall"
+title: "Block bad IPs in CSF with the AbuseIPDB API"
+description: "Use AbuseIPDB's free blacklist API to block up to 10,000 reported IPs in ConfigServer Firewall, automatically and for IPs already connected to the server."
 date: "2023-03-01T21:15:50+00:00"
 updated: "2023-02-11T21:18:26+00:00"
 categories: ["linux", "cp"]
-tags: ["Firewall", "CSF Firewall", "Networking"]
+tags: ["CSF Firewall", "Firewall", "Bash scripting", "Security"]
 image: "/blog/media/2023/02/chrome_DZMflbXKid.png"
 ---
 

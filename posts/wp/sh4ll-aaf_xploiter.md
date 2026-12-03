@@ -1,11 +1,11 @@
 ---
-title: "SH4LL AAF_Xploiter"
-description: "The shell contains an interesting feature that records each action performed by the script and sends to the attacker the IP address from which the request…"
+title: "SH4LL AAF_Xploiter: a PHP shell that emails its activity"
+description: "SH4LL AAF_Xploiter is a PHP web shell that emails every action to the attacker. Bounced emails on cPanel showed which files it read and changed."
 date: "2022-05-05T12:34:00+00:00"
 updated: "2022-04-26T13:20:13+00:00"
 categories: ["wp", "cp"]
 image: "/blog/media/2022/04/chrome_Yibr4IgoiI.png"
-tags: ["CloudLinux", "cPanel"]
+tags: ["Malware", "cPanel", "PHP"]
 ---
 
 ![](/blog/media/2022/04/chrome_Yibr4IgoiI-1024x517.png)

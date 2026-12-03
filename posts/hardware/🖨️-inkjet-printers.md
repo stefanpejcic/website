@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Inkjet Printers"
-description: "Inkjet printers are one of the most common types of printers. They are particularly popular with home computer uses because they tend to be the most…"
+title: "Inkjet printers: pros, cons and who they suit"
+description: "How inkjet printers compare with laser printers on price, speed and print quality, and why an inkjet is usually best when you only print now and then."
 date: "2021-01-03T13:11:31+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

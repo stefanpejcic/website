@@ -1,9 +1,11 @@
 ---
-title: "How to fix 🍪 “ERROR: Cookies are blocked or not supported by your browser. You must enable cookies to use WordPress.”"
-description: "ERROR: Cookies are blocked or not supported by your browser. You must enable cookies to use WordPress. Google Chrome Incognito mode and some other…"
+title: "WordPress: ERROR: Cookies are blocked or not supported by your browser"
+seo_title: "WordPress login: Cookies are blocked or not supported"
+description: "WordPress says 'Cookies are blocked or not supported by your browser' in browsers that block JavaScript. Set the test cookie from functions.php to fix it."
 date: "2021-03-02T19:13:00+00:00"
 updated: "2021-03-06T08:46:35+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/02/error.png"
 ---
 

@@ -1,9 +1,10 @@
 ---
-title: "Setting up ✉️ Sendmail better method"
-description: "To generate a sendmail configuration file you must edit the file /etc/mail/sendmail.mc (make a copy of it first for future reference). This file is used…"
+title: "Configure Sendmail with sendmail.mc (the better way)"
+description: "Configure Sendmail the proper way: edit sendmail.mc instead of sendmail.cf, change the default lines, generate sendmail.cf with m4 and restart Sendmail."
 date: "2021-02-19T08:50:00+00:00"
 updated: "2021-01-27T08:54:41+00:00"
 categories: ["linux"]
+tags: ["Email", "SMTP"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

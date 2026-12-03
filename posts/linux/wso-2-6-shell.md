@@ -1,10 +1,10 @@
 ---
-title: "⚠️ WSO 2.6 Shell 😲"
-description: "WSO (web shell by oRb) is a simple and easy to use tool for any would-be hacker to learn and use."
+title: "WSO 2.6 web shell: what it does and how it hides"
+description: "WSO 2.6 is a PHP web shell that gives attackers file access, a console, SQL and brute-force tools. How I found it, its code and the .htaccess it plants."
 date: "2021-02-06T20:50:19+00:00"
 updated: "2021-03-06T08:51:42+00:00"
 categories: ["linux", "cp", "wp"]
-tags: [".htaccess", "Malware"]
+tags: ["Malware", "PHP", ".htaccess", "Security"]
 image: "/blog/media/2021/02/shell.png"
 ---
 

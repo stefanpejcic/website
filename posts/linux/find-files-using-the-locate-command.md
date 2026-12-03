@@ -1,6 +1,6 @@
 ---
-title: "Find files 🔍 using the locate command"
-description: "locate = find data files, programs, directories, & objects matching your search. For example: Since you usually receive quite a long list when running…"
+title: "Find files fast with the locate command"
+description: "Find files by name with locate, page long results with less, update its database with updatedb, and when to use find or whereis instead."
 date: "2021-03-06T08:19:56+00:00"
 updated: "2021-03-06T08:19:56+00:00"
 categories: ["linux"]

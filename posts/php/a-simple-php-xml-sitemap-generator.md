@@ -1,6 +1,6 @@
 ---
-title: "A Simple PHP/XML Sitemap Generator"
-description: "XML Sitemaps are a useful method for search engines to quickly pick up new content they would otherwise have to find via hyperlinks on the web. Sitemaps…"
+title: "A simple XML sitemap generator in PHP"
+description: "A PHP class to create and maintain an XML sitemap: add URLs with last-modified date, change frequency and priority, and update or remove entries later."
 date: "2021-01-18T19:44:04+00:00"
 updated: "2021-01-18T19:44:04+00:00"
 categories: ["php"]

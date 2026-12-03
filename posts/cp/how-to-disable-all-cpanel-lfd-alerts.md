@@ -1,10 +1,10 @@
 ---
-title: "How to disable all cPanel LFD alerts"
-description: "If clients are complaining for dozens of LFD alerts from their VPS's running cPanel here is how to completely disable those email alerts."
+title: "Disable all LFD email alerts on cPanel"
+description: "Stop the flood of LFD email alerts on a cPanel VPS: turn the alerts off in WHM ConfigServer Security & Firewall or in csf.conf over SSH, all or only some of them."
 date: "2021-04-22T19:13:58+00:00"
 updated: "2022-09-09T08:21:14+00:00"
 categories: ["cp"]
-tags: ["CSF Firewall", "WHM", "SSH"]
+tags: ["CSF Firewall", "Firewall", "WHM"]
 image: "/blog/media/2021/04/LF_EMAIL_ALERT-ConfigServer-Security-Firewall-1.png"
 ---
 

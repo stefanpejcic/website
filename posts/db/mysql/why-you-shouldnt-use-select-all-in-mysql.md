@@ -1,6 +1,6 @@
 ---
-title: "Why you shouldn’t use SELECT * ( ALL ) in MySQL"
-description: "Simple Answer: You will never use a index this way. Lets look at the following examples:"
+title: "Why you shouldn't use SELECT * in MySQL"
+description: "SELECT * can't be answered from an index. EXPLAIN shows how selecting only indexed columns keeps queries instant as a table grows, with a WordPress example."
 date: "2020-01-29T14:06:00+00:00"
 updated: "2022-01-01T14:10:41+00:00"
 categories: ["mysql"]

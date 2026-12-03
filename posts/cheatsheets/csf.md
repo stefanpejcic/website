@@ -1,6 +1,6 @@
 ---
-title: "CSF"
-description: "a quick cheatsheet that covers some useful ConfigServer Firewall (CSF) SSH command line commands ConfigServer Firewall (CSF)."
+title: "CSF firewall cheat sheet: commands and config"
+description: "ConfigServer Firewall (CSF) cheat sheet: start and stop, allow and deny IPs, temporary bans, block countries, LFD alerts and the main config files explained."
 date: "2021-08-29T16:07:59+00:00"
 updated: "2022-08-13T09:50:19+00:00"
 categories: ["cheatsheets", "linux"]

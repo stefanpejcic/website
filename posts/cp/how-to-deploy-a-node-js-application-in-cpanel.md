@@ -1,6 +1,6 @@
 ---
-title: "How to deploy a 📦 Node.js application in cPanel ?"
-description: "Node.js is an open-source back-end runtime environment that executes JavaScript code outside a web browser. Follow these simple steps to deploy your…"
+title: "Deploy a Node.js application in cPanel"
+description: "Deploy a Node.js app with cPanel's Setup Node.js App: create the app, install modules with NPM, upload the files, start it, and fix the common errors."
 date: "2020-11-13T18:23:18+00:00"
 categories: ["cp"]
 tags: ["Node.js"]

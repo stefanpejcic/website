@@ -1,9 +1,10 @@
 ---
-title: "How to fix PHPSelector error: The received data is wrong. Contact support for resolution."
-description: "After enabling PHP8 on some servers I’ve noticed the following error appear when clicking on the “Reset to default” button for PHP8 in PHP Selector: The…"
+title: "Fix PHP Selector error: The received data is wrong"
+description: "CloudLinux PHP Selector showed 'The received data is wrong. Contact support for resolution.' on PHP 8 because igbinary was missing from the default modules."
 date: "2021-10-06T17:36:00+00:00"
 updated: "2021-10-07T19:20:19+00:00"
 categories: ["cp", "lsws"]
+tags: ["PHP", "CloudLinux"]
 image: "/blog/media/2021/10/TxsJv6E1Ea.png"
 ---
 

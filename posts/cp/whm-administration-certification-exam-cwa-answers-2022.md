@@ -1,6 +1,6 @@
 ---
-title: "WHM Administration Certification Exam (CWA) Answers 2022"
-description: "Correct Answer of cPanel certification: WHM Administration Certification Exam (CWA) Answers 2022"
+title: "WHM Administration certification exam (CWA) answers (2022)"
+description: "Questions and answers from the cPanel WHM Administration (CWA) certification exam: DNS, services, PHP-FPM, Apache, MySQL, Exim and mail delivery reports."
 date: "2022-10-02T10:59:00+00:00"
 updated: "2022-11-09T17:58:35+00:00"
 categories: ["cp"]

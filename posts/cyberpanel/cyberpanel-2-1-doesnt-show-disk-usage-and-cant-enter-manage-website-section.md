@@ -1,6 +1,6 @@
 ---
-title: "Cyberpanel 2.1 doesn’t show Disk Usage and cant enter manage website section"
-description: "After upgrading to Cyberpanel 2.1 some issues started appearing such as the self-signed SSL's, disk usage not showing up on the manage website page, or even…"
+title: "CyberPanel 2.1: no disk usage and Manage Website won't load"
+description: "After upgrading to CyberPanel 2.1 the Manage Website page loads forever because it calculates disk usage on every visit. A workaround until it is fixed."
 date: "2021-11-24T09:15:46+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2021/11/ShareX_94aY86Xn1k.png"

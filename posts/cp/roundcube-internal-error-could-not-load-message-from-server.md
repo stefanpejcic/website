@@ -1,10 +1,10 @@
 ---
 title: "Roundcube: INTERNAL ERROR Could not load message from server"
-description: "In Roundcube Webmail on cPanel, single email could not be opened and the following error message was displayed: INTERNAL ERROR Could not load message from…"
+description: "One email wouldn't open in Roundcube on cPanel: 'INTERNAL ERROR Could not load message from server'. The Dovecot log showed why, and a config change fixed it."
 date: "2021-12-01T22:45:00+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/12/image.png"
-tags: ["Roundcube"]
+tags: ["Roundcube", "Email"]
 ---
 
 In Roundcube Webmail on cPanel, single email could not be opened and the following error message was displayed: **INTERNAL ERROR Could not load message from server.**

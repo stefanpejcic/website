@@ -1,6 +1,6 @@
 ---
-title: "Memory information"
-description: "Run at the command line: cat /proc/meminfo = memory usage information free = how much memory is currently unused"
+title: "Check memory usage on Linux: /proc/meminfo and free"
+description: "Two quick ways to check memory on Linux: read detailed usage from /proc/meminfo, or see how much memory is free and used at a glance with the free command."
 date: "2022-08-12T09:18:06+00:00"
 updated: "2022-08-12T09:18:06+00:00"
 categories: ["linux", "kali"]

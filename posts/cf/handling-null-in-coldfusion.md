@@ -1,6 +1,6 @@
 ---
-title: "Handling Null in ColdFusion 👨‍💻"
-description: "CF uses duck typing to deal with variable types: if it quacks like a date, it must be a date. More on duck typing When ColdFusion gets a null back from a…"
+title: "Handling null values in ColdFusion"
+description: "ColdFusion has no real null, so a null returned by a Java method can break your code. How to detect null values safely with isNull and other checks in CFML."
 date: "2018-12-05T13:23:00+00:00"
 updated: "2021-03-06T08:01:59+00:00"
 categories: ["cf"]

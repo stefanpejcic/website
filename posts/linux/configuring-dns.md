@@ -1,11 +1,11 @@
 ---
-title: "Configuring DNS 🐧"
-description: "Domain Name System (DNS) converts the name of a Web site (www.administrator.pejcic.rs) to an IP address (104.21.70.187). This step is important, because…"
+title: "Configuring DNS on Linux with BIND"
+description: "An introduction to DNS on Linux: domains, BIND, DNS clients, authoritative servers, how DNS servers find your site, and caching vs static DNS servers."
 date: "2020-11-27T12:43:00+00:00"
 updated: "2021-03-06T07:49:06+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
-tags: ["DNS", "BIND", "CentOS", "Firewall", "Networking"]
+tags: ["DNS", "BIND", "Networking"]
 ---
 
 Domain Name System (DNS) converts the name of a Web site (www.administrator.pejcic.rs) to an IP address (104.21.70.187). This step is important, because the IP address of a Web site’s server, not the Web site’s name, is used in routing traffic over the Internet. This chapter will explain how to configure your own DNS server to help guide Web surfers to your site.

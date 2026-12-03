@@ -1,10 +1,10 @@
 ---
-title: "How to change domain name for Prestashop 1.7 directly in Database via PHPMyAdmin"
-description: "While migrating Prestashop 1.7 to another hosting or domain name there are 4 values that need to be edited inside the database PHPMyAdmin"
+title: "Change the PrestaShop 1.7 domain in the database"
+description: "Moving PrestaShop 1.7 to a new domain: change domain and domain_ssl in ps_shop_url and the domain values in ps_configuration in phpMyAdmin, then redo .htaccess."
 date: "2021-07-06T17:54:29+00:00"
 updated: "2021-10-27T19:32:26+00:00"
 categories: ["prestashop", "cp"]
-tags: ["phpMyAdmin"]
+tags: ["phpMyAdmin", "MySQL", ".htaccess"]
 image: "/blog/media/2021/07/chrome_ZD4UT8kF7w.png"
 ---
 

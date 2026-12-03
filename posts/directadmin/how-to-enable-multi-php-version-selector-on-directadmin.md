@@ -1,6 +1,6 @@
 ---
-title: "How to Enable Multi PHP Version Selector on Directadmin"
-description: "In DirectAdmin Multi PHP version selector can be enabled either from the GUI or the terminal: Enable PHP Selector on Directadmin from the GUI 1. Login…"
+title: "Enable the multiple PHP version selector on DirectAdmin"
+description: "Let DirectAdmin users choose their PHP version: set extra PHP releases in CustomBuild 2.0 from the GUI, or in options.conf from the terminal, and rebuild PHP."
 date: "2021-10-16T14:33:13+00:00"
 categories: ["directadmin"]
 image: "/blog/media/2021/10/djSPDa9F9Z.png"

@@ -1,9 +1,10 @@
 ---
-title: "See previous commands 🔙 you entered at the command line"
-description: "To see and choose previous commands, use the up arrow. Up to 500 of your last commands are stored in .bash_history (note the period before the file name).…"
+title: "See and rerun previous commands with bash history"
+description: "Find commands you ran before: the up arrow, !! to repeat the last command, !cp to rerun by name, and history with grep to search your bash history."
 date: "2021-03-06T08:19:39+00:00"
 updated: "2021-03-06T08:19:39+00:00"
 categories: ["linux"]
+tags: ["Bash scripting"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Types of Printers"
-description: "Printers are some of the most common peripheral hardware devices in use in homes and offices. A printer can be used to make printed copies of documents…"
+title: "Types of printers: laser vs inkjet and more"
+description: "The main types of printers compared: laser printers with toner and inkjet printers with ink cartridges, plus the controls and paper sizes to check."
 date: "2021-01-03T13:05:23+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

@@ -1,9 +1,10 @@
 ---
-title: "cPanel tailwatchd Failed"
-description: "An email from a cPanel server with the “tailwatchd failed” warning message indicates that either the cpanel service is offline/down OR the cpanel service…"
+title: "cPanel 'tailwatchd failed' email: what it means"
+description: "What the 'tailwatchd failed' email from a cPanel server means, where to read the tailwatchd log, and when restarting cPanel or running upcp stops the alerts."
 date: "2021-02-13T06:10:05+00:00"
 updated: "2021-02-13T06:10:05+00:00"
 categories: ["cp"]
+tags: ["Logs"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

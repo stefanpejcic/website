@@ -1,6 +1,7 @@
 ---
-title: "View 4.5, Windows XP virtual desktop and Active Directory 2008 error"
-description: "If you are deploying VMware View 4.5 in an Active Directory 2008 environment (including 2008 R2 Forest and Domain functional levels), you may encounter an…"
+title: "VMware View 4.5: Failed to join the domain (error 18) on Windows XP"
+seo_title: "VMware View 4.5 XP desktops: Failed to join the domain"
+description: "View Composer failed to deploy Windows XP desktops in an Active Directory 2008 domain with 'initialization state error (18)'. A Microsoft hotfix fixes it."
 date: "2021-02-14T09:20:33+00:00"
 updated: "2021-02-14T09:20:33+00:00"
 categories: ["vmware"]

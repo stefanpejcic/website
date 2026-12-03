@@ -1,8 +1,9 @@
 ---
-title: "How to Enable/Disable debug mode in CakePHP"
-description: "To enable debug mode in older versions of CakePHP go to Config folder and open core.php find Configure::write('debug', 0); and change the value of debug to 1…"
+title: "Enable or disable debug mode in CakePHP"
+description: "Turn on debug mode in CakePHP to see errors: set debug to true in config/app.php, or set Configure::write('debug') to 1 or 2 in core.php on older versions."
 date: "2022-07-13T11:04:14+00:00"
 categories: ["linux", "cp"]
+tags: ["PHP"]
 image: "/blog/media/2022/07/chrome_KRZ656D7Vo.png"
 ---
 

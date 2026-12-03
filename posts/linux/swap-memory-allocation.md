@@ -1,10 +1,10 @@
 ---
-title: "SWAP memory allocation"
-seo_title: "SWAP Memory allocation on Linux"
-description: "SWAP memory is used to help RAM, once it can not store any more data. The data which can not be stored in RAM is then stored to SWAP memory in the hard disk.…"
+title: "Add or increase swap space on Linux"
+description: "Create a swap file on Linux, enable it, make it permanent in fstab and tune swappiness and vfs_cache_pressure, using a 6 GB swap file as the example."
 date: "2020-12-06T19:05:16+00:00"
 updated: "2021-12-29T10:47:59+00:00"
 categories: ["linux"]
+tags: ["Disk space & inodes"]
 image: "/blog/media/2020/12/swap.png"
 ---
 

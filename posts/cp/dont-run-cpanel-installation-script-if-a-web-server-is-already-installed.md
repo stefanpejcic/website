@@ -1,9 +1,10 @@
 ---
-title: "Don’t run cPanel installation script if a web server is already installed"
-description: "I was recently looking into the source code of the cpanel installation script in order to gain a better grasp of the installation process and possibly…"
+title: "The cPanel installer doesn't check for an existing web server"
+description: "Reading the cPanel install script showed it doesn't stop when Apache, Nginx, PHP or MySQL are already installed, unlike aaPanel's installer. Why that matters."
 date: "2021-04-29T14:32:00+00:00"
 updated: "2022-03-24T15:32:08+00:00"
 categories: ["cp"]
+tags: ["Security"]
 image: "/blog/media/2022/02/image-4.png"
 ---
 

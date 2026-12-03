@@ -1,9 +1,10 @@
 ---
-title: "CMD Shutdown – Shutdown Command Windows 10"
-description: "The CMD SHUTDOWN command performs a graceful shutdown of the computer running Windows."
+title: "Windows shutdown command (CMD): all parameters"
+description: "Shut down, restart, hibernate or log off Windows 10 from CMD with the shutdown command, set a timer, abort it, or shut down a remote PC on the network."
 date: "2020-10-13T21:47:00+00:00"
 updated: "2020-10-06T22:03:18+00:00"
 categories: ["win"]
+tags: ["Windows"]
 image: "/blog/media/2020/10/shutdown-r-w10-a99f7ffce607419d833019b3bd8d23c8.png"
 ---
 

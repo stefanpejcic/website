@@ -1,8 +1,9 @@
 ---
-title: "NGINX Configuration for Sendy"
-description: "Sendy natively has an .htaccess file and some simple rules in order for it to work correctly. I came across some other configurations via Google but most…"
+title: "Nginx configuration for Sendy with PHP-FPM"
+description: "A simple Nginx server block for Sendy after moving from Apache: rewrites that replace Sendy's .htaccess rules and the PHP-FPM settings, ready to adapt."
 date: "2021-01-18T19:11:46+00:00"
 categories: ["nginx"]
+tags: ["PHP-FPM", "PHP", ".htaccess"]
 image: "/blog/media/2021/01/what-is-nginx.png"
 ---
 

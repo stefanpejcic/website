@@ -1,10 +1,10 @@
 ---
-title: "2 ways to Install SSL in VestaCP"
-description: "Installing an SSL via Vesta Control Panel Installing a free Let’s Encrypt SSL via terminal Installing SSL via Vesta Control Panel To add a SSL to a…"
+title: "Install SSL in VestaCP: two ways"
+description: "Add SSL to a site in VestaCP: paste a certificate in the Vesta control panel, or issue a free Let's Encrypt certificate from SSH with v-add-letsencrypt-domain."
 date: "2022-12-27T09:24:45+00:00"
 updated: "2022-12-23T07:33:58+00:00"
 categories: ["linux"]
-tags: ["SSL/TLS"]
+tags: ["SSL/TLS", "Let's Encrypt"]
 image: "/blog/media/2022/11/image-8.png"
 ---
 

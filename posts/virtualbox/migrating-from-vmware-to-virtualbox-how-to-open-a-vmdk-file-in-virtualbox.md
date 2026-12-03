@@ -1,7 +1,6 @@
 ---
-title: "Migrating from VMware to VirtualBox: How to open a VMDK File in VirtualBox"
-seo_title: "How to open a VMDK File in VirtualBox - VMware to VirtualBox Migration"
-description: "Need to open a VMDK (Virtual Machine Disk) file in VirtualBox? In this article, I will be exporting a .vmdk file from VMware vSphere and then importing it into…"
+title: "Open a VMware VMDK file in VirtualBox"
+description: "Move a VM from VMware to VirtualBox: download the .vmdk disk from the vSphere datastore, create a new VirtualBox machine with it as the disk and boot it."
 date: "2020-08-05T07:48:18+00:00"
 updated: "2021-03-06T12:27:59+00:00"
 categories: ["virtualbox"]

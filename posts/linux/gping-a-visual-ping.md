@@ -1,10 +1,10 @@
 ---
-title: "Gping – A Visual Ping"
-description: "Ping is one of the most used functions. It is the function that allows to check in a more or less effective way if there is connectivity with a device or…"
+title: "gping: ping with a live graph in the terminal"
+description: "gping draws ping results as a graph in the terminal, so connection problems are easy to spot. Install it with pip3 and run it against any host or IP."
 date: "2022-01-25T01:10:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/gping.png"
-tags: ["Python"]
+tags: ["Python", "Networking"]
 ---
 
 Ping is one of the most used functions. It is the function that allows to check in a more or less effective way if there is connectivity with a device or Internet access, and detect problems. In this article, we will talk about a tool named [Gping](https://github.com/orf/gping). As its own name indicates, it allows the realization of ping, but with a graphical interface.

@@ -1,9 +1,10 @@
 ---
-title: "HTTP Fetching in PHP Without cURL"
-description: "On some shared hosting accounts, cURL, fopen or file_get_contents functions may be disabled ‘for security reasons’, yet you can still achieve HTTP…"
+title: "HTTP requests in PHP without cURL, using sockets"
+description: "When cURL, fopen and file_get_contents are disabled, make HTTP GET and POST requests with custom headers in PHP using socket functions and this class."
 date: "2021-01-18T19:51:28+00:00"
 updated: "2021-01-18T19:51:28+00:00"
 categories: ["php"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

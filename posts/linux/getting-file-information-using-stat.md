@@ -1,6 +1,6 @@
 ---
-title: "Getting file information using stat"
-description: "stat prints file information, including last modified, changed or accessed time. On Unix systems every file has 4 timestamps: By default ls -l shows only…"
+title: "Check file timestamps on Linux with stat"
+description: "stat shows a file's access, modify, change and birth times, which ls -l doesn't. What each Linux file timestamp means and when it gets updated."
 date: "2020-05-11T18:30:00+00:00"
 updated: "2021-05-11T18:44:59+00:00"
 categories: ["linux"]

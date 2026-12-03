@@ -1,10 +1,10 @@
 ---
-title: "VMware ESXi CheatSheet"
-description: "This is a quick & dirty cheatsheet for VMware ESXi server version 7, many of the 120+ commands in this CheatSheet can be used on old version of VMware ESXi."
+title: "VMware ESXi cheat sheet: esxcli commands"
+description: "VMware ESXi 7 cheat sheet with 120+ esxcli and vim-cmd commands: host info, VMs, software, virtual disks, snapshots, networking, storage and host services."
 date: "2020-07-11T15:11:31+00:00"
 updated: "2022-08-13T10:01:56+00:00"
 categories: ["cheatsheets", "vmware"]
-tags: ["Cheat sheet"]
+tags: ["Cheat sheet", "SSH", "Networking"]
 ---
 
 This is a quick and dirty cheatsheet for [VMware ESXi](/blog/category/vmware/) server version 7, many commands can be used on the older version.

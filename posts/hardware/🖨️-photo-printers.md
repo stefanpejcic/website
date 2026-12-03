@@ -1,6 +1,6 @@
 ---
-title: "🖨️ Photo Printers"
-description: "The photo printers that are available for home use have become much more effective and much less expensive in recent years. This, together with the…"
+title: "Photo printers for home: are they worth it?"
+description: "Home photo printers got cheaper and better. When it makes sense to print photos at home and what to look for, compared with ordering prints from a lab."
 date: "2021-01-03T13:08:04+00:00"
 categories: ["hardware"]
 tags: ["Printers"]

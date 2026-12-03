@@ -1,6 +1,6 @@
 ---
-title: "How to find files in Linux using locate or find commands"
-description: "In Linux, there are a variety of commands to locate files, each with its own set of advantages and disadvantages. Some are only available in certain…"
+title: "Find files on Linux with locate and find"
+description: "Search for files on Linux: locate for a fast lookup by name, and find for a live search by name, type, size or date anywhere on the system."
 date: "2022-05-31T12:31:00+00:00"
 updated: "2022-04-26T12:32:08+00:00"
 categories: ["linux"]

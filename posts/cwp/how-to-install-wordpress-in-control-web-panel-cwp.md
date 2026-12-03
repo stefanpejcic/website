@@ -1,6 +1,6 @@
 ---
-title: "How to Install WordPress in Control Web Panel (CWP)"
-description: "In this guide, I will be setting up CWP on a small VPS, then install WordPress. This process consists of: Installing CWP Setting up CSF Change Default…"
+title: "Install WordPress on Control Web Panel (CWP)"
+description: "Set up CWP on a small VPS and install WordPress: install CWP and CSF, set package limits and the PHP version, create the account, database and user, then WordPress."
 date: "2022-04-29T11:37:00+00:00"
 categories: ["cwp", "linux", "wp"]
 image: "/blog/media/2022/04/cwp-wp-panel.png"

@@ -1,8 +1,9 @@
 ---
-title: "How to Upload SVG Images in WordPress"
-description: "To upload SVG files (Scalable Vector Graphics) to WordPress you don’t need any additional plugin, simply add the following code to your theme’s…"
+title: "Allow SVG uploads in WordPress without a plugin"
+description: "Let WordPress accept SVG files in the media library without a plugin: a functions.php snippet that allows the SVG type and shows SVG previews."
 date: "2021-01-29T20:44:22+00:00"
 categories: ["wp"]
+tags: ["PHP"]
 image: "/blog/media/2021/01/svg.png"
 ---
 

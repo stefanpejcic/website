@@ -1,10 +1,10 @@
 ---
-title: "Prevent SQL injections 💉 in PHP using prepared statements and parameterized queries"
-description: "Recently I did security and pen-testing assessment of a web application written entirely in PHP, and some of the biggest issues I’ve come along were…"
+title: "Prevent SQL injection in PHP with prepared statements"
+description: "Stop SQL injection in PHP with prepared statements and parameterized queries in PDO and MySQLi, with connection examples and a SQL injection cheat sheet."
 date: "2020-07-18T07:25:13+00:00"
 updated: "2020-08-06T08:04:21+00:00"
 categories: ["mysql", "php"]
-tags: ["PHP"]
+tags: ["PHP", "Security"]
 image: "/blog/media/2020/07/mysql-sql-injection-newbies-guide-5KJR1140x600.jpg"
 ---
 

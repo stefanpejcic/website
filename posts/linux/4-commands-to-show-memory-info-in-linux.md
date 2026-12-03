@@ -1,6 +1,6 @@
 ---
-title: "4 Commands to show Memory info in Linux"
-description: "How much RAM does your computer have? and better, how can you get detailed information about your RAM? If you wanna upgrade your computer’s memory this…"
+title: "Check RAM on Linux: dmidecode, free, top and vmstat"
+description: "Four commands to check memory on Linux: dmidecode for slots, speed and type of RAM, free for usage, top for processes and vmstat for memory statistics."
 date: "2022-01-08T00:27:00+00:00"
 updated: "2022-01-01T00:33:05+00:00"
 categories: ["linux"]

@@ -1,6 +1,6 @@
 ---
-title: "How to create a local Ubuntu mirror"
-description: "In this document i write down the steps i’ve used to create a local Ubuntu mirror, based on Ubuntu 10.04 LTS, apt-mirror and NGINX webserver."
+title: "Create a local Ubuntu mirror with apt-mirror and Nginx"
+description: "Save bandwidth when updating many Ubuntu machines: build a local mirror with apt-mirror, serve it with Nginx and point the clients' apt to it."
 date: "2021-01-16T17:47:53+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/01/mirror.jpg"

@@ -1,9 +1,10 @@
 ---
-title: "WHMCS App Links get transferred when migrating a cPanel account"
-description: "Migrated cPanel account from one hosting provider to another using the Backup & Restore option, but the upgrade links in cPanel were also transferred. So…"
+title: "Old WHMCS links stay in cPanel after migrating an account"
+description: "After a cPanel restore, the Upgrade and Billing links still pointed to the old host's WHMCS. Why the app links are copied and how to remove or regenerate them."
 date: "2022-05-05T10:39:55+00:00"
 updated: "2022-05-17T15:05:13+00:00"
 categories: ["cp"]
+tags: ["WHM", "Backups"]
 image: "/blog/media/2022/05/image-12.png"
 ---
 

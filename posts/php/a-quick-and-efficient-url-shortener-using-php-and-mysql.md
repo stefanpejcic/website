@@ -1,6 +1,6 @@
 ---
-title: "A Quick and Efficient URL Shortener Using PHP and MySQL"
-description: "URL shortener’s have proliferated in the past few years, mainly due to the confines of data length that mobile and social networks like Twitter apply. The…"
+title: "A simple URL shortener with PHP and MySQL"
+description: "Build a small, fast URL shortener in PHP and MySQL: the tables, the redirect file and the full code, with notes on how to improve it for production."
 date: "2015-10-13T19:20:00+00:00"
 updated: "2021-01-18T19:24:03+00:00"
 categories: ["php"]

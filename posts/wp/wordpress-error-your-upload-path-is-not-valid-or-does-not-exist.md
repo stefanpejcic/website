@@ -1,6 +1,6 @@
 ---
-title: "⚠️ WordPress Error: Your upload path is not valid or does not exist"
-description: "To fix this go to Settings > Media and under the \"Store uploads in this folder\" field put the default path: wp-content/uploads"
+title: "WordPress: Your upload path is not valid or does not exist"
+description: "After moving WordPress to new hosting, uploads fail with 'Your upload path is not valid or does not exist'. Reset the path to wp-content/uploads in Settings > Media."
 date: "2021-02-22T18:46:52+00:00"
 updated: "2021-03-06T08:48:27+00:00"
 categories: ["wp"]

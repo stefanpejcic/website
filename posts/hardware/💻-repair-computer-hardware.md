@@ -1,6 +1,6 @@
 ---
-title: "💻 Repair Computer Hardware"
-description: "Computer hardware can often be repaired when there is a problem that is affecting its ability to function, or when a certain component has become outdated…"
+title: "Repair or upgrade computer hardware?"
+description: "When computer hardware can be repaired or upgraded instead of replaced, what you can fix yourself, and when to get a professional to do the repair."
 date: "2021-01-03T13:03:24+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"

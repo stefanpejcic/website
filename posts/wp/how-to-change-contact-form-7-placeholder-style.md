@@ -1,6 +1,6 @@
 ---
-title: "How to change Contact Form 7 Placeholder Style"
-description: "Here is some custom code you can use to change text color or upper case in cf7 forms."
+title: "Change the placeholder style in Contact Form 7"
+description: "Change the color of Contact Form 7 placeholder text or make it uppercase with a few lines of CSS in Appearance > Customize > Additional CSS, for every browser."
 date: "2021-01-27T19:56:25+00:00"
 categories: ["wp"]
 image: "/blog/media/2021/01/screenshot-1.png"

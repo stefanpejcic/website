@@ -1,6 +1,6 @@
 ---
-title: "Run terminal as root user by default in Ubuntu"
-description: "Edit the sudoers file with: visudo is a command created with the sole purpose of locking the configuration file for sudo command located at /etc/sudoers…"
+title: "Open the Ubuntu terminal as root by default"
+description: "Make GNOME Terminal on Ubuntu open as root: allow your user sudo without a password in visudo and set the profile command to sudo gnome-terminal."
 date: "2021-12-20T21:59:31+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/12/default-root-terminal-ubuntu.png"

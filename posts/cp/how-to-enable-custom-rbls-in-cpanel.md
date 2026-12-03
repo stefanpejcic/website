@@ -1,10 +1,10 @@
 ---
-title: "⚠️ How to Enable Custom RBL’s in cPanel"
-description: "By default, WHM gives you the option of using Spamhaus and/or Spamcop for added SPAM protection for incoming email. If you have additional DNSBL’s…"
+title: "Enable custom RBLs in cPanel's Exim"
+description: "Add DNS blocklists other than Spamhaus and SpamCop to Exim on cPanel: open Exim Configuration Manager's RBLs tab, add a custom RBL and enable it."
 date: "2015-09-19T06:27:00+00:00"
 updated: "2022-08-12T10:28:17+00:00"
 categories: ["cp"]
-tags: ["Spam"]
+tags: ["Spam", "Exim", "Email"]
 image: "/blog/media/2022/08/image-26.png"
 ---
 

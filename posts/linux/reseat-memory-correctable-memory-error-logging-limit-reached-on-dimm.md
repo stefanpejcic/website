@@ -1,6 +1,6 @@
 ---
-title: "Reseat memory. Correctable memory error logging limit reached on DIMM"
-description: "On a Dell PowerEdge R630 server the following error is displayed: A3. Reseat memory. Correctable memory error rate exceeded."
+title: "Dell: Correctable memory error logging limit reached on DIMM"
+description: "A Dell PowerEdge R630 showed 'Reseat memory. Correctable memory error rate exceeded' on a DIMM. Update BIOS and iDRAC, then swap the DIMM to find the fault."
 date: "2025-06-20T11:11:00+00:00"
 updated: "2023-05-26T06:17:42+00:00"
 categories: ["linux", "hardware"]

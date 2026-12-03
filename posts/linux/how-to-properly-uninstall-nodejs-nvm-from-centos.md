@@ -1,6 +1,6 @@
 ---
-title: "How to Properly Uninstall NodeJS & NVM from CentOS"
-description: "How to Properly Uninstall NodeJS & NVM from CentOS"
+title: "Completely uninstall Node.js and NVM from CentOS"
+description: "Remove Node.js, npm and NVM from CentOS without leftovers: yum remove, delete every node folder and binary, remove the NodeSource repo and clean yum."
 date: "2023-05-26T14:53:15+00:00"
 updated: "2023-04-21T14:54:56+00:00"
 categories: ["linux"]

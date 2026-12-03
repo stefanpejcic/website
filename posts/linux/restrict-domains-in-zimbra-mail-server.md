@@ -1,9 +1,9 @@
 ---
-title: "Restrict domains in ✉️ Zimbra Mail server"
-description: "Here is how to restrict users to send emails to certain domains in the Zimbra mail server."
+title: "Restrict which domains Zimbra users can send to"
+description: "Allow some Zimbra users to send email only to local or approved domains with a Postfix restriction class in the Zimbra MTA config, and how to undo it."
 date: "2021-01-03T10:34:03+00:00"
 categories: ["linux"]
-tags: ["Zimbra"]
+tags: ["Zimbra", "Postfix", "Email"]
 image: "/blog/media/2021/01/email-3249062_1280.png"
 ---
 

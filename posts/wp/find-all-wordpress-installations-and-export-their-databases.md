@@ -1,9 +1,10 @@
 ---
-title: "Find all WordPress installations and export their databases"
-description: "This simple script will search for all wp-config.php files in a directory, pull the database name and create a backup of it."
+title: "Find every WordPress site and back up its database"
+description: "A bash loop that finds every wp-config.php under a folder, reads the database name and dumps each WordPress database to a gzipped file in /backup."
 date: "2023-03-28T13:30:47+00:00"
 updated: "2023-02-24T09:34:47+00:00"
 categories: ["wp", "linux", "mysql"]
+tags: ["Backups", "MySQL", "Bash scripting"]
 image: "/blog/media/2023/02/chrome_7spm80ytMF.png"
 ---
 

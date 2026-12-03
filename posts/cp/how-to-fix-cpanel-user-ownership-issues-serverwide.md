@@ -1,9 +1,10 @@
 ---
-title: "How to fix cpanel user ownership issues serverwide"
-description: "Here is a small script from Seemab Saleem that will fix cpanel user ownership issues serverwide"
+title: "Fix file ownership for all cPanel users server-wide"
+description: "A small bash loop that resets the owner and group of every cPanel user's home, public_html and mail files after a bad chown or migration on the server."
 date: "2020-06-26T10:30:00+00:00"
 updated: "2021-06-26T10:34:35+00:00"
 categories: ["cp"]
+tags: ["File permissions", "Bash scripting"]
 image: "/blog/media/2021/06/chrome_xIkczL3Sv4.png"
 ---
 

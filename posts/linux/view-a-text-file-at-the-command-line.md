@@ -1,6 +1,6 @@
 ---
-title: "View a text file at the command line"
-description: "To view the first lines of a text file, use the head command. head file.txt = show first 10 lines of file head -25 file.txt = show first 25 lines of file…"
+title: "View the start or end of a file with head and tail"
+description: "Show the first or last lines of a text file on Linux with head and tail, 10 lines by default or any number you choose, such as head -25 file.txt."
 date: "2021-01-27T10:07:11+00:00"
 updated: "2021-01-27T10:07:11+00:00"
 categories: ["linux"]

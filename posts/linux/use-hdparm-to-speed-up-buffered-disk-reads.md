@@ -1,6 +1,6 @@
 ---
-title: "Use hdparm to speed up buffered 💿 disk reads"
-description: "As root, pico /etc/sysconfig/harddisks Source: “Linux (Red Hat 7.0+) Installation on the Compaq Armada E7400“"
+title: "Speed up disk reads with hdparm settings"
+description: "Enable DMA, multiple sector I/O, 32-bit transfers and read-ahead for an IDE disk in /etc/sysconfig/harddisks to speed up buffered disk reads on Linux."
 date: "2017-01-27T09:16:00+00:00"
 updated: "2021-03-06T08:05:42+00:00"
 categories: ["linux"]

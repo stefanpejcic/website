@@ -1,6 +1,6 @@
 ---
-title: "🐧 Linux / Unix scp command"
-description: "scp – secure copy (remote file copy program) Syntax Examples The above example would copy the file myfile.txt to the computerhope server under the name…"
+title: "Linux scp command: secure copy over SSH with examples"
+description: "Copy files securely between computers with scp over SSH: the full syntax and options like -P, -r and -C, with examples for copying to and from a server."
 date: "2020-12-24T18:45:00+00:00"
 updated: "2021-03-06T07:48:37+00:00"
 categories: ["linux"]

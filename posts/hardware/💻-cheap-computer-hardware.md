@@ -1,6 +1,6 @@
 ---
-title: "💻 Cheap Computer Hardware"
-description: "When you buy computer hardware, whether you are looking for a completely new entertainment system or simply adding new components to your existing…"
+title: "Buying cheap computer hardware without regrets"
+description: "What to check before buying cheap computer hardware: your needs, compatibility with existing parts and software, and where cheaper parts are good enough."
 date: "2021-01-03T13:01:57+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/monitor-862116_1920.jpg"

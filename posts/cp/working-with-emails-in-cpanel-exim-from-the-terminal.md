@@ -1,9 +1,9 @@
 ---
-title: "Working with emails in cPanel/Exim from the terminal"
-description: "Is there exim at all? WHO DID IT WHO deleted email account WHO suspended email account SINGLE MSG / ADDRESS Check a single message by exim ID List all…"
+title: "Exim commands for cPanel: manage email from the terminal"
+description: "Exim commands for cPanel admins: who deleted or suspended an account, check a message by ID, manage the queue, find spam senders and the top senders."
 date: "2021-04-05T16:32:25+00:00"
 categories: ["cp"]
-tags: ["Email", "Exim"]
+tags: ["Exim", "Email", "Logs", "Spam"]
 image: "/blog/media/2021/04/2019.03.07.exim_.png"
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Reset Supermicro IPMI password with physical access to the server"
-description: "On the internet you can find remote solutions to reset IPMI password: Remote from IPMI console (you have to login to IPMI first) From the OS (you have to…"
+title: "Reset the Supermicro IPMI password with physical access"
+description: "Locked out of Supermicro IPMI and the OS? Boot a USB with IPMICFG at the server, list the users and set a new admin password with ipmicfg -user setpwd."
 date: "2023-04-17T10:19:00+00:00"
 updated: "2023-02-24T09:31:26+00:00"
 categories: ["linux"]

@@ -1,6 +1,6 @@
 ---
-title: "Bash script to check broken links in a website or 404 messages"
-description: "I needed to check a website , because some links doesn’t exist and when you open some web pages you get a “404”. Explaining the messy code:"
+title: "Bash script to find broken links (404s) on a website"
+description: "A bash script that crawls a website with wget --spider, follows its subpages and writes a summary of every broken link and 404 page to a log file."
 date: "2022-01-16T00:56:00+00:00"
 updated: "2022-01-01T00:56:58+00:00"
 categories: ["linux"]

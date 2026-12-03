@@ -1,6 +1,6 @@
 ---
-title: "Add a custom message ✉️ to every email footer in Roundcube"
-description: "Here is how to add a custom message to every outgoing email in Roundcube."
+title: "Add a custom footer to every email sent from Roundcube"
+description: "Append a custom footer message to every email sent from Roundcube on cPanel by setting generic_message_footer in the Roundcube config, in plain text or HTML."
 date: "2021-03-04T21:33:10+00:00"
 updated: "2021-03-06T08:45:52+00:00"
 categories: ["cp"]

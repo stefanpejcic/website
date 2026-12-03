@@ -1,9 +1,10 @@
 ---
-title: "b374k shell 🐚 3.2"
-description: "b374k shell 3.2 is yet another PHP Shell which I stumbled upon today. It's pretty basic and allows an attacker to do pretty much the same as with any other…"
+title: "b374k shell 3.2: PHP web shell"
+description: "b374k 3.2 is a PHP web shell attackers upload to hacked sites. What it lets an attacker do on the server and how its obfuscated code looks."
 date: "2021-03-17T18:24:00+00:00"
 updated: "2021-03-21T11:20:25+00:00"
 categories: ["linux"]
+tags: ["Malware", "PHP", "Security"]
 image: "/blog/media/2021/03/files.png"
 ---
 

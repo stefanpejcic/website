@@ -1,9 +1,10 @@
 ---
-title: "SQL to Mongo correspondence table"
-description: "This list is the PHP version »SQL to Mongo correspondence table (there is a more general version in the official MongoDB manual). Inline, reference…"
+title: "SQL to MongoDB query mapping table (PHP)"
+description: "SQL statements next to their MongoDB equivalents for PHP: create, insert, select, where, sort, limit, update and delete, plus when to embed or reference data."
 date: "2019-03-21T12:37:00+00:00"
 updated: "2021-03-21T12:47:25+00:00"
 categories: ["mongodb", "db", "mysql"]
+tags: ["PHP", "MySQL"]
 image: "/blog/media/2020/12/mongodb.png"
 ---
 

@@ -1,11 +1,11 @@
 ---
-title: "⚠️ phpMyAdmin: Cannot start session without errors"
-description: "You receive the error message “Cannot start session without errors” while accessing phpMyAdmin in cPanel. phpMyAdmin will not work if any of the following…"
+title: "phpMyAdmin: Cannot start session without errors on cPanel"
+description: "Fix 'Cannot start session without errors' in phpMyAdmin on cPanel: correct the owner of the session folder, the session.save_path and the /tmp permissions."
 date: "2021-03-06T08:09:13+00:00"
 updated: "2021-03-06T08:09:13+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
-tags: ["phpMyAdmin"]
+tags: ["phpMyAdmin", "File permissions"]
 ---
 
 You receive the error message “Cannot start session without errors” while accessing phpMyAdmin in cPanel. phpMyAdmin will not work if any of the following settings are incorrect on a cPanel server.

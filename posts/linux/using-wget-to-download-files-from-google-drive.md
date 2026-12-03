@@ -1,6 +1,6 @@
 ---
-title: "Using wget to download files from Google Drive"
-description: "Step 1. Go to Google Drive and right-click on the file that you wish to download, then go to Share Step 2. Click the Change button at the bottom of the…"
+title: "Download files from Google Drive with curl or wget"
+description: "Download a shared Google Drive file from the Linux command line: share it with anyone, copy the file ID from the link and fetch it with one curl command."
 date: "2021-11-17T19:41:56+00:00"
 updated: "2022-12-07T12:56:48+00:00"
 categories: ["linux"]

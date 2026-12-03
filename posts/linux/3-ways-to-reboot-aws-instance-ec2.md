@@ -1,6 +1,6 @@
 ---
-title: "3 Ways to Reboot AWS Instance EC2"
-description: "Here are 3 different ways to restart EC2 AWS Instance: 1. Reboot EC2 Instance using AWS Console Login into your AWS EC2 Console Navigate to “Instances”…"
+title: "Reboot an AWS EC2 instance: console, CLI or PowerShell"
+description: "Three ways to reboot an AWS EC2 instance: from the EC2 console, with aws ec2 reboot-instances in the AWS CLI, or with Restart-EC2Instance in PowerShell."
 date: "2022-08-03T19:45:00+00:00"
 updated: "2022-08-02T09:10:02+00:00"
 categories: ["linux", "aws"]

@@ -1,11 +1,11 @@
 ---
-title: "How to ODBC support on a cPanel server"
-description: "You first have to install the devel packages for unixodbc, then add a line in rawopts file and rebuild Apache+PHP. 1. Install the UnixODBC devel packages…"
+title: "Enable ODBC support in PHP on a cPanel server"
+description: "Add ODBC to PHP on cPanel: install the unixODBC devel packages, enable it in the EasyApache rawopts file, rebuild Apache and PHP and check with php -i."
 date: "2021-02-13T06:21:27+00:00"
 updated: "2021-02-13T06:21:27+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
-tags: ["Apache"]
+tags: ["PHP"]
 ---
 
 You first have to install the devel packages for unixodbc, then add a line in rawopts file and rebuild Apache+PHP.

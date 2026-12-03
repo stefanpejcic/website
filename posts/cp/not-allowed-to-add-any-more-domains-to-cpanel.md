@@ -1,9 +1,10 @@
 ---
-title: "Not allowed to add any more domains to cPanel"
-description: "There was a problem creating the addon domain. Sorry, you are not allowed to add any more than (0) addon domains! The domain below was not setup. Reason…"
+title: "cPanel: you are not allowed to add any more than (0) addon domains"
+description: "Fix 'Sorry, you are not allowed to add any more than (0) addon domains' in cPanel: raise the addon domain limit in the WHM package or set MAXADDON in the users file."
 date: "2020-12-13T06:01:00+00:00"
 updated: "2021-02-13T06:04:55+00:00"
 categories: ["cp"]
+tags: ["WHM"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

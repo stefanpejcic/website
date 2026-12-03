@@ -1,10 +1,10 @@
 ---
-title: "How to enable DNSSEC In cPanel & Cloudflare"
-description: "Domain Name System Security Extensions (DNSSEC) adds an additional layer of security to the old DNS system. There are two steps for using it: Create the…"
+title: "Enable DNSSEC in cPanel and Cloudflare"
+description: "Turn on DNSSEC for a domain: create the key in cPanel's Zone Editor or in Cloudflare, then send the DS record to your domain registrar to activate it."
 date: "2022-10-22T12:09:00+00:00"
 updated: "2022-10-21T12:11:25+00:00"
 categories: ["cp"]
-tags: ["Cloudflare"]
+tags: ["DNS", "Cloudflare", "Security"]
 image: "/blog/media/2022/10/image-19.png"
 ---
 

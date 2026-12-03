@@ -1,6 +1,6 @@
 ---
-title: "cPanel Icons are missing!"
-description: "After a recent cPanel update, some cPanel icons are missing: cPanel Icons are missing! To troubleshoot the issue right click on one of the missing icons…"
+title: "cPanel icons missing after an update: fix"
+description: "Some icons disappeared from cPanel after an update. How to check the icon sprite file in the browser inspector and rebuild the sprites so the icons return."
 date: "2023-04-11T15:48:21+00:00"
 updated: "2023-05-23T10:03:41+00:00"
 categories: ["cp"]

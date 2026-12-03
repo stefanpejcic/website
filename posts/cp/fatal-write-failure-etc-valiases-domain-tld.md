@@ -1,9 +1,10 @@
 ---
-title: "⚠️ Fatal! Write Failure: /etc/valiases/domain.tld ⚠️"
-description: "You may see error “Fatal! Write failure” error message while adding email forwarders OR setting a catchall email address from cPanel >> “Email Accounts”…"
+title: "Fix 'Fatal! Write Failure: /etc/valiases/domain.tld' in cPanel"
+description: "Adding a forwarder or catch-all in cPanel fails with 'Fatal! Write Failure: /etc/valiases'. Recreate the missing file with the right owner and permissions."
 date: "2021-03-06T08:15:38+00:00"
 updated: "2021-03-06T08:15:38+00:00"
 categories: ["cp"]
+tags: ["Email", "File permissions"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

@@ -1,10 +1,11 @@
 ---
-title: "(SSL_accept): error:140760FC:SSL routines:SSL23_GET_CLIENT_HELLO:unknown protocol"
-description: "The recommended solution is for the end-user to update its email client, but if this is not an option, you can enable the use of the older TLS ciphers on…"
+title: "Exim SSL_accept error: SSL23_GET_CLIENT_HELLO unknown protocol"
+seo_title: "Fix SSL23_GET_CLIENT_HELLO unknown protocol in Exim"
+description: "Old Outlook clients fail to connect to cPanel mail with SSL23_GET_CLIENT_HELLO: unknown protocol. Why it happens and how to allow TLS 1.0/1.1 in Exim if needed."
 date: "2022-06-08T09:28:00+00:00"
 updated: "2022-05-09T09:29:53+00:00"
 categories: ["cp"]
-tags: ["SSL/TLS"]
+tags: ["SSL/TLS", "Exim", "Email"]
 image: "/blog/media/2022/05/image-20.png"
 ---
 

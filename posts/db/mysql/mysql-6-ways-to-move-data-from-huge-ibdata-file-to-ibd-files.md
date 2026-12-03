@@ -1,9 +1,10 @@
 ---
-title: "MySQL: 6 ways to move data from huge ibdata file to .ibd files"
-description: "ibdata file is used to store all tables of databases that use the innoDB engine, so if you delete it, you will lose all data. To keep each database files…"
+title: "Shrink a huge ibdata1: 6 ways to move InnoDB data to .ibd files"
+description: "Six ways to get data out of a huge MySQL ibdata1 file into per-table .ibd files: move or symlink it, export and import, ALTER TABLE, mysqloptimize or skip-innodb."
 date: "2022-04-30T08:33:00+00:00"
 updated: "2023-07-07T12:18:17+00:00"
 categories: ["mysql", "cp", "db", "linux"]
+tags: ["Disk space & inodes", "Backups"]
 image: "/blog/media/2022/03/image-34.png"
 ---
 

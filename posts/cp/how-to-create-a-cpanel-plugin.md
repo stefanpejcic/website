@@ -1,6 +1,6 @@
 ---
-title: "How to create a cPanel plugin"
-description: "You don’t need to be a system administrator or a cPanel expert to create your own cPanel plugin. Anyone who can write PHP code should have no trouble…"
+title: "How to create a cPanel plugin (step by step)"
+description: "Turn a PHP script into a cPanel plugin in about 20 minutes: build the plugin files, add the icon, test it and install it with install_plugin, with full source."
 date: "2022-06-03T08:44:00+00:00"
 updated: "2022-06-24T13:52:55+00:00"
 categories: ["cp"]

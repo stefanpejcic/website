@@ -1,11 +1,11 @@
 ---
-title: "How 👨‍💻 hackers invade 🐧 Linux"
-description: "Today is Valentine’s Day, and I wish all lovers to be married, and I wish everyone a happy Valentine’s Day! But pay attention to safety at all times. Now…"
+title: "How attackers break into Linux servers (and what to check)"
+description: "An old but instructive walk through how attackers scan, exploit services like rpc.statd and lpd and take over a Red Hat server, so admins know what to harden."
 date: "2021-03-06T08:09:04+00:00"
 updated: "2021-03-06T08:09:04+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
-tags: ["CentOS"]
+tags: ["Security", "Networking"]
 ---
 
 Today is Valentine’s Day, and I wish all lovers to be married, and I wish everyone a happy Valentine’s Day! But pay attention to safety at all times. Now let me talk about how to see how hackers have invaded Linux:

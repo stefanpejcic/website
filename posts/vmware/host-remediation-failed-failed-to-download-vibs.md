@@ -1,11 +1,11 @@
 ---
-title: "Host Remediation Failed – Failed to download vibs"
-description: "If you have recently set-up a new vSphere environment with vCenter Server, you may encounter an error stating that Remediation Failed because a host…"
+title: "vCenter: Host Remediation Failed, failed to download vibs"
+description: "vCenter Update Manager failed to remediate ESXi hosts with 'Failed to download vibs'. Add .vib as a MIME type on the web server and set the patch source."
 date: "2021-02-14T09:18:31+00:00"
 updated: "2021-02-14T09:18:31+00:00"
 categories: ["vmware"]
 image: "/blog/media/2020/08/import-vmware-1.jpg"
-tags: ["Apache"]
+tags: ["Tomcat", "Windows"]
 ---
 
 If you have recently set-up a new vSphere environment with vCenter Server, you may encounter an error stating that Remediation Failed because a host Failed to download vibs. In our case, the vCenter Server was installed on Server 2008 R2 and the hosts were all ESXi 4.1

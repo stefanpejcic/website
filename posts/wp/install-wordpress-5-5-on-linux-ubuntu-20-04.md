@@ -1,11 +1,11 @@
 ---
-title: "Install WordPress 5.5 on 🐧 Linux Ubuntu 20.04"
-description: "Today We’re gonna install PHP, MySQL and WordPress 5.5 on a new machine running Linux Ubuntu 20, and as a bonus, We’ll make a script to do it for us in…"
+title: "Install WordPress on Ubuntu 20.04 with Apache, PHP and MySQL"
+description: "Install WordPress 5.5 on Ubuntu 20.04 step by step: Apache, PHP and MySQL, file permissions, the database and wp-config, plus a script that does it all."
 date: "2020-09-10T19:45:36+00:00"
 updated: "2021-03-06T07:50:08+00:00"
 categories: ["wp", "linux"]
 image: "/blog/media/2020/09/wordpress-background-web-design-scaled.jpg"
-tags: ["Ubuntu", "Apache", "MySQL", "File permissions", "PHP"]
+tags: ["Ubuntu", "Apache", "MySQL", "PHP", "Bash scripting"]
 ---
 
 Today We’re gonna install PHP, MySQL and [WordPress 5.5](https://wordpress.org/support/wordpress-version/version-5-5/) on a new machine running Linux Ubuntu 20, and as a bonus, We’ll make a script to do it for us in the future.

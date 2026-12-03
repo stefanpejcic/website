@@ -1,6 +1,6 @@
 ---
-title: "Proxmox Mail Gateway Login failed. Please try again."
-description: "Login failed to Proxmox MailGateway and 595 status code is reported: To fix simply reset the password: and run: Source: PMG Web login reset"
+title: "Proxmox Mail Gateway: Login failed. Please try again (595)"
+description: "Proxmox Mail Gateway rejects the web login with status 595. Reset the root password, regenerate the API certificate and restart pmgproxy and pmgdaemon."
 date: "2022-11-04T10:12:00+00:00"
 updated: "2022-11-22T10:53:53+00:00"
 categories: ["linux"]

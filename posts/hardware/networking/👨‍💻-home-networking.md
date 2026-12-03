@@ -1,8 +1,9 @@
 ---
-title: "👨‍💻 Home Networking"
-description: "A home computer network can be very useful. There are a number of different benefits to setting up a small computer network in your own home, particularly…"
+title: "Home networking: why and how to set one up"
+description: "What a home network is good for: sharing files, printers and an internet connection between computers, and how to keep the wireless network secure."
 date: "2021-01-03T12:55:50+00:00"
 categories: ["networking"]
+tags: ["Networking"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

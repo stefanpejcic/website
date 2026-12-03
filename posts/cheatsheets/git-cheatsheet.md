@@ -1,6 +1,6 @@
 ---
-title: "Git CheatSheet"
-description: "This is a practical git tutorial for beginner, focus on the commands that are used daily by every programmer. Related: Complete guide to Git in cPanel SVN…"
+title: "Git cheat sheet: the commands you use every day"
+description: "Git cheat sheet with the commands used every day: install and configure Git, start a project, commit, push and pull, delete files and compare changes."
 date: "2020-07-18T19:46:38+00:00"
 updated: "2022-08-13T09:58:07+00:00"
 categories: ["cheatsheets", "linux"]

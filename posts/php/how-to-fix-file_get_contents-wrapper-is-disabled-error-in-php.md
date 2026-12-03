@@ -1,6 +1,6 @@
 ---
-title: "How to fix file_get_contents() wrapper is disabled error in PHP"
-description: "You can check if the file_get_contents() wrapper is enabled in your active PHP version by creating and checking phpinfo file or a simple code like this"
+title: "PHP: file_get_contents() wrapper is disabled"
+description: "Fix 'file_get_contents(): https:// wrapper is disabled' by enabling allow_url_fopen in php.ini, or by replacing file_get_contents calls with cURL."
 date: "2021-09-08T17:32:13+00:00"
 updated: "2023-06-24T11:40:13+00:00"
 categories: ["php", "cp"]

@@ -1,6 +1,6 @@
 ---
-title: "406 Not Acceptable Nginx error in cPanel/WHM"
-description: "406 Not Acceptable Nginx error means that a ModSecurity rule was triggered. How to fix 406 Not Acceptable nginx error?"
+title: "Fix 406 Not Acceptable Nginx error in cPanel/WHM"
+description: "A 406 Not Acceptable error from Nginx on cPanel means a ModSecurity rule blocked the request. How to find the rule ID in the log and whitelist it in WHM."
 date: "2022-12-07T14:24:45+00:00"
 updated: "2022-12-02T16:57:53+00:00"
 categories: ["cp", "nginx"]

@@ -1,8 +1,9 @@
 ---
-title: "How to auto-delete the 🗑️ trash content in cPanel"
-description: "By default in WHM this setting is set to “Disabled” which means that the content in .trash folder is kept indefinitely. To auto-delete content from the…"
+title: "Auto-delete File Manager trash in cPanel"
+description: "cPanel keeps files in the File Manager trash forever by default. Set Tweak Settings in WHM to purge trash older than N days for all users, or run it manually."
 date: "2021-06-13T16:49:29+00:00"
 categories: ["cp"]
+tags: ["WHM", "Disk space & inodes"]
 image: "/blog/media/2021/06/delete-trash-cpanel.png"
 ---
 

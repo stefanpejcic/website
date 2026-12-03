@@ -1,8 +1,9 @@
 ---
-title: "Lost connection to MySQL server during query – Assertion failure: ddl0buffer.cc:204:ptr"
-description: "When importing a dump file from MariaDB to MySQL the following error appears and forces MySQL service to restart: error in MySQL error log file: In the…"
+title: "MySQL crashes on import: Assertion failure ddl0buffer.cc:204"
+description: "Importing a MariaDB dump into MySQL 8 crashed mysqld with 'Lost connection to MySQL server during query' and an InnoDB assertion failure in ddl0buffer.cc."
 date: "2022-02-02T13:36:00+00:00"
 categories: ["mysql"]
+tags: ["MariaDB"]
 image: "/blog/media/2022/02/MobaXterm_Personal_20.3_P3fxw9aqzL.png"
 ---
 

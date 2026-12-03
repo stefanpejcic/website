@@ -1,9 +1,10 @@
 ---
-title: "APPCMD: Manage IIS from the Command Line"
-description: "AppCmd.exe is the single command-line tool for managing IIS 7+. It exposes all key server management functionality through a set of intuitive management…"
+title: "APPCMD: manage IIS from the command line"
+description: "Get started with AppCmd.exe, the command-line tool for IIS 7 and later: where it lives, its syntax, commands and objects, and how to automate IIS tasks."
 date: "2020-07-18T14:40:24+00:00"
 updated: "2020-08-09T16:13:24+00:00"
 categories: ["iis", "win"]
+tags: ["Windows"]
 image: "/blog/media/2020/07/Untitled-1.png"
 ---
 

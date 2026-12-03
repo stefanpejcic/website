@@ -1,6 +1,6 @@
 ---
-title: "Troubleshooting 🕒 cron job issues on cPanel"
-description: "The first thing that we need to check when troubleshooting issues with corn jobs on cpanel is if the corn job is properly created. For this we go to cPanel >…"
+title: "Troubleshoot cron jobs that don't run on cPanel"
+description: "Cron job not running on cPanel? Check its format and paths, confirm it runs in the logs, test the command by hand, and fix the PHP version and user agent issues."
 date: "2021-06-03T18:23:02+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/06/unnamed.png"

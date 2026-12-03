@@ -1,6 +1,6 @@
 ---
-title: "How to change document root for a domain in cPanel using .htaccess"
-description: "Here is how to change document root for a domain in cPanel using .htaccess file: *where domain.com is your domain name and folder is the new document root…"
+title: "Change a domain's document root in cPanel with .htaccess"
+description: "Serve a cPanel domain from a subfolder instead of public_html with four mod_rewrite lines in .htaccess, no root access or changes to the server config needed."
 date: "2020-12-16T17:40:00+00:00"
 updated: "2021-05-11T17:43:47+00:00"
 categories: ["cp"]

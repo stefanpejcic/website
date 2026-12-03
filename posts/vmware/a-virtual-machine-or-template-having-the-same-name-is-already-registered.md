@@ -1,10 +1,11 @@
 ---
-title: "⚠️ A virtual machine or template having the same name is already registered"
-seo_title: "A virtual machine or template having the same name is already registered"
-description: "How to solve A virtual machine or template having the same name is already registered error in VMware vSphere."
+title: "VMware: A virtual machine or template having the same name is already registered"
+seo_title: "VMware: a VM with the same name is already registered"
+description: "Re-registering orphaned VMs in vSphere failed with 'A virtual machine or template having the same name is already registered'. Find and kill the old process."
 date: "2020-07-11T14:51:35+00:00"
 updated: "2020-08-06T08:08:54+00:00"
 categories: ["vmware"]
+tags: ["SSH"]
 image: "/blog/media/2020/07/VMware-featured-2100x1200-1.jpg"
 ---
 

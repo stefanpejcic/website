@@ -1,6 +1,6 @@
 ---
-title: "Check MongoDB Version in Windows / 🐧 Linux"
-description: "To check mongodb version use the mongod command with --version option. To check MongoDB Server version on Linux, excute the following commands."
+title: "Check the MongoDB version on Windows and Linux"
+description: "Check which MongoDB server and shell version you run with mongod --version and mongo -version on Linux, or with the full path to mongod.exe on Windows."
 date: "2020-09-08T17:51:00+00:00"
 updated: "2021-03-06T07:50:00+00:00"
 categories: ["mongodb"]

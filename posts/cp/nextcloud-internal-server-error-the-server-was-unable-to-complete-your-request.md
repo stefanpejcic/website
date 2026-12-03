@@ -1,6 +1,7 @@
 ---
-title: "NextCloud Internal Server Error: The server was unable to complete your request."
-description: "Recently on a fresh installation of NextCloud, the following error appeared after logging into the dashboard: Internal Server Error The server was unable…"
+title: "Nextcloud: Internal Server Error, the server was unable to complete your request"
+seo_title: "Fix Nextcloud 'Internal Server Error' after login"
+description: "A fresh Nextcloud showed 'Internal Server Error' after login because of a MySQL sort buffer error. Disable the Circles app or raise sort_buffer_size in my.cnf."
 date: "2022-01-04T16:41:54+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/01/chrome_L4N6y2VTmt.png"

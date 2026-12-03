@@ -1,6 +1,6 @@
 ---
-title: "SVN vs Git commands"
-description: "Back in 2017 when I built my very first WordPress plugin I had trouble uploading it to WordPress.org because I’ve never used SVN before. As a Git guy I’ve…"
+title: "SVN vs Git: command comparison table"
+description: "Git commands next to their SVN equivalents: clone, commit, status, diff, revert, branch, switch, merge, update and ignore, for Git users who must use SVN."
 date: "2019-05-11T19:34:00+00:00"
 updated: "2021-05-11T19:45:11+00:00"
 categories: ["linux"]

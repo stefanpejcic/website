@@ -1,11 +1,11 @@
 ---
-title: "Softaculuos Moodle installation error: Unable to generate kid and privatekey, hence can not install Moodle 3.9"
-description: "How to fix Softaculuos Moodle installation error: Unable to generate kid and privatekey, hence can not install Moodle 3.9"
+title: "Softaculous Moodle error: Unable to generate kid and privatekey"
+description: "Installing Moodle with Softaculous failed with 'Unable to generate kid and privatekey'. A .htaccess file blocked Softaculous' temp file; rename it and retry."
 date: "2022-03-26T09:18:00+00:00"
 updated: "2022-08-12T14:36:49+00:00"
 categories: ["cp", "moodle"]
 image: "/blog/media/2022/03/image-8.png"
-tags: ["Softaculous"]
+tags: ["Softaculous", ".htaccess"]
 ---
 
 When installing Moodle 3.5 via Softaculous auto installer the following error is displayed: *Unable to generate kid and privatekey, hence can not install Moodle 3.9*

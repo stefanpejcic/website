@@ -1,6 +1,6 @@
 ---
-title: ".htaccess CheatSheet"
-description: "All the important Apache .htaccess web server rules and config options Rewrite and Redirection (Note: It is assumed that you have `mod_rewrite` installed…"
+title: ".htaccess cheat sheet: rewrites, redirects and security"
+description: "Apache .htaccess cheat sheet: rewrite and redirect rules, HTTPS and www redirects, security rules, caching and compression, ready to paste into your site."
 date: "2022-08-13T09:41:04+00:00"
 updated: "2022-08-25T13:22:30+00:00"
 categories: ["cheatsheets", "apache"]

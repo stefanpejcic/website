@@ -1,6 +1,6 @@
 ---
-title: "Connect to FTP from 🐧 Linux and download files"
-description: "To connect to the FTP server, we have to type in the terminal window 'ftp' and then the domain name 'domain.com' or IP address of the FTP server and port."
+title: "Connect to FTP from the Linux command line"
+description: "Use the ftp command on Linux: connect to a server, move between directories, download and upload single or multiple files with mget and mput, and log out."
 date: "2021-02-02T17:16:15+00:00"
 updated: "2021-03-06T07:47:13+00:00"
 categories: ["linux"]

@@ -1,9 +1,9 @@
 ---
-title: "Top 10 Web Hosting Control Panels 🔝🔟"
-description: "Quick List of the Best Web Hosting Control Panels cPanel – Best Linux-only web hosting control panel for users who want a control panel that’s tried and…"
+title: "Top 10 web hosting control panels compared"
+description: "The best web hosting control panels compared: cPanel, Plesk, CyberPanel, CentOS Web Panel, VestaCP, Webmin, DirectAdmin, Froxlor and more, with pros of each."
 date: "2021-03-09T19:46:00+00:00"
 categories: ["linux", "cwp", "cp", "cyberpanel", "plesk"]
-tags: ["CentOS", "cPanel"]
+tags: ["cPanel", "CentOS"]
 image: "/blog/media/2021/03/1624-scaled.jpg"
 ---
 

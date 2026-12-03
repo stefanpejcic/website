@@ -1,6 +1,7 @@
 ---
-title: "Drupal login error “The website encountered an unexpected error. Please try again later.” after Softaculous installation"
-description: "How to fix Drupal login error \"The website encountered an unexpected error. Please try again later.\" after Softaculous installation."
+title: "Drupal: The website encountered an unexpected error after Softaculous install"
+seo_title: "Drupal 'unexpected error' after a Softaculous install: fix"
+description: "Drupal 9 installed with Softaculous shows 'The website encountered an unexpected error' at login because of missing cache tables. Why it happens and the fixes."
 date: "2022-04-08T10:03:00+00:00"
 updated: "2022-04-15T15:20:44+00:00"
 categories: ["drupal", "cp"]

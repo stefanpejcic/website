@@ -1,8 +1,10 @@
 ---
-title: "Error encountered while fetching data: Disk full (/tmp/#sql-temptable-X.MAI); waiting for someone to free some space… (errno: 28 “No space left on device”)"
-description: "Error encountered while fetching data: Disk full (/tmp/#sql-temptable-196ae-c7e7a-5e2f5.MAI); waiting for someone to free some space... (errno: 28 \"No space…"
+title: "MySQL: Disk full (/tmp/#sql-temptable), errno 28 No space left on device"
+seo_title: "MySQL 'Disk full /tmp/#sql-temptable' errno 28: fix"
+description: "MariaDB on cPanel failed with 'Disk full (/tmp/#sql-temptable.MAI) errno 28' when /tmp filled up. Check tmpdir, limit temp table size or give /tmp more space."
 date: "2023-03-18T09:14:33+00:00"
 categories: ["mysql", "cp", "linux"]
+tags: ["MariaDB", "Disk space & inodes"]
 image: "/blog/media/2023/03/image-5.png"
 ---
 

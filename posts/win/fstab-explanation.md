@@ -1,6 +1,6 @@
 ---
-title: "fstab explanation"
-description: "In Access Windows partitions, I suggested inserting this line into /etc/fstab: Notice that there are six sections to the above line, each separated by a…"
+title: "/etc/fstab explained: the six fields"
+description: "What each of the six fields in an /etc/fstab line means, using a line that mounts a Windows FAT32 partition on Linux as the example to explain them."
 date: "2017-12-05T09:27:00+00:00"
 updated: "2022-08-12T10:43:18+00:00"
 categories: ["win"]

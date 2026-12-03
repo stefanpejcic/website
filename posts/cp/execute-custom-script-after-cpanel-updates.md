@@ -1,10 +1,10 @@
 ---
-title: "Execute custom script after cPanel updates"
-description: "Execute custom script after cPanel updates - cPanel update script that is executed every night is /scripts/upcp and according to its code, file named…"
+title: "Run a custom script after every cPanel update"
+description: "cPanel's nightly upcp runs /scripts/postupcp when it finishes. Add your own command to that file, safely and only once, to run it after every cPanel update."
 date: "2023-06-20T09:56:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/06/postcpup.png"
-tags: ["CloudLinux"]
+tags: ["Bash scripting", "CloudLinux"]
 ---
 
 cPanel update script that is executed every night is **/scripts/upcp** and according to its code, file named **/scripts/postupcp** will get executed at the end:

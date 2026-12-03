@@ -1,6 +1,6 @@
 ---
-title: "ŠĆČĐŽ letters in filenames get lost after extracting zip archive on Linux"
-description: "ŠĆČĐŽ letters in filenames get lost alter extracting zip archive on Linux"
+title: "Š, Ć, Č, Đ, Ž lost in file names after unzip on Linux"
+description: "Letters like Š, Ć, Č, Đ and Ž disappear from file names when you extract a zip on Linux. Set the file name encoding with unzip -O UTF-8 to keep them."
 date: "2023-04-08T14:39:59+00:00"
 updated: "2023-04-12T20:06:37+00:00"
 categories: ["linux"]

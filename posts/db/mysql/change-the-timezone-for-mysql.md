@@ -1,6 +1,6 @@
 ---
-title: "Change the Timezone for MySQL"
-description: "Check the current timezone from MySQL: OR To check where the timezone is loaded from use: If it is set to SYSTEM then it is using either timezone defined…"
+title: "Check and change the MySQL time zone"
+description: "Check which time zone MySQL uses, whether it comes from my.cnf or the OS, and change it for the session, globally or permanently with default-time-zone."
 date: "2022-12-24T07:25:23+00:00"
 updated: "2022-12-23T07:38:23+00:00"
 categories: ["mysql"]

@@ -1,6 +1,6 @@
 ---
-title: "explainshell.com – learn about terminal commands"
-description: "explainshell.com, a website that lets us know more about any Linux command. This site contains thousands parsed manpages from sections 1 and 8 found in…"
+title: "explainshell.com: understand any Linux command"
+description: "explainshell.com breaks a Linux command into its parts and explains each option from the man pages. A faster way to learn commands than reading man."
 date: "2021-12-18T23:55:00+00:00"
 updated: "2022-01-01T00:01:55+00:00"
 categories: ["linux"]

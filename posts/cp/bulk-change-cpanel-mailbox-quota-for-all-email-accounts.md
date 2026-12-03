@@ -1,6 +1,6 @@
 ---
-title: "Bulk change cPanel mailbox quota for all email ✉️ accounts"
-description: "in cPanel mailbox quota for all email accounts under a single domain name is stored in a file named quota. To bulk change mailbox quota for all email…"
+title: "Bulk change mailbox quota for all email accounts in cPanel"
+description: "cPanel keeps the quota of every mailbox of a domain in one quota file. Edit it to change the quota for all email accounts at once instead of one by one."
 date: "2021-03-02T19:22:22+00:00"
 updated: "2021-03-06T08:46:12+00:00"
 categories: ["cp"]

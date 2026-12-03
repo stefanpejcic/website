@@ -1,6 +1,6 @@
 ---
-title: "Damn Small 🐧 Linux 🖥️"
-description: "Damn Small Linux (DSL) – a small, business card size computer operating system based on Knoppix. It was designed to run graphical environment and applications…"
+title: "Damn Small Linux: a 50 MB Linux distribution"
+description: "Damn Small Linux is a tiny Knoppix-based distribution that runs a full desktop from a 50 MB live CD on old hardware. Facts, versions and downloads."
 date: "2015-07-12T14:40:00+00:00"
 updated: "2021-03-06T08:06:32+00:00"
 categories: ["linux"]

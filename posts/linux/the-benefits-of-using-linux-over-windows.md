@@ -1,6 +1,6 @@
 ---
-title: "The Benefits of Using Linux over Windows"
-description: "For most of us it’s not a secret that using Windows nowadays gives you a lot of problems ranging from issues of vulnerability, pricing and even hardware…"
+title: "The benefits of using Linux over Windows"
+description: "Why switch from Windows to Linux: fewer security problems, no license cost, good hardware support and the freedom to customize the whole system."
 date: "2020-10-15T12:40:00+00:00"
 updated: "2021-01-03T12:43:06+00:00"
 categories: ["linux"]

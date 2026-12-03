@@ -1,6 +1,6 @@
 ---
-title: "🍃 LeafMailer – Malicious PHP Mailer script"
-description: "A few weeks ago I was approached by a friend of mine, complaining about high load and CPU usage on one of his shared hosting servers (DELL) running CentOS…"
+title: "LeafMailer: the malicious PHP mailer script on hacked sites"
+description: "LeafMailer is a PHP spam mailer uploaded to hacked sites. How I found it behind high load on a cPanel server and what its spam score and RBL tools do."
 date: "2021-02-07T20:23:14+00:00"
 updated: "2021-03-17T18:04:46+00:00"
 categories: ["cp", "linux", "php", "wp"]

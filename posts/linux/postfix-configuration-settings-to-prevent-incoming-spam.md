@@ -1,10 +1,10 @@
 ---
-title: "Postfix Configuration settings to prevent incoming SPAM"
-description: "In this post, I'll share the configuration file I use for Postfix installations and highlight some of the directives I use to combat incoming SPAM. If you want…"
+title: "Postfix settings to block incoming spam"
+description: "The Postfix main.cf settings I use against spam: require HELO, smtpd_recipient_restrictions, reject unknown and non-FQDN senders, with a full example file."
 date: "2022-05-24T12:02:00+00:00"
 updated: "2022-04-15T12:04:19+00:00"
 categories: ["linux"]
-tags: ["Postfix", "Spam"]
+tags: ["Postfix", "Spam", "Email"]
 image: "/blog/media/2022/04/MobaXterm_Personal_20.3_ByCOPcuqOk.png"
 ---
 

@@ -1,9 +1,10 @@
 ---
-title: "MySQL connections work only with localhost and not 127.0.0.1"
-description: "MySQL connections are working only when using localhost and not with 127.0.0.1 because skip_name_resolve is enabled in my.cnf file."
+title: "MySQL connects with localhost but not 127.0.0.1"
+description: "MySQL connections worked with localhost but failed with 127.0.0.1 because skip_name_resolve was enabled. How to check it and turn it off in my.cnf."
 date: "2021-10-28T08:44:00+00:00"
 updated: "2021-10-03T09:07:30+00:00"
 categories: ["mysql", "db"]
+tags: ["Networking"]
 image: "/blog/media/2021/10/my_cnf-868x601-1.png"
 ---
 

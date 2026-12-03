@@ -1,6 +1,6 @@
 ---
 title: "iOS Universal Links not working behind Cloudflare"
-description: "Support universal links are used for iOS developers so that users can tap a link to the website and get seamlessly redirected to their installed app…"
+description: "iOS Universal Links failed because Cloudflare served a challenge page instead of the apple-app-site-association file. Exclude that file from Cloudflare checks."
 date: "2023-03-04T10:54:23+00:00"
 updated: "2023-02-09T11:09:03+00:00"
 categories: ["linux"]

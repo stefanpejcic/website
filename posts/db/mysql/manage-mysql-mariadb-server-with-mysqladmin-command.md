@@ -1,6 +1,6 @@
 ---
-title: "Manage MySQL / MariaDB Server with mysqladmin"
-description: "mysqladmin is a command line tool that allows you to do administrative tasks in MySQL without actually login to the MySQL console."
+title: "Manage MySQL and MariaDB with mysqladmin: command examples"
+description: "mysqladmin examples: check if MySQL is running, create and drop databases, reload grants, see uptime, status and processes, kill queries and change passwords."
 date: "2020-10-06T21:02:19+00:00"
 categories: ["mysql", "linux"]
 tags: ["MariaDB"]

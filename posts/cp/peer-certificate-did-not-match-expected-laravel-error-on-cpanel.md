@@ -1,10 +1,10 @@
 ---
-title: "stream_socket_enable_crypto(): Peer certificate did not match expected Laravel Error on cPanel"
-description: "If you are running WHM / cPanel navigate to WHM and Under Tweak Settings change the “Restrict outgoing SMTP to root, exim, and mailman (FKA SMTP Tweak)” from…"
+title: "Laravel on cPanel: Peer certificate CN did not match expected CN"
+description: "Laravel mail on cPanel fails with 'stream_socket_enable_crypto(): Peer certificate CN did not match expected' because of the SMTP Restrictions tweak in WHM."
 date: "2021-11-03T18:25:00+00:00"
 updated: "2021-10-21T18:33:34+00:00"
 categories: ["cp"]
-tags: ["SSL/TLS"]
+tags: ["SSL/TLS", "SMTP", "PHP"]
 image: "/blog/media/2021/10/image-6.png"
 ---
 
