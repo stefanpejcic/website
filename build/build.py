@@ -23,6 +23,9 @@ from urllib.parse import quote
 
 import markdown
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import og  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / '_site'
 SITE = 'https://pejcic.rs'
@@ -331,6 +334,9 @@ def layout(a, v):
 <meta property="og:title" content="{e(og_title)}" />
 <meta property="og:description" content="{e(a["desc"])}" />
 <meta property="og:image" content="{e(img)}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="{e(og_title)}" />
 {a.get("head", "")}<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="{e(og_title)}" />
 <meta name="twitter:description" content="{e(a["desc"])}" />
@@ -491,10 +497,32 @@ def build_post(it, posts, cat_by, v):
     md_url = rel_url(it['url']) + 'index.md'
     head += f'<link rel="alternate" type="text/markdown" title="Markdown" href="{e(md_url)}" />\n'
     write(out_file(it['url']).with_name('index.md'), md_copy(it))
+    kicker = 'pejcic.rs/blog' + (' · ' + it['cat']['name'] if it['cat'] else '')
+    card_img = og_image(it['url'], it['title'], kicker)
+    art['image'] = [card_img] + ([SITE + it['image']] if it['image'] else [])
     write(out_file(it['url']), layout({
         'title': it['seo'], 'og_title': it['title'], 'desc': it['desc'], 'url': it['url'],
-        'og_type': 'article' if is_post else 'website', 'image': it['image'], 'head': head,
+        'og_type': 'article' if is_post else 'website', 'image': card_img, 'head': head,
         'jsonld': jsonld([art, crumbs_ld(cr), BLOG_LD, PERSON]), 'body': body}, v))
+
+
+AVATAR = ROOT / 'site/assets/stefanpejcic_cropped.jpg'
+
+
+OG_CACHE = ROOT / '.og-cache'  # rendered cards by content hash, kept between builds (gitignored, cached in CI)
+OG_VERSION = hashlib.md5((ROOT / 'build/og.py').read_bytes() + AVATAR.read_bytes()).hexdigest()[:8]
+
+
+def og_image(url, title, kicker):
+    """Render og.png next to the page at `url` (or reuse the cached one) and return its absolute URL."""
+    f = out_file(url).with_name('og.png')
+    key = hashlib.md5(f'{OG_VERSION}|{title}|{kicker}'.encode()).hexdigest()
+    cached = OG_CACHE / f'{key}.png'
+    if not cached.exists():
+        og.render(cached, title, kicker, AVATAR)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(cached, f)
+    return url + 'og.png'
 
 
 def md_copy(it):
@@ -537,6 +565,7 @@ def build_listing(a, lst, v):
                        for i, p in enumerate(part)]}}
         write(out_file(url), layout({
             'title': a['title'] + (f' · Page {n}' if n > 1 else ''), 'desc': a['desc'], 'url': url, 'robots': a.get('robots'),
+            'image': a.get('og'),
             'prev': (a['base'] if n == 2 else f'{a["base"]}page/{n - 1}/') if n > 1 else None,
             'next': f'{a["base"]}page/{n + 1}/' if n < pages else None,
             'jsonld': jsonld([page_ld, crumbs_ld(a['crumbs']), BLOG_LD, PERSON]), 'body': body}, v))
@@ -581,8 +610,9 @@ def main():
     counts = {c['slug']: sum(1 for p in posts if in_cat(p, c)) for c in cats}
     shown = sorted((c for c in cats if counts[c['slug']]), key=lambda c: -counts[c['slug']])
     chips = ''.join(f'<a class="tag" href="{e(rel_url(c["url"]))}">{e(c["name"])} <small>{counts[c["slug"]]}</small></a>' for c in shown[:16])
+    BLOG_OG = og_image(DST + '/', 'Linux, cPanel, OpenPanel & WordPress fixes', 'pejcic.rs/blog')
     build_listing({
-        'base': DST + '/', 'h1': 'Blog', 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
+        'base': DST + '/', 'h1': 'Blog', 'og': BLOG_OG, 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
         'desc': 'Practical fixes for Linux servers, cPanel/WHM, OpenPanel, WordPress, MySQL, Exim and web servers, from a sysadmin with more than a decade in web hosting.',
         'intro': f'<p class="site-description">{e(TAGLINE)}</p>',
         'extra': (f'<div class="search"><input type="search" id="blog-search" placeholder="Search {len(posts)} posts…" aria-label="Search posts" autocomplete="off" /></div>'
@@ -596,6 +626,7 @@ def main():
         desc = trim(plain(desc_html)) if c['description'].strip() else f'{c["name"]} tutorials, fixes and troubleshooting notes from real production servers.'
         cr = [('Home', SITE + '/'), ('Blog', DST + '/')] + [(x['name'], x['url']) for x in cat_ancestors(c, cat_by)] + [(c['name'], c['url'])]
         build_listing({'base': c['url'], 'h1': c['name'], 'title': f'{c["name"]} tutorials and fixes · {NAME}',
+                       'og': og_image(c['url'], f'{c["name"]} tutorials and fixes', 'pejcic.rs/blog · category'),
                        'desc': desc, 'intro': intro, 'crumbs': cr}, lst, v)
 
     tags = {}
@@ -603,7 +634,7 @@ def main():
         for t in p['tags']:
             tags.setdefault(t['slug'], {'name': t['name'], 'url': t['url'], 'posts': []})['posts'].append(p)
     for t in tags.values():
-        build_listing({'base': t['url'], 'h1': '#' + t['name'], 'title': f'Posts tagged {t["name"]} · {NAME}',
+        build_listing({'base': t['url'], 'h1': '#' + t['name'], 'title': f'Posts tagged {t["name"]} · {NAME}', 'og': BLOG_OG,
                        'desc': f'Posts about {t["name"]}: fixes and notes from a sysadmin with more than a decade in web hosting.',
                        'robots': None if len(t['posts']) >= 3 else 'noindex,follow',
                        'crumbs': [('Home', SITE + '/'), ('Blog', DST + '/'), ('#' + t['name'], t['url'])]}, t['posts'], v)
@@ -625,7 +656,7 @@ def main():
 
     # GitHub Pages serves /404.html for every missing path
     write(OUT / '404.html', layout({
-        'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow',
+        'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow', 'image': BLOG_OG,
         'body': ('<section class="not-found"><header class="list-head"><h1>404<span class="text-link_text_hover">.</span></h1>'
                  '<p>That page is not here. Search the blog or go back to the <a href="/blog/">blog home</a>.</p></header>'
                  '<form class="search" action="/blog/" method="get" role="search"><input type="search" name="q" '

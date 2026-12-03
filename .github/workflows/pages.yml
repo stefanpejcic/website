@@ -23,6 +23,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      # Open Graph cards are rendered once per title; keep them between runs
+      - uses: actions/cache@v4
+        with:
+          path: .og-cache
+          key: og-${{ hashFiles('build/og.py', 'build/fonts/**', 'site/assets/stefanpejcic_cropped.jpg') }}-${{ github.sha }}
+          restore-keys: og-${{ hashFiles('build/og.py', 'build/fonts/**', 'site/assets/stefanpejcic_cropped.jpg') }}-
       - run: python3 build/build.py _site
       - uses: actions/upload-pages-artifact@v3
         with:
