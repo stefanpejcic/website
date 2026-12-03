@@ -5,6 +5,7 @@ date: "2021-03-02T19:22:22+00:00"
 updated: "2021-03-06T08:46:12+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["Email"]
 ---
 
 in cPanel mailbox quota for all email accounts under a single domain name is stored in a file named *quota*.

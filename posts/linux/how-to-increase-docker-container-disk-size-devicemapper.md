@@ -4,7 +4,6 @@ description: "Inside the docker container check the available disk space and get
 date: "2023-12-27T10:10:32+00:00"
 updated: "2023-12-29T15:14:22+00:00"
 categories: ["linux", "docker"]
-tags: ["devicemapper", "xfs"]
 image: "/blog/media/2023/12/How-to-increase-docker-container-disk-size-devicemapper.png"
 ---
 

@@ -4,7 +4,6 @@ description: "When developing websites, there are a million and one reasons that
 date: "2014-08-05T19:40:00+00:00"
 updated: "2021-01-18T19:41:49+00:00"
 categories: ["php"]
-tags: ["DOM", "HTML", "PARSE HTML", "PHP"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

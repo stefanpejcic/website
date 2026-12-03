@@ -3,7 +3,7 @@ title: "Turning on POP, telnet, IMAP & others that require xinetd to start"
 description: "This may be a small document but for the newbie, it’s painful trying to do it through a text screen. Here’s how: at the prompt type cd /etc/xinetd.d press…"
 date: "2021-01-27T08:21:27+00:00"
 categories: ["linux"]
-tags: ["imap", "pop", "POP3", "telnet", "xinetd"]
+tags: ["Email"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

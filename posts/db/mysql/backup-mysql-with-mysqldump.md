@@ -5,6 +5,7 @@ date: "2020-10-18T21:20:00+00:00"
 updated: "2020-10-24T10:37:51+00:00"
 categories: ["mysql"]
 image: "/blog/media/2020/10/exporting-data-with-mysqldump-fFlB1140x600.png"
+tags: ["Backups"]
 ---
 
 [mysqldump](https://dev.mysql.com/doc/refman/8.0/en/mysqldump.html) command line tool is without doubt the most well known way to backup a MySQL database or multiple databases. Export options are text files containing multiple SQL statements or CSV files.

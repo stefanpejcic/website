@@ -4,7 +4,7 @@ description: "I’ll share with you my experience in setting up \"a graceful shu
 date: "2020-08-05T09:10:44+00:00"
 updated: "2020-08-06T08:12:22+00:00"
 categories: ["linux"]
-tags: ["linux", "script", "shutdown", "ups"]
+tags: ["SSL/TLS"]
 image: "/blog/media/2020/08/shutdown-linux.png"
 ---
 

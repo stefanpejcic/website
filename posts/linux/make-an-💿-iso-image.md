@@ -4,7 +4,6 @@ description: "To make an ISO from your CD/DVD, place the media in your drive but
 date: "2002-02-13T09:31:00+00:00"
 updated: "2021-01-27T09:34:10+00:00"
 categories: ["linux"]
-tags: ["ISo"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

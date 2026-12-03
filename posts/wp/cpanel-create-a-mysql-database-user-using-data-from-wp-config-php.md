@@ -5,6 +5,7 @@ date: "2023-03-12T13:24:26+00:00"
 updated: "2023-03-09T13:33:28+00:00"
 categories: ["wp", "cp", "linux"]
 image: "/blog/media/2023/03/chrome_sai1VB3Iin.png"
+tags: ["cPanel", "MySQL", "PHP"]
 ---
 
 Here is a small script that I use when migrating WordPress websites from some other panel to cPanel.

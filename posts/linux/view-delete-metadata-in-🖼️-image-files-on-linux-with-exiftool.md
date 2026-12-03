@@ -4,7 +4,6 @@ description: "If you want to share some of your pictures over the internet but y
 date: "2020-07-18T18:50:52+00:00"
 updated: "2020-11-14T13:59:06+00:00"
 categories: ["linux"]
-tags: ["image", "linux", "metadata", "tool"]
 image: "/blog/media/2020/07/ExifTool.jpg"
 ---
 

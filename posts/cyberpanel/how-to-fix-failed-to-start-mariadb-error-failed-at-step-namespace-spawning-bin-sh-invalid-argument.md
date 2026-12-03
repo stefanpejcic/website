@@ -5,6 +5,7 @@ date: "2021-11-30T20:02:42+00:00"
 updated: "2022-01-29T11:21:59+00:00"
 categories: ["cyberpanel", "linux", "mysql"]
 image: "/blog/media/2021/11/chrome_qEwlKegO7Y.png"
+tags: ["MariaDB"]
 ---
 
 Recently on a VPS running Cyberpanel, MariaDB service failed with the error: Failed at step NAMESPACE spawning / bin / sh: Invalid argument

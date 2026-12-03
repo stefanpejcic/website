@@ -4,7 +4,6 @@ description: "For cPanel users to be able to use the traceroute command via term
 date: "2022-11-26T12:28:45+00:00"
 updated: "2022-11-22T12:33:29+00:00"
 categories: ["cp", "linux"]
-tags: ["traceroute", "whm"]
 image: "/blog/media/2022/11/image-19.png"
 ---
 

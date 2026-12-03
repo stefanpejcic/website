@@ -5,6 +5,7 @@ date: "2021-06-15T17:09:00+00:00"
 updated: "2021-06-13T17:21:09+00:00"
 categories: ["cp", "wp"]
 image: "/blog/media/2021/06/redis-log.png"
+tags: ["WordPress", "PHP"]
 ---
 
 While troubleshooting a newish WordPress installation running on LSWS and cPanel I’ve noticed a pretty big error_log file with the following lines:

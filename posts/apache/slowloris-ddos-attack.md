@@ -4,7 +4,7 @@ description: "Slowloris is a denial-of-service attack program that allows an att
 date: "2020-07-03T13:25:05+00:00"
 updated: "2020-08-06T08:10:21+00:00"
 categories: ["apache"]
-tags: ["attack", "ddos", "dos", "exploits", "python", "script", "slowloris", "vulnerabilities"]
+tags: ["DDoS", "Python", "Security"]
 image: "/blog/media/2020/07/slowloris.jpeg"
 ---
 

@@ -5,6 +5,7 @@ date: "2020-03-05T20:40:00+00:00"
 updated: "2021-03-06T10:11:17+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/03/cpanel-modsecurity-1.png"
+tags: ["ModSecurity", "WHM"]
 ---
 
 Login to WHM &gt; ModSecurity™ Vendors and under “OWASP ModSecurity Core Rule Set V3.0” click on the “+ install” link and to add a third-party rule set click on “Add Vendor” button.

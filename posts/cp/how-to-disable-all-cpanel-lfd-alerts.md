@@ -4,7 +4,7 @@ description: "If clients are complaining for dozens of LFD alerts from their VPS
 date: "2021-04-22T19:13:58+00:00"
 updated: "2022-09-09T08:21:14+00:00"
 categories: ["cp"]
-tags: ["ConfigServer Security & Firewall", "cpanel", "CSF", "LFD", "whm"]
+tags: ["CSF Firewall", "WHM", "SSH"]
 image: "/blog/media/2021/04/LF_EMAIL_ALERT-ConfigServer-Security-Firewall-1.png"
 ---
 

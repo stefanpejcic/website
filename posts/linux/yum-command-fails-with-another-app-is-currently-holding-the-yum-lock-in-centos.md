@@ -4,7 +4,7 @@ description: "While issuing any yum command if you are experiencing the followin
 date: "2021-01-16T16:54:35+00:00"
 updated: "2021-03-06T07:48:03+00:00"
 categories: ["linux"]
-tags: ["centos", "kill", "PID", "process", "yum"]
+tags: ["CentOS"]
 image: "/blog/media/2021/01/earth-3866609_1920.jpg"
 ---
 

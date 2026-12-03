@@ -4,7 +4,7 @@ description: "Here is how to add a custom message to every outgoing email in Rou
 date: "2021-03-04T21:33:10+00:00"
 updated: "2021-03-06T08:45:52+00:00"
 categories: ["cp"]
-tags: ["roundcube"]
+tags: ["Roundcube", "Email"]
 image: "/blog/media/2021/02/roundcube-html.png"
 ---
 

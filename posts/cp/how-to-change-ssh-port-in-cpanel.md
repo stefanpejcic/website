@@ -4,7 +4,7 @@ description: "In order to change the SSH port and protocol, you will have to edi
 date: "2009-08-04T06:31:00+00:00"
 updated: "2022-08-12T09:42:32+00:00"
 categories: ["cp"]
-tags: ["port", "SSH"]
+tags: ["Networking", "SSH"]
 image: "/blog/media/2022/08/image-19.png"
 ---
 

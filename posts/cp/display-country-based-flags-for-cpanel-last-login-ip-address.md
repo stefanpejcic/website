@@ -5,6 +5,7 @@ date: "2023-07-08T07:37:06+00:00"
 updated: "2023-06-28T07:37:46+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/06/cpaenl-ip-login-flag.png"
+tags: ["Networking"]
 ---
 
 Here is how to detect user country from the IP address that cPanel displays on the right side of the Tools page, and add a flag representing that country.

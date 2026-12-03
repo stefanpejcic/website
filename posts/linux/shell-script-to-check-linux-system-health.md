@@ -5,6 +5,7 @@ date: "2022-01-29T01:18:00+00:00"
 updated: "2022-01-01T01:28:42+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/linux-health-check-script.png"
+tags: ["Bash scripting", "CentOS", "Debian", "Malware"]
 ---
 
 This script collects system information and status like **hostname**, **kernel version**, **uptime**, **cpu** / **memory** / **disk usage**. Script uses hostname, uptime, who, mpstat, lscpu, ps, top, df, free, bc commands to get system information and cut, grep, awk and sed for text processing. The output of the script is a text file which will be generated in the current directory. A variable is set to provide email address to which script can send report file. Apart from system status, the script will check a predefined threshold for cpu load and filesystem size.

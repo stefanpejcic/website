@@ -4,7 +4,7 @@ description: "Domain Name System Security Extensions (DNSSEC) adds an additional
 date: "2022-10-22T12:09:00+00:00"
 updated: "2022-10-21T12:11:25+00:00"
 categories: ["cp"]
-tags: ["Cloudflare", "DNSSEC"]
+tags: ["Cloudflare"]
 image: "/blog/media/2022/10/image-19.png"
 ---
 

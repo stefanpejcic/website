@@ -5,6 +5,7 @@ date: "2021-06-10T16:53:00+00:00"
 updated: "2021-06-13T17:05:58+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/06/Email-Error-550-Please-turn-on-SMTP-Authentication-.jpg"
+tags: ["Email", "SMTP"]
 ---
 
 After using transfer tool to transfer a single cPanel account from one server to another, transfer tool failed to detect the email routing settings for some of the domains, and the weirdest thing happened: no routing setting was set for the domain names.

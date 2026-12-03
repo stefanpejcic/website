@@ -4,7 +4,7 @@ description: "WordPress DoS attack is possible by exploiting the vulnerability (
 date: "2020-07-02T08:22:13+00:00"
 updated: "2020-08-06T08:10:43+00:00"
 categories: ["wp"]
-tags: ["attack", "ddos", "dos", "python", "script", "vulnerabilities", "wordpress", "wp"]
+tags: ["Security", "DDoS", "Python"]
 image: "/blog/media/2020/07/wordpress-973439_1920.jpg"
 ---
 

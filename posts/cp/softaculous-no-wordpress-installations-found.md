@@ -3,7 +3,7 @@ title: "Softaculous: No WordPress installations found !"
 description: "I recently moved a WordPress website, and after that I attempted using Softaculous to access the admin panel, however the installation doesn’t import: I…"
 date: "2022-08-21T15:28:15+00:00"
 categories: ["cp"]
-tags: ["softaculous"]
+tags: ["Softaculous", "WordPress"]
 image: "/blog/media/2022/08/image-10.png"
 ---
 

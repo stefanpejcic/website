@@ -4,7 +4,7 @@ description: "If you are running WHM / cPanel navigate to WHM and Under Tweak Se
 date: "2021-11-03T18:25:00+00:00"
 updated: "2021-10-21T18:33:34+00:00"
 categories: ["cp"]
-tags: ["laravel", "ssl"]
+tags: ["SSL/TLS"]
 image: "/blog/media/2021/10/image-6.png"
 ---
 

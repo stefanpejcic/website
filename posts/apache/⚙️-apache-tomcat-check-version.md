@@ -5,7 +5,7 @@ description: "Nn this quick article I'll show you how you can check Apache Tomca
 date: "2020-07-10T09:34:09+00:00"
 updated: "2020-08-06T08:09:16+00:00"
 categories: ["apache", "tomcat"]
-tags: ["apache", "check", "script", "server", "tomcat", "version"]
+tags: ["Tomcat"]
 image: "/blog/media/2020/07/Apache-Tomcat-Dashboard.png"
 ---
 

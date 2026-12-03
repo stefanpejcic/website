@@ -3,7 +3,7 @@ title: "IOptimization – Malicious WordPress plugin"
 description: "Okay, it’s not really a WordPress plugin, but rather a malicious script that is trying to pass as one. Upon a regular security scan of one of the websites…"
 date: "2021-01-18T17:41:42+00:00"
 categories: ["wp"]
-tags: ["code", "Exploit", "Malicious", "Malware. WordPress", "vulnerability"]
+tags: ["Malware"]
 image: "/blog/media/2021/01/Malicious-WordPress-plugin-IOptimization.png"
 ---
 

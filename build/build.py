@@ -131,6 +131,62 @@ def fill_alt(body, title):
     return re.sub(r'<img\b[^>]*>', rep, body)
 
 
+def image_size(path):
+    """(width, height) of a PNG, GIF, JPEG or WebP file, without extra libraries."""
+    import struct
+    try:
+        with open(path, 'rb') as fh:
+            head = fh.read(32)
+            if head[:8] == b'\x89PNG\r\n\x1a\n':
+                return struct.unpack('>II', head[16:24])
+            if head[:6] in (b'GIF87a', b'GIF89a'):
+                return struct.unpack('<HH', head[6:10])
+            if head[:4] == b'RIFF' and head[8:12] == b'WEBP':
+                fh.seek(12)
+                chunk = fh.read(30)
+                if chunk[:4] == b'VP8X':
+                    return 1 + int.from_bytes(chunk[12:15], 'little'), 1 + int.from_bytes(chunk[15:18], 'little')
+                if chunk[:4] == b'VP8 ':
+                    w, h = struct.unpack('<HH', chunk[14:18])
+                    return w & 0x3fff, h & 0x3fff
+                if chunk[:4] == b'VP8L':
+                    b = chunk[9:13]
+                    return 1 + (((b[1] & 0x3f) << 8) | b[0]), 1 + (((b[3] & 0xf) << 10) | (b[2] << 2) | ((b[1] & 0xc0) >> 6))
+                return None
+            if head[:2] == b'\xff\xd8':
+                fh.seek(2)
+                while True:
+                    marker = fh.read(2)
+                    if len(marker) < 2 or marker[0] != 0xff:
+                        return None
+                    if marker[1] in (0xc0, 0xc1, 0xc2):
+                        fh.read(3)
+                        h, w = struct.unpack('>HH', fh.read(4))
+                        return w, h
+                    seg = struct.unpack('>H', fh.read(2))[0]
+                    fh.seek(seg - 2, 1)
+    except (OSError, struct.error):
+        return None
+    return None
+
+
+def sized_images(body):
+    """width/height on local images so the page does not jump while they load."""
+    def rep(m):
+        tag = m.group(0)
+        if re.search(r'\bwidth=', tag):
+            return tag
+        src = re.search(r'\bsrc="(/blog/media/[^"]+)"', tag)
+        if not src:
+            return tag
+        from urllib.parse import unquote
+        size = image_size(ROOT / 'media' / unquote(src.group(1)[len('/blog/media/'):]))
+        if not size:
+            return tag
+        return tag.replace('<img', f'<img width="{size[0]}" height="{size[1]}"', 1)
+    return re.sub(r'<img\b[^>]*>', rep, body)
+
+
 def lazy_images(body):
     return re.sub(r'<img\b(?![^>]*\bloading=)', '<img loading="lazy" decoding="async"', body)
 
@@ -205,7 +261,7 @@ def load():
             body = MD.convert(text)
             title = meta['title']
             body, toc = headings(body)
-            body = wrap_tables(lazy_images(fill_alt(body, title)))
+            body = wrap_tables(sized_images(lazy_images(fill_alt(body, title))))
             pub = parse_date(meta['date'])
             upd = parse_date(meta['updated']) if meta.get('updated') else pub
             cslugs = [s for s in meta.get('categories', []) if s in cat_by]
@@ -222,7 +278,7 @@ def load():
                 'body': body, 'toc': toc, 'words': len(txt.split()),
                 'pub': pub, 'upd': upd, 'cats': [cat_by[s] for s in cslugs],
                 'cat': cat_by[cslugs[0]] if cslugs else None, 'tags': tags,
-                'image': meta.get('image', ''),
+                'image': meta.get('image', ''), 'md': text,
             })
     items.sort(key=lambda i: i['pub'], reverse=True)
     return items, cats, cat_by
@@ -425,10 +481,28 @@ def build_post(it, posts, cat_by, v):
                 f'<meta property="article:modified_time" content="{it["upd"].isoformat()}" />\n'
                 f'<meta property="article:author" content="{SITE}/about" />\n'
                 + (f'<meta property="article:section" content="{e(it["cat"]["name"])}" />\n' if it['cat'] else ''))
+    md_url = rel_url(it['url']) + 'index.md'
+    head += f'<link rel="alternate" type="text/markdown" title="Markdown" href="{e(md_url)}" />\n'
+    write(out_file(it['url']).with_name('index.md'), md_copy(it))
     write(out_file(it['url']), layout({
         'title': it['seo'], 'og_title': it['title'], 'desc': it['desc'], 'url': it['url'],
         'og_type': 'article' if is_post else 'website', 'image': it['image'], 'head': head,
         'jsonld': jsonld([art, crumbs_ld(cr), BLOG_LD, PERSON]), 'body': body}, v))
+
+
+def md_copy(it):
+    """Plain Markdown of a post for AI tools and readers: title, source, date, then the text."""
+    lines = [f'# {it["title"]}', '', f'> {it["desc"]}', '',
+             f'- URL: {it["url"]}', f'- Author: {NAME} ({SITE}/about)',
+             f'- Published: {it["pub"].date().isoformat()}']
+    if (it['upd'] - it['pub']).total_seconds() > 86400:
+        lines.append(f'- Updated: {it["upd"].date().isoformat()}')
+    if it['cat']:
+        lines.append(f'- Category: {it["cat"]["name"]}')
+    if it['tags']:
+        lines.append('- Tags: ' + ', '.join(t['name'] for t in it['tags']))
+    body = re.sub(r'\]\((/[^)\s]*)', lambda m: '](' + SITE + m.group(1), it['md'])
+    return '\n'.join(lines) + '\n\n' + body.strip() + '\n'
 
 
 def build_listing(a, lst, v):
@@ -527,6 +601,21 @@ def main():
                        'robots': None if len(t['posts']) >= 3 else 'noindex,follow',
                        'crumbs': [('Home', SITE + '/'), ('Blog', DST + '/'), ('#' + t['name'], t['url'])]}, t['posts'], v)
 
+    # old tag pages (before the tag clean-up) point at the closest tag that exists now
+    redirects = ROOT / 'data/tag-redirects.json'
+    if redirects.exists():
+        for old_slug, target in json.loads(redirects.read_text()).items():
+            if old_slug in tags:
+                continue
+            f = OUT / 'blog' / 'tag' / old_slug / 'index.html'
+            if f.exists():
+                continue
+            to = SITE + target
+            write(f, f'<!doctype html><html lang="en"><head><meta charset="utf-8" /><title>Moved</title>'
+                     f'<link rel="canonical" href="{e(to)}" /><meta name="robots" content="noindex,follow" />'
+                     f'<meta http-equiv="refresh" content="0; url={e(target)}" /></head>'
+                     f'<body><p>Moved to <a href="{e(target)}">{e(to)}</a>.</p></body></html>')
+
     # GitHub Pages serves /404.html for every missing path
     write(OUT / '404.html', layout({
         'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow',
@@ -575,7 +664,8 @@ def main():
     lines = [f'# {NAME} · Sysadmin Blog: full post index\n',
              f'> Every post on {DST}/ with a one-line summary, grouped by topic. Written by {NAME}, sysadmin and co-founder of OpenPanel, '
              'with more than a decade in web hosting, Linux servers and WordPress. Fixes come from real production hosting servers.\n',
-             f'About the author: {SITE}/about · Site overview: {SITE}/llms.txt']
+             f'About the author: {SITE}/about · Site overview: {SITE}/llms.txt · Full text of all posts: {DST}/llms-full.txt',
+             'Every post is also available as Markdown: add index.md to its URL.']
     for name, lst in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
         lines.append(f'\n## {name}\n')
         lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in lst]
@@ -584,6 +674,11 @@ def main():
         lines.append('\n## Cheat sheets and pages\n')
         lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in pg]
     write(OUT / 'blog/llms.txt', '\n'.join(lines) + '\n')
+    full = [f'# {NAME} · Sysadmin Blog: all posts\n',
+            f'> The full text of every post on {DST}/, newest first. Written by {NAME}, sysadmin and co-founder of OpenPanel. '
+            'Each post starts with its URL; link that URL when citing it.\n']
+    full += ['\n---\n\n' + md_copy(p) for p in posts]
+    write(OUT / 'blog/llms-full.txt', '\n'.join(full))
 
     featured = json.loads((ROOT / 'data/featured.json').read_text())
     by_slug = {p['rel'].split('/')[-1]: p for p in items}
@@ -605,7 +700,9 @@ def main():
             '- [LinkedIn](https://www.linkedin.com/in/stefan-pejcic)\n',
             '## Blog\n',
             f'- [Blog home]({DST}/): {len(posts)} posts since {first_year}, newest first',
-            f'- [Full post index]({DST}/llms.txt): every post with a one-line summary, grouped by topic']
+            f'- [Full post index]({DST}/llms.txt): every post with a one-line summary, grouped by topic',
+            f'- [Full text of all posts]({DST}/llms-full.txt): every post in Markdown, newest first (large)',
+            '- Every post is also available as Markdown: add index.md to its URL']
     root += [f'- [{c["name"]}]({c["url"]}): {counts[c["slug"]]} posts' for c in shown[:14]]
     root.append('\n## Most-read guides\n')
     root += [f'- [{md_link(by_slug[s]["title"])}]({by_slug[s]["url"]}): {by_slug[s]["desc"]}' for s in featured if s in by_slug]

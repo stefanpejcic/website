@@ -5,6 +5,7 @@ date: "2021-10-10T18:55:00+00:00"
 updated: "2021-10-07T19:18:34+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/10/unnamed.png"
+tags: ["Email"]
 ---
 
 Error Failed to lookup mailbox status: Mailbox doesn’t exist appears when trying to access the Email Disk Usage section in cPanel. This utility allows you to recover disk space by deleting old messages from your mailbox but one of the cPanel accounts reported the following error message when trying to access it:

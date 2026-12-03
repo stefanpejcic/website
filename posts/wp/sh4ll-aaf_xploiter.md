@@ -5,6 +5,7 @@ date: "2022-05-05T12:34:00+00:00"
 updated: "2022-04-26T13:20:13+00:00"
 categories: ["wp", "cp"]
 image: "/blog/media/2022/04/chrome_Yibr4IgoiI.png"
+tags: ["CloudLinux", "cPanel"]
 ---
 
 ![](/blog/media/2022/04/chrome_Yibr4IgoiI-1024x517.png)

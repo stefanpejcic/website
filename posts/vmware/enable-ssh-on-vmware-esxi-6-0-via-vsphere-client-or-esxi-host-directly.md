@@ -5,7 +5,7 @@ description: "There are two ways to enable SSH access on VMware ESXi host: via v
 date: "2020-07-13T06:11:09+00:00"
 updated: "2020-08-06T08:08:28+00:00"
 categories: ["vmware"]
-tags: ["esxi", "https", "secure", "SSH", "vmware", "vsphere"]
+tags: ["SSH"]
 image: "/blog/media/2020/07/VMware-Esxi-6.0-Enable-SSH.png"
 ---
 

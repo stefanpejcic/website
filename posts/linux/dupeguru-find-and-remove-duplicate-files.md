@@ -4,7 +4,6 @@ description: "DupeGuru is a simple application to locate all the duplicate files
 date: "2022-06-05T23:54:00+00:00"
 updated: "2022-05-09T10:31:54+00:00"
 categories: ["linux"]
-tags: ["dupeguru"]
 image: "/blog/media/2021/12/select-folders.png"
 ---
 

@@ -4,7 +4,7 @@ description: "When you edit files using Vim, it makes .swp files in the same dir
 date: "2020-07-18T07:48:21+00:00"
 updated: "2021-03-06T07:50:45+00:00"
 categories: ["linux", "wp"]
-tags: ["linux", "vim", "vulnerabilities"]
+tags: ["SSL/TLS", "WordPress"]
 image: "/blog/media/2020/07/vim.png"
 ---
 

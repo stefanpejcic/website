@@ -5,6 +5,7 @@ date: "2014-02-13T06:14:00+00:00"
 updated: "2021-03-06T08:09:13+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["phpMyAdmin"]
 ---
 
 You receive the error message “Cannot start session without errors” while accessing phpMyAdmin in cPanel. phpMyAdmin will not work if any of the following settings are incorrect on a cPanel server.

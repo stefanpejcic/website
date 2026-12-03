@@ -4,7 +4,6 @@ description: "In Linux, there are a variety of commands to locate files, each wi
 date: "2022-05-31T12:31:00+00:00"
 updated: "2022-04-26T12:32:08+00:00"
 categories: ["linux"]
-tags: ["command", "find", "locate"]
 image: "/blog/media/2022/04/find-locate-linux.png"
 ---
 

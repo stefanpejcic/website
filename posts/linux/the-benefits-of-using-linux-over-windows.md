@@ -4,7 +4,7 @@ description: "For most of us it’s not a secret that using Windows nowadays giv
 date: "2020-10-15T12:40:00+00:00"
 updated: "2021-01-03T12:43:06+00:00"
 categories: ["linux"]
-tags: ["linux", "windows"]
+tags: ["Windows"]
 image: "/blog/media/2021/01/space-19070_1280.jpg"
 ---
 

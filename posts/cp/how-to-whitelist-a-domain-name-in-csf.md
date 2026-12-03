@@ -3,7 +3,7 @@ title: "How to Whitelist a domain name in CSF"
 description: "csf.dyndns is a file that is specifically used for allowing hostnames in CSF. The domain names have to be FQDN and you can specify the interval in seconds to…"
 date: "2021-04-22T19:53:30+00:00"
 categories: ["cp"]
-tags: ["ConfigServer Security & Firewall", "CPHulk", "CSF", "DynamicDNS", "Firewall", "FQDN", "hostname", "iptables", "Whitelist"]
+tags: ["CSF Firewall"]
 image: "/blog/media/2021/04/before_edits.png"
 ---
 

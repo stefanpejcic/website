@@ -4,6 +4,7 @@ description: "So, the first thing that I did after setting up ubuntu 21.04 is to
 date: "2021-12-22T20:15:24+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/12/6565985.png"
+tags: ["Ubuntu", "Windows", "SSH"]
 ---
 
 I’ve been thinking about switching from Windows 10 to Linux for a while, and I finally did it a few days ago. I had some difficulties switching from Windows because most of the features that Windows have We take for granted and Linux ubuntu 21.04 doesn’t have them by default. I’m used to the following Windows software and features and just need to figure out how to get them on Ubuntu:

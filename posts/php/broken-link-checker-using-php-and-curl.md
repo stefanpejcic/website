@@ -4,7 +4,6 @@ description: "Whether operating a commercial site, a directory, or a personal si
 date: "2014-09-18T19:38:00+00:00"
 updated: "2021-03-06T08:07:14+00:00"
 categories: ["php"]
-tags: ["check", "cURL", "link", "PHP"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

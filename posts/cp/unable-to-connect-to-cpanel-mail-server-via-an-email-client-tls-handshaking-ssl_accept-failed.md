@@ -4,7 +4,7 @@ description: "The message is pretty self-explanatory: the email client is trying
 date: "2020-04-07T18:09:00+00:00"
 updated: "2021-04-07T18:23:27+00:00"
 categories: ["cp"]
-tags: ["cpanel", "dovecot", "error", "Exim", "ssl", "tls"]
+tags: ["SSL/TLS", "Email"]
 image: "/blog/media/2021/04/2019.03.07.exim_.png"
 ---
 

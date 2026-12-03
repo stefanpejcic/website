@@ -5,6 +5,7 @@ date: "2022-03-01T13:58:00+00:00"
 updated: "2022-09-22T13:01:08+00:00"
 categories: ["cp", "linux"]
 image: "/blog/media/2022/01/image-27.png"
+tags: ["Cron jobs"]
 ---
 
 To list all cronjobs for all users on a cPanel server use the following command

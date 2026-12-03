@@ -4,6 +4,7 @@ description: "In this guide I will be adding the PageSpeed Module from the WebAd
 date: "2021-10-02T16:56:37+00:00"
 categories: ["cyberpanel", "lsws"]
 image: "/blog/media/2021/10/mod_pagespeed.png"
+tags: ["LiteSpeed"]
 ---
 
 The [PageSpeed modules](https://developers.google.com/speed/pagespeed/module) are open-source server modules that optimize your site automatically.  To set up mod_pagespeed on Cyberpanel there are two ways: from the webadmin console, or appending it to the OLS main configuration.

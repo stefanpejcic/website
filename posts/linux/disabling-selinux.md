@@ -4,7 +4,6 @@ description: "To disable SELinux for this boot: To permanently disable SELinux e
 date: "2022-09-11T07:45:00+00:00"
 updated: "2022-08-10T09:10:00+00:00"
 categories: ["linux"]
-tags: ["SELinux"]
 image: "/blog/media/2022/08/MobaXterm_Personal_20.3_BpISlMbEyO.png"
 ---
 

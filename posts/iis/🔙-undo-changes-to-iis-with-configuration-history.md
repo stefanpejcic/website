@@ -4,7 +4,6 @@ description: "Did you save some changes in IIS that ended up breaking your websi
 date: "2020-07-14T19:46:39+00:00"
 updated: "2020-08-06T08:06:16+00:00"
 categories: ["iis"]
-tags: ["conf", "IIS", "Microsoft", "windows"]
 image: "/blog/media/2020/07/image-16.png"
 ---
 

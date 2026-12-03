@@ -4,6 +4,7 @@ description: "In DirectAdmin Multi PHP version selector can be enabled either fr
 date: "2021-10-16T14:33:13+00:00"
 categories: ["directadmin"]
 image: "/blog/media/2021/10/djSPDa9F9Z.png"
+tags: ["PHP"]
 ---
 
 In DirectAdmin Multi PHP version selector can be enabled either from the GUI or the terminal:

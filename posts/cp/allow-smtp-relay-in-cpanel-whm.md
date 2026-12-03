@@ -4,7 +4,7 @@ description: "To allow sending emails from another server (to use your server as
 date: "2022-12-31T12:47:56+00:00"
 updated: "2022-12-28T12:49:01+00:00"
 categories: ["cp"]
-tags: ["cpanel", "Exim", "linux", "relay", "SMTP"]
+tags: ["Email", "Exim", "SMTP", "WHM"]
 image: "/blog/media/2022/12/image-9.png"
 ---
 

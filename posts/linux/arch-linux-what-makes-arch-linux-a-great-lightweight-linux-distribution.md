@@ -4,7 +4,6 @@ description: "The choice to use Linux is a complex one. It is not merely enough 
 date: "2016-01-03T12:22:00+00:00"
 updated: "2021-01-03T12:27:16+00:00"
 categories: ["linux"]
-tags: ["arch", "archlinux", "linux"]
 image: "/blog/media/2021/01/arch-linux-wallpaper-4.jpg"
 ---
 

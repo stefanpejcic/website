@@ -4,7 +4,7 @@ description: "If you are using MongoDB for development or you are running MongoD
 date: "2020-12-27T18:40:09+00:00"
 updated: "2021-01-27T09:07:36+00:00"
 categories: ["mongodb"]
-tags: ["remote"]
+tags: ["Firewall", "CentOS", "Ubuntu"]
 image: "/blog/media/2020/12/mongodb.png"
 ---
 

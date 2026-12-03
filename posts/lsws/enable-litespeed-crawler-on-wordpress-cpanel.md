@@ -5,6 +5,7 @@ date: "2021-10-21T18:23:30+00:00"
 updated: "2021-12-29T18:03:24+00:00"
 categories: ["lsws", "cp", "wp"]
 image: "/blog/media/2021/10/crawler-cron.png"
+tags: ["cPanel", "WordPress"]
 ---
 
 To enable LiteSpeed Crawler option server-wide in cPanel, edit the following file

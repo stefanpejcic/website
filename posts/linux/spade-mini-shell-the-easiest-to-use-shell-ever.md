@@ -4,7 +4,7 @@ description: "During a regular anaysis of a WordPress website for a new user Iâ€
 date: "2021-02-11T19:02:05+00:00"
 updated: "2021-03-06T08:50:56+00:00"
 categories: ["linux", "cp"]
-tags: ["spade"]
+tags: ["WordPress"]
 image: "/blog/media/2021/02/SPADE-SHELL.png"
 ---
 

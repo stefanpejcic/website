@@ -4,6 +4,7 @@ description: "To stop MailScanner from blocking files and get rid of the \"attem
 date: "2021-06-30T16:35:32+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/06/hide.png"
+tags: ["cPanel"]
 ---
 
 By default MailScanner does not allow double extensions in attachment file names, e.g. **presentation.exe.pdf** and I don’t want to point fingers but Microsoft Exchange has a vulnerability where files with long names that have multiple dots in the name can be executed as the first extension, for example if the file is **presentation.exe.pdf** – when run it will be treated as an executable even if it’s most likely a PDF file.

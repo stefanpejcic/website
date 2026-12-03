@@ -4,7 +4,7 @@ description: "The default port that MongoDB runs on is 27017 and to change it we
 date: "2020-09-24T21:16:00+00:00"
 updated: "2021-03-06T07:50:15+00:00"
 categories: ["mongodb"]
-tags: ["database", "mongodb", "mysqladmin"]
+tags: ["Networking", "CentOS", "Windows", "Ubuntu"]
 image: "/blog/media/2020/10/maxresdefault.jpg"
 ---
 

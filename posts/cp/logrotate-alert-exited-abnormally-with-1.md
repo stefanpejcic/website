@@ -5,6 +5,7 @@ date: "2022-05-27T08:49:00+00:00"
 updated: "2022-04-18T08:52:42+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/image-105.png"
+tags: ["WHM"]
 ---
 
 On a VPS server running cPanel, I just ran into a disk consumption problem. One of the users’ error log files grew to nearly 800GB in less than 4 hours. As a result, the home partition became completely full, causing issues for all other cPanel accounts.

@@ -5,6 +5,7 @@ date: "2023-02-09T20:23:36+00:00"
 updated: "2023-02-07T20:24:10+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2023/02/image-5.png"
+tags: ["Disk space & inodes"]
 ---
 
 On CyberPanel the disk quota for the package was reached and then increased from 10000M to 20000M

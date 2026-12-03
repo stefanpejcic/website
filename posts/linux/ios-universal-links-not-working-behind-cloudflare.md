@@ -4,7 +4,7 @@ description: "Support universal links are used for iOS developers so that users 
 date: "2023-03-04T10:54:23+00:00"
 updated: "2023-02-09T11:09:03+00:00"
 categories: ["linux"]
-tags: ["Cloudflare", "iOS"]
+tags: ["Cloudflare"]
 image: "/blog/media/2023/02/image-8.png"
 ---
 

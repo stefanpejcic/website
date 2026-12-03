@@ -5,6 +5,7 @@ date: "2019-03-24T06:11:00+00:00"
 updated: "2021-03-06T07:59:41+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["MySQL"]
 ---
 
 You may see the mysql database size as zero in cPanel &gt;&gt; ‘Mysql Databases’ option, though the databases contains tables and data. In order to include the size of the databases while displaying disk usage in cPanel/WHM, perform either of the following steps:

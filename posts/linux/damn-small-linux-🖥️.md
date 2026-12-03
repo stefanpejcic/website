@@ -4,7 +4,6 @@ description: "Damn Small Linux (DSL) – a small, business card size computer op
 date: "2015-07-12T14:40:00+00:00"
 updated: "2021-03-06T08:06:32+00:00"
 categories: ["linux"]
-tags: ["damn", "linux", "os", "server", "small"]
 image: "/blog/media/2020/07/Damn-Small-Linux-4_1.png"
 ---
 

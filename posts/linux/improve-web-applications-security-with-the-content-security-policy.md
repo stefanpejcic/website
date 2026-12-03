@@ -4,6 +4,7 @@ description: "Content Security Policy (CSP) is a security layer that can help yo
 date: "2021-05-02T14:32:40+00:00"
 categories: ["linux", "win"]
 image: "/blog/media/2021/05/csp-error.png"
+tags: ["Security", "Cloudflare"]
 ---
 
 [Content Security Policy (CSP)](https://en.wikipedia.org/wiki/Content_Security_Policy)  is a security layer that can help you detect and mitigate [Cross Site Scripting (XSS)](https://wpxss.com) and data injection attacks. If your web application displays and stores custom HTML/CSS from user input, then you most certainly need a good filtering method that will remove any Inline JS (`<script>` tags, `onclick` from**`<a>`** links, etc).

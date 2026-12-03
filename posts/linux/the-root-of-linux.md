@@ -5,6 +5,7 @@ date: "2007-02-14T19:05:00+00:00"
 updated: "2022-08-12T10:01:09+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["SSL/TLS", "Ubuntu", "CentOS", "Debian", "FTP & SFTP"]
 ---
 
 **Linux**        Linux is a collective name for a class of Unix computer operating systems. The name of the kernel of the Linux operating system is also “Linux”. The Linux operating system is also the most famous example of the development of free software and open source. Strictly speaking, the word Linux itself only means the Linux kernel, but in fact, people are used to using Linux to describe the entire operating system based on the Linux kernel and using various tools and databases from the GNU project. Linux gets its name from Linus Torvalds, a computer hobbyist.

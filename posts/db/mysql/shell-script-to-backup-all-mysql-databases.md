@@ -5,6 +5,7 @@ date: "2022-01-14T15:37:00+00:00"
 updated: "2022-01-02T16:06:43+00:00"
 categories: ["mysql", "linux"]
 image: "/blog/media/2022/01/mysql-backup-script.png"
+tags: ["Backups", "Bash scripting", "Malware"]
 ---
 
 Here is a simple bash script that I use to backup all mysql databases from the server:

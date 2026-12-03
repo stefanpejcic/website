@@ -5,6 +5,7 @@ date: "2021-01-31T10:41:00+00:00"
 updated: "2021-01-27T20:41:54+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["Apache", "Logs", "Networking", "Cron jobs"]
 ---
 
 There are hundreds of Linux applications on the market, each with their own configuration files and help pages. This variety makes Linux vibrant, but it also makes Linux system administration daunting. Fortunately, in most cases, Linux applications use the Syslog utility to export all their errors and status messages to files located in the /var/log directory.

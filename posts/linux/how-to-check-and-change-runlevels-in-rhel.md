@@ -5,6 +5,7 @@ date: "2022-02-18T09:14:00+00:00"
 updated: "2022-02-22T12:49:38+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/Wallpaper-Linux-Red-Hat-Ubuntu-2910x1637-wallup-.jpg"
+tags: ["CentOS"]
 ---
 
 A **runlevel** is one of the modes that a Unix-based OS will run on. Each runlevel has a certain number of services stopped or started, giving the user control over the behavior of the machine.

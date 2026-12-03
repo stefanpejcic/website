@@ -4,7 +4,7 @@ description: "To check mongodb version use the mongod command with --version opt
 date: "2020-09-08T17:51:00+00:00"
 updated: "2021-03-06T07:50:00+00:00"
 categories: ["mongodb"]
-tags: ["check", "db", "version"]
+tags: ["Windows"]
 image: "/blog/media/2020/10/mongodb-version.png"
 ---
 

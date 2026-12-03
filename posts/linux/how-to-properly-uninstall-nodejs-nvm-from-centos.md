@@ -4,7 +4,7 @@ description: "How to Properly Uninstall NodeJS & NVM from CentOS"
 date: "2023-05-26T14:53:15+00:00"
 updated: "2023-04-21T14:54:56+00:00"
 categories: ["linux"]
-tags: ["node", "nodejs"]
+tags: ["Node.js", "CentOS"]
 image: "/blog/media/2023/04/firefox_ebKNbQhG6D.png"
 ---
 

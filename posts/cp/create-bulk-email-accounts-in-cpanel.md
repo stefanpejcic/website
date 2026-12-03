@@ -4,6 +4,7 @@ description: "Here is how to bulk create email accounts in cPanel under a single
 date: "2021-04-04T18:52:56+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["Email"]
 ---
 
 Lately I’ve been dealing a lot with email accounts in cPanel: [Bulk change cPanel mailbox quota for all email ✉️ accounts](/blog/cp/bulk-change-cpanel-mailbox-quota-for-all-email-accounts/) and [Bulk delete ✉️ email forwarders in cPanel](/blog/cp/bulk-delete-email-forwarders-in-cpanel/).

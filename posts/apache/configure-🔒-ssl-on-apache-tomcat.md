@@ -4,7 +4,7 @@ description: "To set SSL on Tomcat, we need a digital certificate that can be cr
 date: "2020-07-14T17:31:24+00:00"
 updated: "2020-08-06T08:07:08+00:00"
 categories: ["apache"]
-tags: ["apache", "certificate", "free", "https", "letsencrypt", "linux", "ssl", "tomcat"]
+tags: ["SSL/TLS", "Tomcat"]
 image: "/blog/media/2020/07/what-is-ssl.jpg"
 ---
 

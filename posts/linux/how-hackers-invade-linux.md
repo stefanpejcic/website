@@ -5,6 +5,7 @@ date: "2014-02-14T19:17:00+00:00"
 updated: "2021-03-06T08:09:04+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["CentOS"]
 ---
 
 Today is Valentine’s Day, and I wish all lovers to be married, and I wish everyone a happy Valentine’s Day! But pay attention to safety at all times. Now let me talk about how to see how hackers have invaded Linux:

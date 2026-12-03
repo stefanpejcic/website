@@ -5,6 +5,7 @@ date: "2022-01-06T16:15:00+00:00"
 updated: "2022-01-02T16:26:14+00:00"
 categories: ["mysql", "linux"]
 image: "/blog/media/2022/01/remove-script.png"
+tags: ["Bash scripting", "Malware"]
 ---
 
 Here is a small script that does two things:

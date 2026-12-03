@@ -4,7 +4,6 @@ description: "InnoDB by default stores all data in one large file, typically ref
 date: "2015-06-24T19:27:00+00:00"
 updated: "2021-03-06T08:06:54+00:00"
 categories: ["mysql", "db"]
-tags: ["db", "INNODB"]
 image: "/blog/media/2021/01/mysql_wallpaper_by_milesandryprower_d9o6y9z-fullview.jpg"
 ---
 

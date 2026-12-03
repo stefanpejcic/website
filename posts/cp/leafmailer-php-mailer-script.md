@@ -4,7 +4,7 @@ description: "A few weeks ago I was approached by a friend of mine, complaining 
 date: "2021-02-07T20:23:14+00:00"
 updated: "2021-03-17T18:04:46+00:00"
 categories: ["cp", "linux", "php", "wp"]
-tags: ["decode", "Exploit", "mailer", "malware", "script", "shell", "wordpress", "WSO"]
+tags: ["PHP", "Spam", "Email", "Malware"]
 image: "/blog/media/2021/02/leaf.png"
 ---
 

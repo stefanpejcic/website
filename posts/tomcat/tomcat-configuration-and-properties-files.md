@@ -4,7 +4,6 @@ description: "The following are the configuration files that are located in the 
 date: "2020-07-15T19:17:55+00:00"
 updated: "2020-08-06T08:05:45+00:00"
 categories: ["tomcat"]
-tags: ["apache", "code", "conf", "file", "linux", "tomcat"]
 image: "/blog/media/2020/07/image-23.png"
 ---
 

@@ -4,7 +4,6 @@ description: "Recently I was dealing with migration of Open Journal Systems (OJS
 date: "2021-10-18T19:31:00+00:00"
 updated: "2021-10-22T06:56:54+00:00"
 categories: ["php"]
-tags: ["ojs"]
 image: "/blog/media/2021/10/xy3zFZd.png"
 ---
 

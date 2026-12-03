@@ -5,6 +5,7 @@ date: "2022-06-26T10:53:22+00:00"
 updated: "2022-10-04T10:40:59+00:00"
 categories: ["virtualizor"]
 image: "/blog/media/2022/06/vps-log-error.png"
+tags: ["Backups", "Logs"]
 ---
 
 Virtualizor saves backups for each VPS in two files:

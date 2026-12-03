@@ -5,6 +5,7 @@ date: "2021-02-20T06:20:29+00:00"
 updated: "2021-03-06T08:48:51+00:00"
 categories: ["cp", "linux"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["Email", "DNS", "CentOS"]
 ---
 
 The two most frequently used storage methods for email server side are **mbox** and **maildir**.

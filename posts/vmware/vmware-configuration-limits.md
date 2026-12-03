@@ -4,7 +4,7 @@ description: "Here is a list of VMware vSphere Configuration limits for the late
 date: "2020-07-13T07:14:30+00:00"
 updated: "2020-08-09T19:29:51+00:00"
 categories: ["vmware"]
-tags: ["conf", "limit", "virtual machine", "vm", "vmware"]
+tags: ["Networking"]
 image: "/blog/media/2020/07/Vmware-Training.png"
 ---
 

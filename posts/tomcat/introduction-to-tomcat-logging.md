@@ -4,7 +4,7 @@ description: "Upon starting Apache Tomcat will create several log files in the t
 date: "2020-07-15T19:12:19+00:00"
 updated: "2020-08-06T08:05:59+00:00"
 categories: ["tomcat"]
-tags: ["apache", "linux", "log", "tomcat"]
+tags: ["Logs", "Apache"]
 image: "/blog/media/2020/07/image-20.png"
 ---
 

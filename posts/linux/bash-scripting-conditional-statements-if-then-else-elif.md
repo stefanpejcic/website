@@ -5,6 +5,7 @@ date: "2022-12-14T11:16:30+00:00"
 updated: "2022-06-14T11:18:50+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/chrome_n4SE3pYocj.png"
+tags: ["Bash scripting"]
 ---
 
 In this tutorial, we will be discussing some of the conditional statements (aka structured commands).

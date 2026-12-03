@@ -4,7 +4,7 @@ description: "To install Node.js on CentOS perform (as root): It will output eac
 date: "2020-06-03T18:54:00+00:00"
 updated: "2021-01-28T18:57:58+00:00"
 categories: ["linux"]
-tags: ["centos", "nodejs"]
+tags: ["CentOS", "Node.js"]
 image: "/blog/media/2020/11/nodejs.jpeg"
 ---
 

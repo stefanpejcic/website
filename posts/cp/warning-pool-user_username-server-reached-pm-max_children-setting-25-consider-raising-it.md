@@ -4,6 +4,7 @@ description: "On cPanel server customer reported issues accessing webmail: and c
 date: "2026-09-14T15:10:22+00:00"
 categories: ["cp"]
 image: "/blog/media/2026/09/Screen-Shot-2020-06-23-at-09.57.51.png"
+tags: ["PHP-FPM"]
 ---
 
 On cPanel server customer reported issues accessing webmail:

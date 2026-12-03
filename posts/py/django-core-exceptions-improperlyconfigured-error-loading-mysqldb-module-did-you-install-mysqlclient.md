@@ -4,6 +4,7 @@ description: "[ ✔SOLVED] django.core.exceptions.ImproperlyConfigured: Error lo
 date: "2023-07-03T08:11:06+00:00"
 categories: ["py"]
 image: "/blog/media/2023/07/gcc-cpaenl-error.png"
+tags: ["WHM"]
 ---
 
 After installing django on shared cPanel the following error is recorded in passenger log:

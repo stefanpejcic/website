@@ -4,7 +4,7 @@ description: "Here is how to install Redis daemon on cPanel/WHM server and add t
 date: "2023-02-21T13:21:36+00:00"
 updated: "2023-07-05T09:37:13+00:00"
 categories: ["cp"]
-tags: ["PHP", "redis"]
+tags: ["PHP"]
 image: "/blog/media/2023/02/image-2.png"
 ---
 

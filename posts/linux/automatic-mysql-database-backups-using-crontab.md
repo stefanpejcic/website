@@ -3,7 +3,7 @@ title: "Automatic MySQL Database Backups Using CRONTAB"
 description: "Here is how to set up a cronjob that automatically backs up a MySQL database to a file every hour. Okay, so first we need to create a new script that will…"
 date: "2021-01-06T22:48:11+00:00"
 categories: ["linux"]
-tags: ["cron", "cronjob", "crontab"]
+tags: ["Cron jobs", "Backups", "MySQL"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

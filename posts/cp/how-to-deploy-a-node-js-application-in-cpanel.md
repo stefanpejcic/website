@@ -3,7 +3,7 @@ title: "How to deploy a 📦 Node.js application in cPanel ?"
 description: "Node.js is an open-source back-end runtime environment that executes JavaScript code outside a web browser. Follow these simple steps to deploy your…"
 date: "2020-11-13T18:23:18+00:00"
 categories: ["cp"]
-tags: ["aplication", "app", "backend", "cpaenl", "install", "javascript", "js", "nodejs", "whm"]
+tags: ["Node.js"]
 image: "/blog/media/2020/11/nodejs.jpeg"
 ---
 

@@ -4,6 +4,7 @@ description: "Step 1. Navigate to zerossl website and create a free account: Sta
 date: "2021-12-07T11:03:42+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/12/ShareX_DuY824Xbvg.png"
+tags: ["SSL/TLS", "WHM"]
 ---
 
 **Step 1.** Navigate to [zerossl website](https://zerossl.com/) and create a free account:

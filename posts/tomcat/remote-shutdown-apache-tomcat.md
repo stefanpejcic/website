@@ -4,7 +4,7 @@ description: "In this article, I’m going to talk about the usage of Apache Tom
 date: "2020-07-17T11:20:04+00:00"
 updated: "2020-08-06T08:04:34+00:00"
 categories: ["tomcat"]
-tags: ["apache", "linux", "shutdown", "tomcat"]
+tags: ["Apache", "Networking"]
 image: "/blog/media/2020/07/image-27.png"
 ---
 

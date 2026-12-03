@@ -4,7 +4,7 @@ description: "Here is how to enable remote access to MongoDB: open port on the f
 date: "2021-05-20T18:58:41+00:00"
 updated: "2021-06-10T18:22:56+00:00"
 categories: ["mongodb"]
-tags: ["connection"]
+tags: ["Firewall", "Networking", "cPanel"]
 image: "/blog/media/2021/05/compass.png"
 ---
 

@@ -4,7 +4,6 @@ description: "Back in 2020, I published the Better Editor WordPress plugin which
 date: "2020-06-29T21:08:00+00:00"
 updated: "2021-03-06T07:51:26+00:00"
 categories: ["wp"]
-tags: ["gutenberg"]
 image: "/blog/media/2021/01/editor.png"
 ---
 

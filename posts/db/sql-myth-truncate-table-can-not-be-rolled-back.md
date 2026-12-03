@@ -4,7 +4,6 @@ description: "I heard this one again last week, and I’m not sure why it’s st
 date: "2015-11-13T14:27:00+00:00"
 updated: "2021-02-13T14:37:02+00:00"
 categories: ["db"]
-tags: ["Microsoft", "myth", "table", "truncate"]
 image: "/blog/media/2021/01/mysql_wallpaper_by_milesandryprower_d9o6y9z-fullview.jpg"
 ---
 

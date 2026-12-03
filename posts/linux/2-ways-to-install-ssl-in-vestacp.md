@@ -4,7 +4,7 @@ description: "Installing an SSL via Vesta Control Panel Installing a free Let’
 date: "2022-12-27T09:24:45+00:00"
 updated: "2022-12-23T07:33:58+00:00"
 categories: ["linux"]
-tags: ["letsencrypt", "ssl", "vestacp"]
+tags: ["SSL/TLS"]
 image: "/blog/media/2022/11/image-8.png"
 ---
 

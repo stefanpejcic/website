@@ -3,7 +3,7 @@ title: "🖨️ Types of Printers"
 description: "Printers are some of the most common peripheral hardware devices in use in homes and offices. A printer can be used to make printed copies of documents…"
 date: "2021-01-03T13:05:23+00:00"
 categories: ["hardware"]
-tags: ["printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

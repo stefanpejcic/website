@@ -5,6 +5,7 @@ date: "2022-05-19T15:28:00+00:00"
 updated: "2022-04-29T15:53:30+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/chrome_Etcm9oDiSv.png"
+tags: ["Email"]
 ---
 
 Moving email accounts along with all emails from one cPanel to another can be done in two ways:

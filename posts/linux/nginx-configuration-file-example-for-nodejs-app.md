@@ -4,7 +4,7 @@ description: "Nginx Configuration file example for NodeJS App:"
 date: "2022-12-10T16:42:54+00:00"
 updated: "2022-12-02T16:48:05+00:00"
 categories: ["linux", "nginx"]
-tags: ["NGINX", "nodejs"]
+tags: ["Nginx", "Node.js"]
 image: "/blog/media/2022/12/nginx-nodejs-configuration.png"
 ---
 

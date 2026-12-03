@@ -5,6 +5,7 @@ date: "2022-02-26T10:21:00+00:00"
 updated: "2022-01-26T10:23:39+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/image-21.png"
+tags: ["Proxmox"]
 ---
 
 To block incoming emails in [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmox-mail-gateway) that contain attachments with a specific extension, for example, .cab I recommend blocking both the extension (MIME type) and the filename (files that end with .cab).

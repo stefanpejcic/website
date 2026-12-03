@@ -3,7 +3,6 @@ title: "Detect if a website is using WordPress and which theme it’s using"
 description: "Okay, first let’s find out if a website is using WordPress CMS, here is how: Detect WordPress by checking the page code Check the source code of the…"
 date: "2021-01-29T11:09:21+00:00"
 categories: ["wp"]
-tags: ["detect", "theme", "wordpress", "wp"]
 image: "/blog/media/2020/09/wordpress-background-web-design-scaled.jpg"
 ---
 

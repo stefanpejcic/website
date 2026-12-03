@@ -4,7 +4,7 @@ description: "https:// on a website is a must these days as it secures the data 
 date: "2020-07-13T12:50:57+00:00"
 updated: "2020-08-13T11:13:32+00:00"
 categories: ["iis", "win"]
-tags: ["certificate", "free", "https", "IIS", "letsencrypt", "ssl", "windows"]
+tags: ["SSL/TLS", "Let's Encrypt", "Windows"]
 image: "/blog/media/2020/07/iis-85.png"
 ---
 

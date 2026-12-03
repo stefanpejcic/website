@@ -5,6 +5,7 @@ date: "2020-01-01T13:00:00+00:00"
 updated: "2022-01-01T13:35:55+00:00"
 categories: ["php"]
 image: "/blog/media/2022/01/forgot-pass.png"
+tags: ["MySQL"]
 ---
 
 Most interactive websites nowadays would require a user to log in into the website’s system in order to provide a customized experience for the user. Once the user has logged in, the website will be able to provide a presentation that is tailored to the user’s preferences.

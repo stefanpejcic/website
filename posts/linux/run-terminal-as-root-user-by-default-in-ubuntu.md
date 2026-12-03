@@ -4,6 +4,7 @@ description: "Edit the sudoers file with: visudo is a command created with the s
 date: "2021-12-20T21:59:31+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/12/default-root-terminal-ubuntu.png"
+tags: ["Ubuntu"]
 ---
 
 Edit the sudoers file with:

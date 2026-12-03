@@ -4,6 +4,7 @@ description: "To check if Brotli is enabled on the server for the current PHP ve
 date: "2023-04-16T21:09:15+00:00"
 categories: ["php", "cp", "linux", "wp"]
 image: "/blog/media/2023/04/image.png"
+tags: [".htaccess"]
 ---
 
 To check if Brotli is enabled on the server for the current PHP version:

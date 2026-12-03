@@ -5,6 +5,7 @@ date: "2011-09-23T09:18:00+00:00"
 updated: "2021-02-14T09:20:33+00:00"
 categories: ["vmware"]
 image: "/blog/media/2020/08/import-vmware-1.jpg"
+tags: ["Windows"]
 ---
 
 If you are deploying VMware View 4.5 in an Active Directory 2008 environment (including 2008 R2 Forest and Domain functional levels), you may encounter an error when deploying Windows XP virtual desktops via View Composer. The errors usually say something like “View Composer agent initialization state error (18): Failed to join the domain (waited 880 seconds).”

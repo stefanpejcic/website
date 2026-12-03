@@ -5,6 +5,7 @@ date: "2022-03-04T12:34:00+00:00"
 updated: "2022-01-29T12:40:16+00:00"
 categories: ["linux", "postgresql"]
 image: "/blog/media/2022/01/postgre-db-backup-script.png"
+tags: ["Backups"]
 ---
 
 To export a postgres database We use the pg_dump command:

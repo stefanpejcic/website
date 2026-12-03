@@ -3,7 +3,7 @@ title: "Restrict domains in ✉️ Zimbra Mail server"
 description: "Here is how to restrict users to send emails to certain domains in the Zimbra mail server."
 date: "2021-01-03T10:34:03+00:00"
 categories: ["linux"]
-tags: ["email", "restrict", "zimbra"]
+tags: ["Zimbra"]
 image: "/blog/media/2021/01/email-3249062_1280.png"
 ---
 

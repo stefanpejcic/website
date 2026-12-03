@@ -5,6 +5,7 @@ date: "2021-01-01T12:15:00+00:00"
 updated: "2021-01-27T20:42:01+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["Networking", "DNS", "FTP & SFTP"]
 ---
 
 Installing the Linux operating system is only the first step toward creating a fully functional departmental server or Web site. Almost all computers are now networked in some way to other devices therefore a basic understanding of networking and issues related to the topic will be essential to feeling comfortable with Linux servers.

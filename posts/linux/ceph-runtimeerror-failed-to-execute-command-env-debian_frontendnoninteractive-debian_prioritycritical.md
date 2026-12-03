@@ -5,6 +5,7 @@ date: "2022-03-09T16:57:00+00:00"
 updated: "2022-02-24T16:59:40+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/02/notepad_3vMumvKVvq.png"
+tags: ["Ubuntu"]
 ---
 
 Encountered an error when deploying ceph cluster with the command:

@@ -4,7 +4,7 @@ description: "To redirect HTTP to HTTPS, switch to zimbra user: then run: thatâ€
 date: "2018-03-06T15:24:00+00:00"
 updated: "2021-03-06T15:30:11+00:00"
 categories: ["linux"]
-tags: ["zimbra"]
+tags: ["Zimbra", "SSL/TLS"]
 ---
 
 To redirect HTTP to HTTPS, switch to zimbra user:

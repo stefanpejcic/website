@@ -4,7 +4,6 @@ description: "Migrated cPanel account from one hosting provider to another using
 date: "2022-05-05T10:39:55+00:00"
 updated: "2022-05-17T15:05:13+00:00"
 categories: ["cp"]
-tags: ["WHMCS"]
 image: "/blog/media/2022/05/image-12.png"
 ---
 

@@ -4,7 +4,7 @@ description: "406 Not Acceptable Nginx error means that a ModSecurity rule was t
 date: "2022-12-07T14:24:45+00:00"
 updated: "2022-12-02T16:57:53+00:00"
 categories: ["cp", "nginx"]
-tags: ["cpanel", "error", "NGINX"]
+tags: ["Nginx", "ModSecurity", "WHM"]
 image: "/blog/media/2022/11/image-35.png"
 ---
 

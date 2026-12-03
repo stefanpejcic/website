@@ -4,7 +4,7 @@ description: "The SSH login error This account is currently not available indica
 date: "2023-02-27T09:22:31+00:00"
 updated: "2023-02-21T09:23:13+00:00"
 categories: ["cwp-2"]
-tags: ["cwp"]
+tags: ["SSH"]
 image: "/blog/media/2023/02/image-16.png"
 ---
 

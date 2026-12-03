@@ -5,6 +5,7 @@ date: "2020-12-06T19:33:30+00:00"
 updated: "2021-01-28T19:37:35+00:00"
 categories: ["cyberpanel", "mysql"]
 image: "/blog/media/2020/12/settings.png"
+tags: ["MySQL"]
 ---
 
 To change MySQL root password in CyberPanel we need to update it’s configuration.

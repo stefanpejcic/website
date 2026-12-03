@@ -5,6 +5,7 @@ date: "2022-10-06T15:05:11+00:00"
 updated: "2022-11-09T16:59:44+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/10/chrome_gmcEIvCj0H.png"
+tags: ["WHM", "Apache", "BIND", "Exim", "MySQL"]
 ---
 
 **NOTE:** for updated answers please visit <https://cpanelplugins.com/exams/>

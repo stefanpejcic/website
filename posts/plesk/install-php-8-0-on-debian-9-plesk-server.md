@@ -5,6 +5,7 @@ date: "2020-12-14T17:32:00+00:00"
 updated: "2021-03-14T17:38:14+00:00"
 categories: ["plesk"]
 image: "/blog/media/2021/03/wordpress-php8-rilis-home.jpg"
+tags: ["PHP", "Debian"]
 ---
 
 To install PHP 8 on Debian 9 Plesk Server, add sury.org repository

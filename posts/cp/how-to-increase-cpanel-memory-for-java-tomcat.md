@@ -4,7 +4,7 @@ description: "In order to increase the memory limit for Java, perform the follow
 date: "2011-07-15T06:21:00+00:00"
 updated: "2022-08-12T10:09:19+00:00"
 categories: ["cp"]
-tags: ["cpanel", "how to", "java", "memory", "tomcat"]
+tags: ["Tomcat"]
 image: "/blog/media/2011/07/MobaXterm_Personal_20.3_aPh2Hk9t0L.png"
 ---
 

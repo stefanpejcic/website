@@ -5,6 +5,7 @@ date: "2022-01-16T00:56:00+00:00"
 updated: "2022-01-01T00:56:58+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/404-broken-link-check-bash.png"
+tags: ["Bash scripting"]
 ---
 
 I needed to check a website , because some links doesn’t exist and when you open some web pages  you get a “404”.

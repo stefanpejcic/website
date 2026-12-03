@@ -5,6 +5,7 @@ date: "2008-07-19T15:03:00+00:00"
 updated: "2021-02-13T15:05:44+00:00"
 categories: ["db"]
 image: "/blog/media/2021/02/Windows-Server-2008-Robot-Ad-Wallpapers1920x1200-2-Apps-Directories.png"
+tags: ["Logs"]
 ---
 
 A common issue for users of SQL Server databases is disk space and the size of the physical log file and database. While I’m not going to attempt to make a “one size fits all” statement on database maintenance plans, I thought it would be helpful to provide a few suggestions that will help you trim the size of your files when you are in a pinch.

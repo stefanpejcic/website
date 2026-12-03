@@ -5,6 +5,7 @@ date: "2022-09-14T09:33:00+00:00"
 updated: "2022-08-10T09:33:20+00:00"
 categories: ["linux", "virtualbox", "virtualizor"]
 image: "/blog/media/2022/08/MobaXterm_Personal_20.3_L2R6UCkkiZ.png"
+tags: ["Backups"]
 ---
 
 Here is how to backup a VPS “from the inside”

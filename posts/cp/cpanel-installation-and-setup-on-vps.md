@@ -5,6 +5,7 @@ date: "2020-04-16T10:52:00+00:00"
 updated: "2022-11-28T11:05:26+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/image-25.png"
+tags: ["SSH", "Email", "Apache", "CSF Firewall", "FTP & SFTP"]
 ---
 
 In this guide, I will install cPanel and then perform some basic steps that I recommend for every new cPanel installation.

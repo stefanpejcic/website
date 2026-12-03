@@ -5,6 +5,7 @@ date: "2022-07-20T11:24:00+00:00"
 updated: "2022-07-30T16:23:17+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/07/chrome_N0XcJxovNQ.png"
+tags: ["Email"]
 ---
 
 When you have 30+ email filters set in cpanel, and you want to know exactly which one was triggered here is how to test:

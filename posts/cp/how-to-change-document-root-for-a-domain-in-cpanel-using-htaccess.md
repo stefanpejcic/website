@@ -5,6 +5,7 @@ date: "2020-12-16T17:40:00+00:00"
 updated: "2021-05-11T17:43:47+00:00"
 categories: ["cp"]
 image: "/blog/media/2020/10/htaccess2.png"
+tags: [".htaccess"]
 ---
 
 Here is how to change document root for a domain in cPanel using .htaccess file:

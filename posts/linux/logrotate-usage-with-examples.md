@@ -5,6 +5,7 @@ date: "2022-04-17T11:13:00+00:00"
 updated: "2022-04-29T11:09:49+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/03/image-18.png"
+tags: ["Apache", "Nginx", "MySQL"]
 ---
 
 For logrotate we create a configuration file inside /etc/logrotate.d/ directory and check if there is a logrotate file in /etc/cron.hourly/ – if not copy it from cron.daily

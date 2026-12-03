@@ -4,7 +4,6 @@ description: "On some shared hosting accounts, cURL, fopen or file_get_contents 
 date: "2014-01-30T19:48:00+00:00"
 updated: "2021-01-18T19:51:28+00:00"
 categories: ["php"]
-tags: ["cURL", "PHP"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

@@ -4,7 +4,6 @@ description: "AppCmd.exe is the single command-line tool for managing IIS 7+. It
 date: "2020-07-18T14:40:24+00:00"
 updated: "2020-08-09T16:13:24+00:00"
 categories: ["iis", "win"]
-tags: ["appcmd", "cli", "cmd", "command line", "IIS", "windows"]
 image: "/blog/media/2020/07/Untitled-1.png"
 ---
 

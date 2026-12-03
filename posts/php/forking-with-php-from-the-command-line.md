@@ -4,7 +4,6 @@ description: "Forking new processes is an extremely handy function in programmin
 date: "2014-01-18T19:31:00+00:00"
 updated: "2021-03-06T08:09:51+00:00"
 categories: ["php"]
-tags: ["FORKING", "PCNTL_FORK"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

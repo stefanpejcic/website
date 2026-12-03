@@ -4,7 +4,7 @@ description: "cPanel/WHM do not provide an option to include the ‘crond’ ser
 date: "2014-02-23T06:16:00+00:00"
 updated: "2022-08-12T10:44:34+00:00"
 categories: ["cp"]
-tags: ["cron", "crond"]
+tags: ["Cron jobs"]
 image: "/blog/media/2022/08/image-24.png"
 ---
 

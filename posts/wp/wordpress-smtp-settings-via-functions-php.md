@@ -3,7 +3,7 @@ title: "WordPress SMTP settings via functions.php"
 description: "Like many other PHP scripts, WordPress also uses PHPmailer to send transactional emails. If no email is set for sending emails, WordPress will use the…"
 date: "2023-02-02T08:19:40+00:00"
 categories: ["wp"]
-tags: ["cpanel", "PHP", "wordpress"]
+tags: ["Email", "PHP", "SMTP"]
 image: "/blog/media/2023/02/chrome_q93DfQYoyT.png"
 ---
 

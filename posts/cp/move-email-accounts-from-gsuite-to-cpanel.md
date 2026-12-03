@@ -5,6 +5,7 @@ date: "2022-05-04T14:42:31+00:00"
 updated: "2022-08-15T10:47:05+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/05/chrome_F0kxLpiDVa.png"
+tags: ["Email"]
 ---
 
 In this guide I will be using IMAPSync tool to move emails from G-Suite to cPanel.

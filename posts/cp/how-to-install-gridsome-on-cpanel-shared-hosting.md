@@ -4,7 +4,7 @@ description: "Gridsome is a Vue.js static site generaqtor that requires yarn, no
 date: "2021-01-25T10:50:46+00:00"
 updated: "2022-06-20T13:41:36+00:00"
 categories: ["cp"]
-tags: ["cp", "cpanel", "gridsome", "node", "node.js"]
+tags: ["Node.js"]
 image: "/blog/media/2022/06/chrome_2DFRuxe6qV.png"
 ---
 

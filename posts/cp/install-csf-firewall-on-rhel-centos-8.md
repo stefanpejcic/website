@@ -5,6 +5,7 @@ date: "2019-01-28T18:44:00+00:00"
 updated: "2021-03-06T08:01:47+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/installation.png"
+tags: ["Firewall", "CentOS", "CSF Firewall"]
 ---
 
 [ConfigServer](https://configserver.com/cp/csf.html) ([CSF](https://configserver.com/cp/csf.html)) is advanced open-source firewall for Linux and here is how to install it on CENTOS 8

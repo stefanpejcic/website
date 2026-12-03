@@ -3,7 +3,7 @@ title: "Delete Git Branches"
 description: "Below are some steps to clean branches from the git repository to remove the clutter. Delete a Local branch To delete the local branch in Git using the…"
 date: "2021-01-18T18:41:25+00:00"
 categories: ["linux"]
-tags: ["git"]
+tags: ["Git"]
 image: "/blog/media/2021/01/git.png"
 ---
 

@@ -5,6 +5,7 @@ date: "2021-02-27T20:11:10+00:00"
 updated: "2021-03-06T08:47:44+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/02/epel-install-centos-1024x388-1.png"
+tags: ["Python", "CentOS"]
 ---
 
 PIP is part of Extra Packages for Enterprise Linux (EPEL), so we first need to install EPEL:

@@ -4,7 +4,7 @@ description: "By default, WHM gives you the option of using Spamhaus and/or Spam
 date: "2015-09-19T06:27:00+00:00"
 updated: "2022-08-12T10:28:17+00:00"
 categories: ["cp"]
-tags: ["RBL"]
+tags: ["Spam"]
 image: "/blog/media/2022/08/image-26.png"
 ---
 

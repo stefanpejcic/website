@@ -4,6 +4,7 @@ description: "When you can’t log in to PHPMyAdmin from within cPanel it’s ma
 date: "2022-05-21T11:06:00+00:00"
 categories: ["cp", "mysql"]
 image: "/blog/media/2022/04/error-phpmyadmin-cpanl.png"
+tags: ["phpMyAdmin", "MySQL"]
 ---
 
 When you can’t log in to PHPMyAdmin from within cPanel it’s mainly one of two reasons:

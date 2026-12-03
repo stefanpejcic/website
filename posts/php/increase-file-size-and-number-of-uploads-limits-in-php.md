@@ -5,6 +5,7 @@ date: "2022-04-23T11:12:00+00:00"
 updated: "2022-04-12T11:16:35+00:00"
 categories: ["php", "cp", "linux"]
 image: "/blog/media/2022/04/image-75.png"
+tags: [".htaccess", "cPanel"]
 ---
 
 Here I will cover two approaches to increase file size and number of uploads limits in PHP:

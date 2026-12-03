@@ -5,6 +5,7 @@ date: "2021-06-25T17:09:16+00:00"
 updated: "2021-12-21T15:48:56+00:00"
 categories: ["cyberpanel", "lsws"]
 image: "/blog/media/2021/06/chrome_F6ioaqpj2g.png"
+tags: ["SSL/TLS", "Let's Encrypt", "LiteSpeed"]
 ---
 
 Recently, CyberPanel users are having [issues automatically renewing LetsEncrypt SSL](https://forums.cyberpanel.net/discussion/5526/), and instead self signed certificated are generated. Basically the problem happens with newly added domains, that will use ZeroSSL in place of LetsEncrypt by default. This change comes from ACME, not CP and was [resolved in this push](https://github.com/usmannasir/cyberpanel/commit/c598d7ae0c65cfb1ddd013c40a7ab37da7f2e832). Older domains will still continue to renew their certificates through LetsEncrypt.

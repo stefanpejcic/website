@@ -3,7 +3,7 @@ title: "node[175421]: pthread_create: Resource temporarily unavailable"
 description: "To resolve the problem, simply terminate all node processes for the user and start the application from the cPanel > NodeJS Application Manager."
 date: "2023-08-28T10:15:50+00:00"
 categories: ["cp"]
-tags: ["cloudlinux", "error", "node"]
+tags: ["Node.js"]
 image: "/blog/media/2023/08/2023-08-28_12-15.png"
 ---
 

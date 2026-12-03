@@ -3,7 +3,7 @@ title: "🖨️ Label Printing"
 description: "There are a number of different options for printing labels for identification purposes, addressing envelopes, placing barcodes on products, and for other…"
 date: "2021-01-03T13:10:41+00:00"
 categories: ["hardware"]
-tags: ["Label Printing", "printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

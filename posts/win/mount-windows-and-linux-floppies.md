@@ -4,7 +4,6 @@ description: "To alternate between mounting a Linux-formatted (ext2) floppy disk
 date: "2016-10-27T09:24:00+00:00"
 updated: "2021-01-27T09:26:27+00:00"
 categories: ["win", "kali", "linux"]
-tags: ["floppy", "mount"]
 image: "/blog/media/2021/01/windows-10-2018-insider-wallpaper.jpg"
 ---
 

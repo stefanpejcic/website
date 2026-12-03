@@ -4,7 +4,7 @@ description: "The recommended solution is for the end-user to update its email c
 date: "2022-06-08T09:28:00+00:00"
 updated: "2022-05-09T09:29:53+00:00"
 categories: ["cp"]
-tags: ["Exim"]
+tags: ["SSL/TLS"]
 image: "/blog/media/2022/05/image-20.png"
 ---
 

@@ -5,6 +5,7 @@ date: "2014-09-13T06:18:00+00:00"
 updated: "2022-08-12T10:20:36+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["Email", "Exim"]
 ---
 
 Howto check number of emails in the mail queue:

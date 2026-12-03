@@ -3,7 +3,6 @@ title: "Make the Statistics section clickable in the cPanel Jupiter theme"
 description: "Jupiter is the name of the new default cPanel theme, and one of the annoying things on this new theme is that the Statistics section on the right has no…"
 date: "2023-03-03T02:36:52+00:00"
 categories: ["cp"]
-tags: ["cpanel"]
 image: "/blog/media/2023/03/image-1.png"
 ---
 

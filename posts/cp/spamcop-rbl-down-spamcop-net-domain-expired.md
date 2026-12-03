@@ -4,6 +4,7 @@ description: "SpamCop’s domain name expired and all IP addresses that are chec
 date: "2021-01-31T16:24:09+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/spamcop-website.png"
+tags: ["Spam"]
 ---
 
 SpamCop’s domain name expired and all IP addresses that are checked against bl.spamcop.net now return ‘listed’.

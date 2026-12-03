@@ -4,7 +4,7 @@ description: "Use AbuseIPDB API to block bad IP's on ConfigServer Firewall"
 date: "2023-03-01T21:15:50+00:00"
 updated: "2023-02-11T21:18:26+00:00"
 categories: ["linux", "cp"]
-tags: ["CSF"]
+tags: ["Firewall", "CSF Firewall", "Networking"]
 image: "/blog/media/2023/02/chrome_DZMflbXKid.png"
 ---
 

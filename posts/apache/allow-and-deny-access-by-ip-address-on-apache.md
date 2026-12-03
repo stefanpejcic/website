@@ -5,7 +5,7 @@ description: "On Apache you can restrict access by IP address in either the virt
 date: "2020-04-21T20:40:00+00:00"
 updated: "2021-03-06T07:52:05+00:00"
 categories: ["apache"]
-tags: ["htaccess", "IP", "IP address"]
+tags: ["Networking", ".htaccess"]
 image: "/blog/media/2020/10/htaccess2.png"
 ---
 

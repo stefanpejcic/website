@@ -5,6 +5,7 @@ date: "2023-03-16T13:45:44+00:00"
 updated: "2023-02-24T09:33:17+00:00"
 categories: ["wp", "linux", "mysql"]
 image: "/blog/media/2023/02/chrome_fv2MgTNCAE.png"
+tags: ["Backups", "SSH"]
 ---
 
 This one-liner will backup your WordPress files and database into a directory name with today’s date.

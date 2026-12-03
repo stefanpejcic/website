@@ -4,7 +4,7 @@ description: "Cron is a time-based job scheduler in Unix-like computer operating
 date: "2020-08-01T16:58:00+00:00"
 updated: "2021-03-06T07:50:29+00:00"
 categories: ["linux"]
-tags: ["10 min", "cron", "cronjob", "schedule"]
+tags: ["Cron jobs"]
 image: "/blog/media/2020/10/LKvaH.png"
 ---
 

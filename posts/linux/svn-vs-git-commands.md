@@ -5,6 +5,7 @@ date: "2019-05-11T19:34:00+00:00"
 updated: "2021-05-11T19:45:11+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/01/git.png"
+tags: ["Git"]
 ---
 
 Back in 2017 when I built [my very first WordPress plugin](https://profiles.wordpress.org/stefanpejcic/#content-plugins) I had trouble uploading it to WordPress.org because I’ve never used SVN before. As a [Git](/blog/cheatsheets/git-cheatsheet/) guy I’ve never worked with SVN before and at the time I was searching all over the web for some Git to SVN command reference.

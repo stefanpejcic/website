@@ -4,6 +4,7 @@ description: "Execute custom script after cPanel updates - cPanel update script 
 date: "2023-06-20T09:56:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/06/postcpup.png"
+tags: ["CloudLinux"]
 ---
 
 cPanel update script that is executed every night is **/scripts/upcp** and according to its code, file named **/scripts/postupcp** will get executed at the end:

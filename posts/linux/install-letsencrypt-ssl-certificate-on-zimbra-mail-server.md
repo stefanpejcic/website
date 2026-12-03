@@ -4,7 +4,7 @@ description: "Recently I was tasked to install a free SSL certificate from LetsE
 date: "2020-07-19T09:32:26+00:00"
 updated: "2020-11-14T13:56:31+00:00"
 categories: ["linux"]
-tags: ["certificate", "free", "https", "letsencrypt", "mail", "ssl", "zimbra"]
+tags: ["SSL/TLS", "Zimbra", "Git", "Let's Encrypt", "Nginx"]
 image: "/blog/media/2020/07/certificate.png"
 ---
 

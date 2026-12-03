@@ -5,6 +5,7 @@ date: "2023-03-10T12:56:10+00:00"
 updated: "2023-02-10T13:05:18+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/02/chrome_ZcOS804mSl.png"
+tags: ["Email", "Spam", "SSH"]
 ---
 
 Here is a one-liner command that will allow you to generate a new random password for an email account. Simply change the email address and hit enter.

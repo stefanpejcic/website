@@ -4,7 +4,7 @@ description: "To disable multiple identities in Roundcube you need to edit the f
 date: "2020-04-04T21:24:00+00:00"
 updated: "2021-03-06T07:52:32+00:00"
 categories: ["cp"]
-tags: ["roundcube"]
+tags: ["Roundcube"]
 image: "/blog/media/2021/02/roundcube-html.png"
 ---
 

@@ -5,6 +5,7 @@ date: "2021-02-13T14:53:11+00:00"
 updated: "2021-03-06T08:50:09+00:00"
 categories: ["db", "ms-sql"]
 image: "/blog/media/2021/02/sql-injection.jpg"
+tags: ["Logs"]
 ---
 
 There’s a lot of stuff out there about SQL injection attacks but there’s not much that will help you figure out how to stop these attacks from occurring.

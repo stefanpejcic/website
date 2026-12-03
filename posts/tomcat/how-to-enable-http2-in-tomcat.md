@@ -5,6 +5,7 @@ date: "2021-11-12T16:30:00+00:00"
 updated: "2022-01-02T16:43:49+00:00"
 categories: ["tomcat"]
 image: "/blog/media/2022/01/tomcat.png"
+tags: ["Apache"]
 ---
 
 HTTP/2 connectors use non-blocking I/O, only utilizing a container thread from the thread pool when there is data to read and write.

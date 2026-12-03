@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
     <link rel="stylesheet" href="/assets/index.css" />
-    <link rel="stylesheet" href="/assets/refresh.css?v=20261203b" />
+    <link rel="stylesheet" href="/assets/refresh.css?v=872537f1" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="msapplication-TileColor" content="#da532c" />
@@ -53,7 +53,7 @@
       </nav>
 
       <!-- Main Content -->
-      <main class="max-w-screen-lg mt-16 mb-20 px-8 mx-auto pb-24 sm:mt-28 sm:px-16 slg:px-24 lg:mt-48 lg:mt-58">
+      <main class="max-w-screen-lg mt-16 mb-20 px-8 mx-auto pb-24 sm:mt-28 sm:px-16 slg:px-24 lg:mt-48 lg:mt-58" :class="{ 'home-main': isActive('/') }">
         <!-- Home Section -->
         <section x-cloak x-show="isActive('/')" x-transition class="flex flex-col gap-16 mb-16">
           <div class="grid grid-cols-1 slg:grid-cols-2 gap-7 sm:gap-6">
@@ -119,6 +119,9 @@
             <p class="text-sm md:text-base leading-relaxed slg:text-lg lg:leading-loose">
               Along the way I've worked with companies large and small, including projects for Michelin
               and Raiffeisen Bank.
+            </p>
+            <p class="text-sm md:text-base leading-relaxed slg:text-lg lg:leading-loose">
+              Away from the keyboard I'm a father, and that is the job I'm proudest of.
             </p>
             <p class="text-sm md:text-base leading-relaxed slg:text-lg lg:leading-loose">
               If you want to work together, have an idea or simply want to say hello, then

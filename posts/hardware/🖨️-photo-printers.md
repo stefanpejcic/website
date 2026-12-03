@@ -3,7 +3,7 @@ title: "🖨️ Photo Printers"
 description: "The photo printers that are available for home use have become much more effective and much less expensive in recent years. This, together with the…"
 date: "2021-01-03T13:08:04+00:00"
 categories: ["hardware"]
-tags: ["photo", "printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

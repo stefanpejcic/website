@@ -4,6 +4,7 @@ description: "After upgrading to Cyberpanel 2.1 some issues started appearing su
 date: "2021-11-24T09:15:46+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2021/11/ShareX_94aY86Xn1k.png"
+tags: ["Disk space & inodes"]
 ---
 
 After upgrading to Cyberpanel 2.1 some issues started appearing such as the [self-signed SSL’s](/blog/cyberpanel/cyberpanel-self-signed-certificate-issue/), disk usage not showing up on the manage website page, or even the *manage website* page loading infinitely.

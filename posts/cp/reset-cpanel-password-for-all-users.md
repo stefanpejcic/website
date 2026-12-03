@@ -3,7 +3,6 @@ title: "Reset cPanel password for All users"
 description: "Script to change every cPanel password on the server and stores the credentials in a new file."
 date: "2021-01-28T18:33:09+00:00"
 categories: ["cp"]
-tags: ["bash", "password", "reset", "script"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

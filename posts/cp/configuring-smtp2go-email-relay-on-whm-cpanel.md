@@ -5,6 +5,7 @@ date: "2022-10-26T09:59:00+00:00"
 updated: "2022-10-24T10:01:40+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/10/email-smtp2go-cpanel-test.png"
+tags: ["Email", "WHM", "Exim"]
 ---
 
 In this guide, I will set up an email relay on WHM/cPanel to smtp2go.com

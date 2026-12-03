@@ -5,6 +5,7 @@ date: "2019-03-13T19:50:00+00:00"
 updated: "2021-03-13T19:56:53+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/03/phpmyadmin-limit.png"
+tags: ["phpMyAdmin"]
 ---
 
 To increase PHPMyAdmin upload limit in cPanel edit the following file:

@@ -5,6 +5,7 @@ date: "2021-10-24T19:23:00+00:00"
 updated: "2021-10-07T19:41:19+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/10/chrome_SjQJaLXwzh.png"
+tags: ["DNS"]
 ---
 
 Recently encountered a weird issue with cPanel DNS Zone Editor that wasn’t mentioned anywhere on cPanel official documentation nor their forums, so I decided to write a quick guide for anyone else that might experience this issue in the future.

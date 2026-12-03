@@ -4,6 +4,7 @@ description: "Step 1. Add the dedicated IP address to the user’s subdomain fil
 date: "2023-05-01T12:18:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2023/05/image.png"
+tags: ["Networking", "WHM"]
 ---
 
 **Step 1.** Add the dedicated IP address to the user’s subdomain file.

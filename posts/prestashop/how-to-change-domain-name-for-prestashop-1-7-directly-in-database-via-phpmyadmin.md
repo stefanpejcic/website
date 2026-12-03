@@ -4,7 +4,7 @@ description: "While migrating Prestashop 1.7 to another hosting or domain name t
 date: "2021-07-06T17:54:29+00:00"
 updated: "2021-10-27T19:32:26+00:00"
 categories: ["prestashop", "cp"]
-tags: ["Prestashop"]
+tags: ["phpMyAdmin"]
 image: "/blog/media/2021/07/chrome_ZD4UT8kF7w.png"
 ---
 

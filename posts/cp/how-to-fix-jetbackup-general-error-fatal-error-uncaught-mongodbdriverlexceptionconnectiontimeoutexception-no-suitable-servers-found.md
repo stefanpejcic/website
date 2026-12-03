@@ -4,7 +4,7 @@ description: "Jetbackup General Error - Fatal error: Uncaught MongoDB\\DriverlEx
 date: "2021-09-04T08:21:37+00:00"
 updated: "2023-03-10T09:21:43+00:00"
 categories: ["cp"]
-tags: ["jetbackup", "jetmongod"]
+tags: ["JetBackup"]
 image: "/blog/media/2021/09/jetbackup-error.png"
 ---
 

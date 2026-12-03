@@ -5,6 +5,7 @@ date: "2021-02-17T05:54:00+00:00"
 updated: "2021-03-06T08:49:40+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["FTP & SFTP"]
 ---
 
 If you receive the following error message in the /var/log/messages file while restarting the pure-ftpd service, the problem is in the ftp configuration file at /etc/pure-ftpd.conf

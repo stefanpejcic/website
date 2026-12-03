@@ -4,7 +4,7 @@ description: "A few months ago I was approached by blank from blank on Fiverr re
 date: "2019-08-23T06:10:00+00:00"
 updated: "2021-03-06T07:58:40+00:00"
 categories: ["wp"]
-tags: ["security", "wordpress", "wp"]
+tags: ["Security", "Backups", "DDoS", "SSL/TLS", "Cloudflare"]
 image: "/blog/media/2020/08/wp.png"
 ---
 

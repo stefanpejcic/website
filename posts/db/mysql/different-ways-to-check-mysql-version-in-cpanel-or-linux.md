@@ -4,6 +4,7 @@ description: "Here are different ways to check the version of the MySQL server i
 date: "2021-06-26T09:30:49+00:00"
 categories: ["mysql", "cp", "linux"]
 image: "/blog/media/2021/06/notepad_23Z4fPgsFR.png"
+tags: ["cPanel", "phpMyAdmin"]
 ---
 
 By far MySQL is the most popular Relational database management system and knowing which MySQL version you are running can be important in some situations.

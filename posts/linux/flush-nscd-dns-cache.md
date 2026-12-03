@@ -4,7 +4,7 @@ description: "name service cache daemon (nscd) cache is persistent by default on
 date: "2022-05-18T12:30:00+00:00"
 updated: "2022-04-12T12:35:25+00:00"
 categories: ["linux"]
-tags: ["nscd"]
+tags: ["DNS"]
 image: "/blog/media/2022/04/image-82.png"
 ---
 

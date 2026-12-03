@@ -4,6 +4,7 @@ description: "In Roundcube Webmail on cPanel, single email could not be opened a
 date: "2021-12-01T22:45:00+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/12/image.png"
+tags: ["Roundcube"]
 ---
 
 In Roundcube Webmail on cPanel, single email could not be opened and the following error message was displayed: **INTERNAL ERROR Could not load message from server.**

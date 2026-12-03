@@ -5,6 +5,7 @@ date: "2022-04-07T09:19:00+00:00"
 updated: "2022-04-08T09:32:12+00:00"
 categories: ["cwp"]
 image: "/blog/media/2022/04/chrome_CbDAYeao73.png"
+tags: ["Nginx"]
 ---
 
 A strange problem with the CentOS Web panel was caused by 100% disk usage. The user gets redirected to the login page despite the fact that the login was successful.

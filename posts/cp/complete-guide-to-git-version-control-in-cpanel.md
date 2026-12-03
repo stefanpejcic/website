@@ -5,6 +5,7 @@ date: "2022-05-12T14:09:00+00:00"
 updated: "2022-04-08T12:16:04+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/cpanel-git-tutorial.png"
+tags: ["Git"]
 ---
 
 On cPanel Git can be used in two ways:

@@ -4,7 +4,7 @@ description: "URL shortener’s have proliferated in the past few years, mainly 
 date: "2015-10-13T19:20:00+00:00"
 updated: "2021-01-18T19:24:03+00:00"
 categories: ["php"]
-tags: ["MURMURHASH", "URL SHORTENER"]
+tags: ["MySQL"]
 image: "/blog/media/2021/01/php___mysql_wallpaper_by_milesandryprower_d9o6yat-fullview.jpg"
 ---
 

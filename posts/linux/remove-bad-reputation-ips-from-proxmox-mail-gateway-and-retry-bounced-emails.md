@@ -4,7 +4,7 @@ description: "Proxmox Mail Gateway is an open-source email security solution tha
 date: "2023-06-08T09:59:27+00:00"
 updated: "2026-07-05T19:06:23+00:00"
 categories: ["linux"]
-tags: ["Proxmox"]
+tags: ["Email", "Proxmox", "Postfix"]
 image: "/blog/media/2023/05/email-delivery-problem.png"
 ---
 

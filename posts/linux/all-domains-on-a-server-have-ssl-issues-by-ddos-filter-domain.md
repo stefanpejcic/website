@@ -3,7 +3,7 @@ title: "All domains on a server have SSL issues by DDoS-Filter.domain"
 description: "SSL's issued by DDoS-Filter.domain is an indicator of DDoS protection triggered by a large number of connections to the server/data center."
 date: "2022-12-10T09:27:41+00:00"
 categories: ["linux", "cp"]
-tags: ["ddos", "ssl"]
+tags: ["DDoS", "SSL/TLS"]
 image: "/blog/media/2022/12/image-1.png"
 ---
 

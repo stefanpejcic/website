@@ -5,6 +5,7 @@ date: "2021-03-07T10:19:14+00:00"
 updated: "2021-03-10T21:32:34+00:00"
 categories: ["wp"]
 image: "/blog/media/2021/03/wp-config-debug.png"
+tags: ["FTP & SFTP", "phpMyAdmin", "SSL/TLS", "cPanel"]
 ---
 
 WordPress troubleshooting 101:  add the following to wp-config.php to enable displaying errors.

@@ -4,7 +4,7 @@ description: "Error: Class 'IntlDateFormatter' not found in vendor/magento/frame
 date: "2022-10-03T11:05:00+00:00"
 updated: "2022-09-14T11:08:25+00:00"
 categories: ["linux"]
-tags: ["magento"]
+tags: ["PHP"]
 image: "/blog/media/2022/09/notepad_FnGhw25TH7.png"
 ---
 

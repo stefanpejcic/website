@@ -5,6 +5,7 @@ date: "2022-05-07T14:20:00+00:00"
 updated: "2022-04-05T14:22:20+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/04/dns-zone-error-cpanel.png"
+tags: ["DNS"]
 ---
 
 When adding a new DNS records in **cPanel &gt; Zone Editor** there is an error:

@@ -4,7 +4,7 @@ description: "WSO (web shell by oRb) is a simple and easy to use tool for any wo
 date: "2021-02-06T20:50:19+00:00"
 updated: "2021-03-06T08:51:42+00:00"
 categories: ["linux", "cp", "wp"]
-tags: [".htaccess", "base64", "centos", "cpanel", "decode", "encode", "explot", "linux", "malware", "virus", "wordpress", "WSO"]
+tags: [".htaccess", "Malware"]
 image: "/blog/media/2021/02/shell.png"
 ---
 

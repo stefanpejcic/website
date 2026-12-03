@@ -4,7 +4,6 @@ description: "If you have zombie processes it means those zombies have not been 
 date: "2021-01-18T18:32:05+00:00"
 updated: "2021-04-01T19:00:35+00:00"
 categories: ["linux"]
-tags: ["centos", "linux", "PID", "process"]
 image: "/blog/media/2021/01/c8-hue-6.png"
 ---
 

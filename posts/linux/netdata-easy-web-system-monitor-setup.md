@@ -4,6 +4,7 @@ description: "Netdata is a free and open source application developed to offer u
 date: "2022-01-12T00:33:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/netdata-local.png"
+tags: ["Ubuntu"]
 ---
 
 In many infrastructures it is possible that we need to control the performance of a computer or server.

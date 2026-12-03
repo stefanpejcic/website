@@ -4,7 +4,6 @@ description: "To generate a sendmail configuration file you must edit the file /
 date: "2021-02-19T08:50:00+00:00"
 updated: "2021-01-27T08:54:41+00:00"
 categories: ["linux"]
-tags: ["linux", "sendmail", "SMTP"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

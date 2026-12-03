@@ -4,7 +4,7 @@ description: "In this guide, I will be installing Magento 2.4.5 on a cPanel serv
 date: "2022-11-14T12:24:00+00:00"
 updated: "2022-11-16T14:28:02+00:00"
 categories: ["linux"]
-tags: ["magento"]
+tags: ["CentOS"]
 image: "/blog/media/2022/11/image-1.png"
 ---
 

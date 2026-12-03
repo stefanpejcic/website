@@ -4,7 +4,7 @@ description: "This document only applies to the Director Requirements Download l
 date: "2021-01-30T08:38:00+00:00"
 updated: "2021-03-06T07:47:21+00:00"
 categories: ["linux"]
-tags: ["centos", "iptables", "linux", "menuconfig", "ubuntu"]
+tags: ["CentOS"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

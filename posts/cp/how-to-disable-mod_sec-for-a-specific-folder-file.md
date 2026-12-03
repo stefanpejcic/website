@@ -5,6 +5,7 @@ date: "2021-03-06T10:14:29+00:00"
 updated: "2021-06-10T17:57:15+00:00"
 categories: ["cp", "apache", "linux"]
 image: "/blog/media/2021/03/modsecurity-disable-url.png"
+tags: ["WordPress", "ModSecurity"]
 ---
 
 On a WordPress website that is protected with ModSecurity, when admin edits pages using Elementor or Gutenber in wp-admin dashboard, ModSecurity may falsely detect it as XSS attack.

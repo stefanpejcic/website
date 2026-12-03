@@ -4,7 +4,7 @@ description: "By default on Linux servers SSH runs on 22 port. We can change the
 date: "2020-01-03T13:37:00+00:00"
 updated: "2021-03-06T07:58:28+00:00"
 categories: ["linux"]
-tags: ["change", "SSH"]
+tags: ["Networking", "SSH"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

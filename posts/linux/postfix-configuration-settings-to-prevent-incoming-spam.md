@@ -4,7 +4,7 @@ description: "In this post, I'll share the configuration file I use for Postfix 
 date: "2022-05-24T12:02:00+00:00"
 updated: "2022-04-15T12:04:19+00:00"
 categories: ["linux"]
-tags: ["Postfix"]
+tags: ["Postfix", "Spam"]
 image: "/blog/media/2022/04/MobaXterm_Personal_20.3_ByCOPcuqOk.png"
 ---
 

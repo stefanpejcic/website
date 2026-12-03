@@ -4,7 +4,6 @@ description: "XML Sitemaps are a useful method for search engines to quickly pic
 date: "2014-08-08T19:41:00+00:00"
 updated: "2021-01-18T19:44:04+00:00"
 categories: ["php"]
-tags: ["PHP", "SITEMAP", "XML"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

@@ -3,7 +3,6 @@ title: "du and df show different sizes"
 description: "Notable differences between du and df output usually happen because a file was deleted, but the processes that were writing data into that file are still…"
 date: "2021-05-20T18:37:34+00:00"
 categories: ["linux"]
-tags: ["df", "disk", "disk usage", "du", "linux"]
 image: "/blog/media/2021/05/df.png"
 ---
 

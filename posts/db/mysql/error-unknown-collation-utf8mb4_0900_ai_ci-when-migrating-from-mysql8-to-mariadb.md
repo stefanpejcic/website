@@ -5,6 +5,7 @@ date: "2022-11-20T15:56:00+00:00"
 updated: "2022-11-07T15:56:29+00:00"
 categories: ["mysql", "db"]
 image: "/blog/media/2022/11/image-4.png"
+tags: ["MariaDB"]
 ---
 
 When importing a database from MySQL8 server to MariaDB the following error is displayed:

@@ -5,6 +5,7 @@ date: "2021-06-14T19:01:35+00:00"
 updated: "2021-06-26T09:43:46+00:00"
 categories: ["cp", "apache", "linux", "php"]
 image: "/blog/media/2021/06/php-nadlers-compared-pcx3.png"
+tags: ["PHP", "LiteSpeed", "Apache", ".htaccess", "PHP-FPM"]
 ---
 
 In plain English: PHP handlers are Apache modules that interpret and run PHP code. Using right PHP handler on your website can have a huge impact on the overall performance.

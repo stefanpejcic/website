@@ -5,6 +5,7 @@ date: "2020-12-10T18:59:00+00:00"
 updated: "2021-01-28T19:08:31+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/account.png"
+tags: ["Disk space & inodes", "WHM"]
 ---
 
 Here is how to get a user’s disk space usage on a cPanel user:

@@ -5,6 +5,7 @@ date: "2022-04-19T10:01:00+00:00"
 updated: "2022-04-13T10:02:37+00:00"
 categories: ["aapanel"]
 image: "/blog/media/2022/04/1649388536-335283-image.png"
+tags: ["Security", "Logs"]
 ---
 
 [aaPanel](http://aapanel.com) is one of my favorite free hosting panels because it is lightweight and simple to use.

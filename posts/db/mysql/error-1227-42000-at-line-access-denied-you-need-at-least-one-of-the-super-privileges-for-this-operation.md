@@ -5,6 +5,7 @@ date: "2022-06-12T12:05:00+00:00"
 updated: "2022-06-13T11:29:02+00:00"
 categories: ["mysql", "cp", "linux", "wp"]
 image: "/blog/media/2022/05/image-21.png"
+tags: ["File permissions"]
 ---
 
 When migrating a WordPress website database import failed with the error:

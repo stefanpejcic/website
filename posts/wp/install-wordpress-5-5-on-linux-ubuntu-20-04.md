@@ -5,6 +5,7 @@ date: "2020-09-10T19:45:36+00:00"
 updated: "2021-03-06T07:50:08+00:00"
 categories: ["wp", "linux"]
 image: "/blog/media/2020/09/wordpress-background-web-design-scaled.jpg"
+tags: ["Ubuntu", "Apache", "MySQL", "File permissions", "PHP"]
 ---
 
 Today We’re gonna install PHP, MySQL and [WordPress 5.5](https://wordpress.org/support/wordpress-version/version-5-5/) on a new machine running Linux Ubuntu 20, and as a bonus, We’ll make a script to do it for us in the future.

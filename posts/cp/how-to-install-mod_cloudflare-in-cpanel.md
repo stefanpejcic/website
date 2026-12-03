@@ -4,7 +4,7 @@ description: "When using Cloudflare, all the hits to your web server will come f
 date: "2010-02-13T06:28:00+00:00"
 updated: "2022-08-12T09:35:45+00:00"
 categories: ["cp"]
-tags: ["apache", "Cloudflare", "cpanel", "linux"]
+tags: ["Apache", "Cloudflare"]
 image: "/blog/media/2022/08/image-17.png"
 ---
 

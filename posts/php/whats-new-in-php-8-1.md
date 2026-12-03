@@ -4,7 +4,6 @@ description: "PHP 8.1 introduces Enums - one of the most requested features in P
 date: "2021-12-09T19:45:55+00:00"
 updated: "2022-04-07T12:17:48+00:00"
 categories: ["php"]
-tags: ["8", "8.1", "new", "PHP", "version"]
 image: "/blog/media/2021/12/php81.png"
 ---
 

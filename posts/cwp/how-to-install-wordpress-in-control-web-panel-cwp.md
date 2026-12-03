@@ -4,6 +4,7 @@ description: "In this guide, I will be setting up CWP on a small VPS, then insta
 date: "2022-04-29T11:37:00+00:00"
 categories: ["cwp", "linux", "wp"]
 image: "/blog/media/2022/04/cwp-wp-panel.png"
+tags: ["WordPress", "PHP", "CSF Firewall", "MySQL"]
 ---
 
 In this guide, I will be setting up CWP on a small VPS, then install WordPress.

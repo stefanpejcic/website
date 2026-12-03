@@ -4,7 +4,7 @@ description: "the VirtualBox and VMware images are created in such a way that th
 date: "2021-01-16T10:48:48+00:00"
 updated: "2021-03-06T07:48:15+00:00"
 categories: ["virtualbox", "linux"]
-tags: ["centos", "virtualbox"]
+tags: ["CentOS"]
 image: "/blog/media/2021/01/c8-hue-6.png"
 ---
 

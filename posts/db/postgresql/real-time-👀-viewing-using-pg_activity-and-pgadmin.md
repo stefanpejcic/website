@@ -4,7 +4,7 @@ description: "pg_activity is a great command-line tool for PostgreSQL server act
 date: "2020-07-16T06:44:33+00:00"
 updated: "2020-08-06T08:05:15+00:00"
 categories: ["postgresql"]
-tags: ["pgAdmin", "pg_activity", "postgeSQL", "postgres", "sql"]
+tags: ["Python"]
 image: "/blog/media/2020/07/47477220-22c20c00-d7f2-11e8-9a7d-551abf2a4bfa.png"
 ---
 

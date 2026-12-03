@@ -5,6 +5,7 @@ date: "2022-03-30T10:39:00+00:00"
 updated: "2022-04-15T15:20:41+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/03/image-16.png"
+tags: ["MySQL"]
 ---
 
 After installing DadaMail via Softaculous auto-installer on cPanel the application is not accessible:

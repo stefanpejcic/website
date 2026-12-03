@@ -5,6 +5,7 @@ date: "2021-03-04T21:16:24+00:00"
 updated: "2021-03-06T08:46:00+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
+tags: ["Email"]
 ---
 
 Email forwarders in cPanel are stored in file **/etc/valiases/domain**

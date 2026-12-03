@@ -4,7 +4,7 @@ description: "Let’s say you want to serve an ISO image of Red Hat 7.3 over a n
 date: "2002-01-27T09:34:00+00:00"
 updated: "2021-01-27T09:36:59+00:00"
 categories: ["linux", "kali"]
-tags: ["ISo"]
+tags: ["CentOS", "Networking"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

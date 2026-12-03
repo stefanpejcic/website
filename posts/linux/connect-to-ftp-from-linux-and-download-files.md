@@ -4,7 +4,7 @@ description: "To connect to the FTP server, we have to type in the terminal wind
 date: "2021-02-02T17:16:15+00:00"
 updated: "2021-03-06T07:47:13+00:00"
 categories: ["linux"]
-tags: ["centos", "cpanel", "FTP", "FTPS", "linux", "shell", "transfer"]
+tags: ["FTP & SFTP"]
 image: "/blog/media/2021/02/Linux-Server-file-transfer-01.png"
 ---
 

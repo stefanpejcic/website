@@ -4,7 +4,7 @@ description: "When using FTP from a slow internet connection, files are not full
 date: "2022-09-19T14:07:00+00:00"
 updated: "2022-08-15T14:13:00+00:00"
 categories: ["cp", "linux"]
-tags: ["FTP"]
+tags: ["FTP & SFTP"]
 image: "/blog/media/2022/08/image-36.png"
 ---
 

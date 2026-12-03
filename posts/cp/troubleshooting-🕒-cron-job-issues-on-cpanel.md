@@ -4,6 +4,7 @@ description: "The first thing that we need to check when troubleshooting issues 
 date: "2021-06-03T18:23:02+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/06/unnamed.png"
+tags: ["Cron jobs", "PHP", "MySQL"]
 ---
 
 ## Check if Cronjob is properly created

@@ -4,6 +4,7 @@ description: "Ping is one of the most used functions. It is the function that al
 date: "2022-01-25T01:10:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/gping.png"
+tags: ["Python"]
 ---
 
 Ping is one of the most used functions. It is the function that allows to check in a more or less effective way if there is connectivity with a device or Internet access, and detect problems. In this article, we will talk about a tool named [Gping](https://github.com/orf/gping). As its own name indicates, it allows the realization of ping, but with a graphical interface.

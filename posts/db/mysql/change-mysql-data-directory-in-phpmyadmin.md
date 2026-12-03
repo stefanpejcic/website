@@ -4,7 +4,7 @@ description: "In a recent article, I discussed many methods for removing the lar
 date: "2022-05-10T11:41:00+00:00"
 updated: "2022-04-12T11:42:30+00:00"
 categories: ["mysql", "cp", "linux", "php"]
-tags: ["phpmyadmin"]
+tags: ["phpMyAdmin", "cPanel"]
 image: "/blog/media/2022/04/image-79.png"
 ---
 

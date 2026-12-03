@@ -5,6 +5,7 @@ date: "2022-05-02T09:55:00+00:00"
 updated: "2022-06-22T06:55:16+00:00"
 categories: ["lsws", "cp", "linux", "php"]
 image: "/blog/media/2022/04/image-120.png"
+tags: ["PHP", "CloudLinux"]
 ---
 
 ![](/blog/media/2022/04/image-123.png)

@@ -4,7 +4,7 @@ description: "On a website that is password protected using Apache basic authent
 date: "2019-03-05T20:24:00+00:00"
 updated: "2021-03-06T08:00:25+00:00"
 categories: ["apache"]
-tags: ["apache", "letsencrypt", "ssl"]
+tags: ["SSL/TLS"]
 image: "/blog/media/2019/03/apache.png"
 ---
 

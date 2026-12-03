@@ -4,7 +4,7 @@ description: "Step 1. Install imagemagick on the server: To check if installed: 
 date: "2023-03-07T13:43:04+00:00"
 updated: "2023-03-09T13:26:33+00:00"
 categories: ["cp"]
-tags: ["ImageMagick", "imagick", "PHP"]
+tags: ["PHP"]
 image: "/blog/media/2023/02/chrome_Iidan6iGUv.png"
 ---
 

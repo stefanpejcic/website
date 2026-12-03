@@ -4,7 +4,7 @@ description: "How to enable HTML mode for all email accounts on Horde & RoundCub
 date: "2021-02-27T06:49:44+00:00"
 updated: "2021-03-06T08:47:55+00:00"
 categories: ["cp"]
-tags: ["roundcube", "snippet", "webmail"]
+tags: ["Roundcube", "Email"]
 image: "/blog/media/2021/02/roundcube-html.png"
 ---
 

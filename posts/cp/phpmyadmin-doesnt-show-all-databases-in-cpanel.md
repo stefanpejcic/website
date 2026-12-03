@@ -4,6 +4,7 @@ description: "New databases that are created in cPanel are not visible in PHPMyA
 date: "2022-06-12T09:27:00+00:00"
 categories: ["cp", "db", "mysql"]
 image: "/blog/media/2022/05/image-39.png"
+tags: ["phpMyAdmin"]
 ---
 
 New databases that are created in cPanel are not visible in PHPMyAdmin, but if you assign a user to it and access it as that user, then you can use it.

@@ -4,6 +4,7 @@ description: "Here are the five basic configurations that I personally recommend
 date: "2022-02-03T01:30:00+00:00"
 categories: ["linux"]
 image: "/blog/media/2022/01/centoshero.jpg"
+tags: ["SSH", "CentOS"]
 ---
 
 When you first create a new server, there are a few configuration steps that you should take early on as part of the basic setup. This will increase the security and usability of your server and will give you a solid foundation for subsequent actions.

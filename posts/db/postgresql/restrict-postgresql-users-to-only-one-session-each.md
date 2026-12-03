@@ -4,7 +4,6 @@ description: "Recently we had a case where we needed to limit the PostgreSQL use
 date: "2020-07-16T11:36:15+00:00"
 updated: "2021-03-06T07:53:48+00:00"
 categories: ["postgresql"]
-tags: ["postgres", "postgresql", "session", "sql"]
 image: "/blog/media/2020/07/postgressql.jpg"
 ---
 

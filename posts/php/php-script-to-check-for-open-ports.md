@@ -5,6 +5,7 @@ date: "2021-04-24T05:22:30+00:00"
 updated: "2021-09-04T07:59:05+00:00"
 categories: ["php", "apache", "cp", "linux"]
 image: "/blog/media/2021/04/open-ports-php.png"
+tags: ["Networking"]
 ---
 
 Here is a simple PHP script that you can use to test if a port is open on the server or not.

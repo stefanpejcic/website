@@ -5,6 +5,7 @@ date: "2022-06-01T09:36:00+00:00"
 updated: "2022-05-05T09:43:29+00:00"
 categories: ["cp", "apache"]
 image: "/blog/media/2022/05/image-6.png"
+tags: ["Apache", "LiteSpeed"]
 ---
 
 At one point cPanel user has password-protected the public_html folder using the [cPanel Directory Privacy](https://docs.cpanel.net/cpanel/files/directory-privacy/) option. Then He removed it at one time, however, cPanel didn’t rebuild the cache files for some reason inside userdata folder: /var/cpanel/userdata/$USERNAME

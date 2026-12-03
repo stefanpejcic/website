@@ -4,6 +4,7 @@ description: "Step 1. First, decide on the nameservers (e.g. ns1.domain.com & ns
 date: "2022-10-17T02:16:00+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/10/image-9.png"
+tags: ["DNS", "WHM"]
 ---
 
 **Step 1.** First, decide on the nameservers (e.g. ns1.domain.com & ns2.domain.com) and then create [GLUE records](https://support.cpanel.net/hc/en-us/articles/360055936073-What-are-GLUE-records-) for them: [How to set up nameservers with Domain Name Registrars](https://support.cpanel.net/hc/en-us/articles/360052918774-How-to-set-up-nameservers-with-Domain-name-registrars)

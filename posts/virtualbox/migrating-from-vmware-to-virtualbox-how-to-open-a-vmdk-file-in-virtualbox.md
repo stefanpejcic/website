@@ -5,7 +5,6 @@ description: "Need to open a VMDK (Virtual Machine Disk) file in VirtualBox? In 
 date: "2020-08-05T07:48:18+00:00"
 updated: "2021-03-06T12:27:59+00:00"
 categories: ["virtualbox"]
-tags: ["migrate", "virtual machine", "virtualbox", "vm", "vmdk", "vmware", "vsphere"]
 image: "/blog/media/2020/08/import-vmware-1.jpg"
 ---
 

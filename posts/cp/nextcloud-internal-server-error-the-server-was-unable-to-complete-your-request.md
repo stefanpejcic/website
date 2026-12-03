@@ -4,6 +4,7 @@ description: "Recently on a fresh installation of NextCloud, the following error
 date: "2022-01-04T16:41:54+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/01/chrome_L4N6y2VTmt.png"
+tags: ["MySQL"]
 ---
 
 Recently on a fresh installation of [NextCloud](https://nextcloud.com/), the following error appeared after logging into the dashboard:

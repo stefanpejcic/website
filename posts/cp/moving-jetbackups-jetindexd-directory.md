@@ -3,7 +3,7 @@ title: "Moving Jetbackup’s jetindexd directory"
 description: "On Jetbackup < v5.3.0 there is a known bug with WiredTiger that jetindex is based upon, causing the jetindexd directory to grow in size when using S3…"
 date: "2023-03-30T08:57:04+00:00"
 categories: ["cp"]
-tags: ["jetbackup", "jetbackup5"]
+tags: ["JetBackup"]
 image: "/blog/media/2023/03/2023-03-27_09-50_1.png"
 ---
 

@@ -4,7 +4,7 @@ description: "How To Install Node.js 16 LTS on CentOS"
 date: "2023-06-11T14:57:13+00:00"
 updated: "2023-05-26T06:17:27+00:00"
 categories: ["linux"]
-tags: ["node", "nodejs"]
+tags: ["CentOS", "Node.js"]
 image: "/blog/media/2023/04/firefox_E5uuzlWNaq.png"
 ---
 

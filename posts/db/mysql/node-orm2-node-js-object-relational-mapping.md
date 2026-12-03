@@ -4,7 +4,7 @@ description: "ORM Package for Node.js. Works with MySQL, PostgreSQL and SQLite."
 date: "2020-01-18T19:52:00+00:00"
 updated: "2021-03-06T07:57:25+00:00"
 categories: ["mysql", "db", "postgresql"]
-tags: ["db", "nodejs"]
+tags: ["Node.js"]
 image: "/blog/media/2020/11/nodejs.jpeg"
 ---
 

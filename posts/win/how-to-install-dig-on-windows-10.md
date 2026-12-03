@@ -4,7 +4,7 @@ description: "dig stands for Domain Information Groper and it’s a DNS lookup t
 date: "2020-10-15T18:11:00+00:00"
 updated: "2020-10-24T10:36:11+00:00"
 categories: ["win"]
-tags: ["command", "dig", "tool", "windows 10"]
+tags: ["DNS", "BIND"]
 image: "/blog/media/2020/11/dig.png"
 ---
 

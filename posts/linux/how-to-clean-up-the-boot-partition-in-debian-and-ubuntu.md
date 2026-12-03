@@ -4,7 +4,7 @@ description: "When upgrading within the same OS version, old kernels don’t typ
 date: "2020-11-28T09:20:57+00:00"
 updated: "2021-03-06T07:48:58+00:00"
 categories: ["linux"]
-tags: ["boot", "code", "debian", "partition", "script", "sh", "ubuntu"]
+tags: ["Debian", "Ubuntu", "CentOS"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

@@ -3,7 +3,7 @@ title: "🖨️ Buy Printer Ink"
 description: "If you use a printer, then at some point you are going to run out of ink. You will need to replace your printer ink cartridge in order to keep printing.…"
 date: "2021-01-03T13:13:55+00:00"
 categories: ["hardware"]
-tags: ["printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

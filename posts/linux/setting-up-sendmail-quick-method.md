@@ -4,7 +4,7 @@ description: "Here is how to set up Sendmail the quick method, but also you may 
 date: "2021-02-04T08:42:00+00:00"
 updated: "2021-01-27T08:54:40+00:00"
 categories: ["linux"]
-tags: ["port", "sendmail", "SMTP"]
+tags: ["Email", "Networking", "SMTP"]
 image: "/blog/media/2020/11/linux.jpg"
 ---
 

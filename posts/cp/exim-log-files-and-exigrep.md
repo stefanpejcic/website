@@ -3,7 +3,7 @@ title: "Exim log files and exigrep"
 description: "/var/log/exim_mainlog – logs every email that is processed by Exim /var/log/exim_rejectlog information about all rejected emails /var/log/exim_paniclog…"
 date: "2021-08-29T13:36:11+00:00"
 categories: ["cp", "linux"]
-tags: ["exigrep", "Exim", "log"]
+tags: ["Exim", "Logs"]
 image: "/blog/media/2021/08/Exim.jpg"
 ---
 

@@ -5,6 +5,7 @@ date: "2023-01-28T07:47:59+00:00"
 updated: "2023-01-24T08:01:03+00:00"
 categories: ["mysql", "db"]
 image: "/blog/media/2023/01/image-2.png"
+tags: ["MariaDB"]
 ---
 
 MariaDB service failed due to insufficient space on /var partition. After removing the log/backup files, MySQL failed to start with the error:

@@ -5,6 +5,7 @@ date: "2021-06-29T17:15:10+00:00"
 updated: "2023-01-13T09:46:43+00:00"
 categories: ["cp", "linux"]
 image: "/blog/media/2021/06/drop-caches.png"
+tags: ["CloudLinux"]
 ---
 
 Here is how to fix high physical memory usage for cPanel users without any running processes.

@@ -5,6 +5,7 @@ date: "2022-04-21T14:15:00+00:00"
 updated: "2022-03-11T14:52:39+00:00"
 categories: ["cyberpanel"]
 image: "/blog/media/2022/03/image-3.png"
+tags: ["LiteSpeed"]
 ---
 
 On a small VPS runing CyberPanel and NextCloud the NextCloud pages were loading forever. When checking the cyberpanel error log the following error stood out:

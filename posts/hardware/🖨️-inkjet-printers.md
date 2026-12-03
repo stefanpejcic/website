@@ -3,7 +3,7 @@ title: "🖨️ Inkjet Printers"
 description: "Inkjet printers are one of the most common types of printers. They are particularly popular with home computer uses because they tend to be the most…"
 date: "2021-01-03T13:11:31+00:00"
 categories: ["hardware"]
-tags: ["Inkjet Printers", "printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

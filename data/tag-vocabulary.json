@@ -1,0 +1,659 @@
+[
+  {
+    "slug": "cpanel",
+    "name": "cPanel",
+    "match": "\\bc-?panel\\b",
+    "categories": [
+      "cp"
+    ]
+  },
+  {
+    "slug": "whm",
+    "name": "WHM",
+    "match": "\\bWHM\\b",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "cloudlinux",
+    "name": "CloudLinux",
+    "match": "\\bcloud ?linux\\b|\\bcagefs\\b|\\blve\\b",
+    "categories": []
+  },
+  {
+    "slug": "csf",
+    "name": "CSF Firewall",
+    "match": "\\bCSF\\b|[Cc]onfig[Ss]erver",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "firewall",
+    "name": "Firewall",
+    "match": "\\bfirewall\\b|\\biptables\\b|\\bfirewalld\\b|\\bufw\\b|\\bnftables\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "exim",
+    "name": "Exim",
+    "match": "\\bexim\\b|\\bexigrep\\b|\\bexiqgrep\\b",
+    "categories": []
+  },
+  {
+    "slug": "dovecot",
+    "name": "Dovecot",
+    "match": "\\bdovecot\\b",
+    "categories": []
+  },
+  {
+    "slug": "postfix",
+    "name": "Postfix",
+    "match": "\\bpostfix\\b",
+    "categories": []
+  },
+  {
+    "slug": "roundcube",
+    "name": "Roundcube",
+    "match": "\\broundcube\\b",
+    "categories": []
+  },
+  {
+    "slug": "zimbra",
+    "name": "Zimbra",
+    "match": "\\bzimbra\\b",
+    "categories": []
+  },
+  {
+    "slug": "spamassassin",
+    "name": "SpamAssassin",
+    "match": "\\bspam ?assassin\\b",
+    "categories": []
+  },
+  {
+    "slug": "email",
+    "name": "Email",
+    "match": "\\be-?mails?\\b|\\bmailbox(es)?\\b|\\bSMTP\\b|\\bIMAP\\b|\\bPOP3\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "smtp",
+    "name": "SMTP",
+    "match": "\\bSMTP\\b",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "spf-dkim-dmarc",
+    "name": "SPF, DKIM & DMARC",
+    "match": "\\bSPF\\b|\\bDKIM\\b|\\bDMARC\\b",
+    "categories": []
+  },
+  {
+    "slug": "spam",
+    "name": "Spam",
+    "match": "\\bspam\\b|\\bblacklist(ed)?\\b|\\bRBL\\b|blocklist",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "dns",
+    "name": "DNS",
+    "match": "\\bDNS\\b|\\bnameservers?\\b|\\bdig\\b|\\bA record\\b|\\bMX record",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "bind",
+    "name": "BIND",
+    "match": "\\bBIND\\b|\\bnamed\\.conf\\b|\\brndc\\b",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "powerdns",
+    "name": "PowerDNS",
+    "match": "\\bpowerdns\\b|\\bpoweradmin\\b|\\bpdns\\b",
+    "categories": []
+  },
+  {
+    "slug": "nginx",
+    "name": "Nginx",
+    "match": "\\bnginx\\b",
+    "categories": [
+      "nginx"
+    ]
+  },
+  {
+    "slug": "apache",
+    "name": "Apache",
+    "match": "\\bapache2?\\b|\\bhttpd\\b",
+    "categories": [
+      "apache"
+    ]
+  },
+  {
+    "slug": "htaccess",
+    "name": ".htaccess",
+    "match": "\\.htaccess\\b|\\bmod_rewrite\\b",
+    "categories": []
+  },
+  {
+    "slug": "litespeed",
+    "name": "LiteSpeed",
+    "match": "\\b(open)?litespeed\\b|\\blsws\\b|\\bLSAPI\\b",
+    "categories": [
+      "lsws"
+    ]
+  },
+  {
+    "slug": "tomcat",
+    "name": "Tomcat",
+    "match": "\\btomcat\\b",
+    "categories": [
+      "tomcat"
+    ]
+  },
+  {
+    "slug": "iis",
+    "name": "IIS",
+    "match": "\\bIIS\\b|\\bappcmd\\b|\\bAppCmd\\b",
+    "categories": [
+      "iis"
+    ],
+    "case": true
+  },
+  {
+    "slug": "varnish",
+    "name": "Varnish",
+    "match": "\\bvarnish\\b",
+    "categories": []
+  },
+  {
+    "slug": "redis",
+    "name": "Redis",
+    "match": "\\bredis\\b",
+    "categories": []
+  },
+  {
+    "slug": "memcached",
+    "name": "Memcached",
+    "match": "\\bmemcached?\\b",
+    "categories": []
+  },
+  {
+    "slug": "php",
+    "name": "PHP",
+    "match": "\\bPHP\\b",
+    "categories": [
+      "php"
+    ],
+    "title_only": true
+  },
+  {
+    "slug": "php-fpm",
+    "name": "PHP-FPM",
+    "match": "\\bphp-?fpm\\b|\\bpm\\.max_children\\b",
+    "categories": []
+  },
+  {
+    "slug": "nodejs",
+    "name": "Node.js",
+    "match": "\\bnode\\.?js\\b|\\bnpm\\b|\\bnode\\b(?= ?(app|application|version|modules?|processe?s?)\\b)",
+    "categories": []
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "match": "\\bpython[23]?\\b|\\bpip3?\\b",
+    "categories": [
+      "py"
+    ]
+  },
+  {
+    "slug": "laravel",
+    "name": "Laravel",
+    "match": "\\blaravel\\b|\\bartisan\\b",
+    "categories": []
+  },
+  {
+    "slug": "wordpress",
+    "name": "WordPress",
+    "match": "\\bwordpress\\b|\\bwp-admin\\b|\\bwp-config\\b",
+    "categories": [
+      "wp"
+    ]
+  },
+  {
+    "slug": "wp-cli",
+    "name": "WP-CLI",
+    "match": "\\bwp-?cli\\b|^wp (core|plugin|theme|option|db|search-replace|user)\\b",
+    "categories": []
+  },
+  {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "match": "\\bwoocommerce\\b",
+    "categories": []
+  },
+  {
+    "slug": "magento",
+    "name": "Magento",
+    "match": "\\bmagento\\b",
+    "categories": [
+      "magento"
+    ]
+  },
+  {
+    "slug": "prestashop",
+    "name": "PrestaShop",
+    "match": "\\bprestashop\\b",
+    "categories": [
+      "prestashop"
+    ]
+  },
+  {
+    "slug": "drupal",
+    "name": "Drupal",
+    "match": "\\bdrupal\\b",
+    "categories": [
+      "drupal"
+    ]
+  },
+  {
+    "slug": "joomla",
+    "name": "Joomla",
+    "match": "\\bjoomla\\b",
+    "categories": []
+  },
+  {
+    "slug": "moodle",
+    "name": "Moodle",
+    "match": "\\bmoodle\\b",
+    "categories": [
+      "moodle"
+    ]
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "match": "\\bmysql\\b|\\bmysqldump\\b",
+    "categories": [
+      "mysql"
+    ]
+  },
+  {
+    "slug": "mariadb",
+    "name": "MariaDB",
+    "match": "\\bmariadb\\b",
+    "categories": []
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "match": "\\bpostgre(s|sql)\\b|\\bpsql\\b|\\bpg_dump\\b",
+    "categories": [
+      "postgresql"
+    ]
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "match": "\\bmongo(db|d)?\\b",
+    "categories": [
+      "mongodb"
+    ]
+  },
+  {
+    "slug": "mssql",
+    "name": "SQL Server",
+    "match": "\\bMS ?SQL\\b|\\bSQL Server\\b|\\bSSMS\\b",
+    "categories": [
+      "ms-sql"
+    ],
+    "case": true
+  },
+  {
+    "slug": "phpmyadmin",
+    "name": "phpMyAdmin",
+    "match": "\\bphpmyadmin\\b",
+    "categories": []
+  },
+  {
+    "slug": "ssl",
+    "name": "SSL/TLS",
+    "match": "\\bSSL\\b|\\bTLS\\b|\\bcertificates?\\b|\\bHTTPS\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "letsencrypt",
+    "name": "Let's Encrypt",
+    "match": "let'?s ?encrypt|\\bcertbot\\b|\\bAutoSSL\\b|\\bacme\\b|win-acme",
+    "categories": []
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "match": "\\bcloudflare\\b",
+    "categories": []
+  },
+  {
+    "slug": "ssh",
+    "name": "SSH",
+    "match": "\\bSSH\\b|\\bsshd\\b|\\bscp\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "ftp",
+    "name": "FTP & SFTP",
+    "match": "\\bS?FTPS?\\b|\\bpure-?ftpd?\\b|\\bproftpd\\b|\\bfilezilla\\b",
+    "categories": []
+  },
+  {
+    "slug": "cron",
+    "name": "Cron jobs",
+    "match": "\\bcron(tab| jobs?)?\\b",
+    "categories": []
+  },
+  {
+    "slug": "bash",
+    "name": "Bash scripting",
+    "match": "\\bbash\\b|\\bshell scripts?\\b|#!/bin/(ba)?sh",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "match": "\\bdocker\\b|\\bdocker-compose\\b",
+    "categories": []
+  },
+  {
+    "slug": "podman",
+    "name": "Podman",
+    "match": "\\bpodman\\b",
+    "categories": []
+  },
+  {
+    "slug": "vmware",
+    "name": "VMware ESXi",
+    "match": "\\bvmware\\b|\\besxi\\b|\\bvsphere\\b|\\bvcenter\\b",
+    "categories": [
+      "vmware"
+    ]
+  },
+  {
+    "slug": "proxmox",
+    "name": "Proxmox",
+    "match": "\\bproxmox\\b|\\bPMG\\b",
+    "categories": []
+  },
+  {
+    "slug": "virtualizor",
+    "name": "Virtualizor",
+    "match": "\\bvirtualizor\\b",
+    "categories": [
+      "virtualizor"
+    ]
+  },
+  {
+    "slug": "virtualbox",
+    "name": "VirtualBox",
+    "match": "\\bvirtualbox\\b",
+    "categories": [
+      "virtualbox"
+    ]
+  },
+  {
+    "slug": "kvm",
+    "name": "KVM",
+    "match": "\\bKVM\\b|\\bvirsh\\b|\\bqemu\\b",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "centos",
+    "name": "CentOS",
+    "match": "\\bcentos\\b|\\bRHEL\\b|\\bred ?hat\\b|\\byum\\b",
+    "categories": []
+  },
+  {
+    "slug": "almalinux",
+    "name": "AlmaLinux",
+    "match": "\\balma ?linux\\b|\\brocky ?linux\\b",
+    "categories": []
+  },
+  {
+    "slug": "ubuntu",
+    "name": "Ubuntu",
+    "match": "\\bubuntu\\b",
+    "categories": []
+  },
+  {
+    "slug": "debian",
+    "name": "Debian",
+    "match": "\\bdebian\\b|\\bapt-get\\b",
+    "categories": []
+  },
+  {
+    "slug": "windows",
+    "name": "Windows",
+    "match": "\\bwindows\\b",
+    "categories": [
+      "win"
+    ],
+    "title_only": true
+  },
+  {
+    "slug": "windows-server",
+    "name": "Windows Server",
+    "match": "\\bwindows server\\b",
+    "categories": []
+  },
+  {
+    "slug": "powershell",
+    "name": "PowerShell",
+    "match": "\\bpowershell\\b",
+    "categories": []
+  },
+  {
+    "slug": "supermicro",
+    "name": "Supermicro",
+    "match": "\\bsupermicro\\b",
+    "categories": []
+  },
+  {
+    "slug": "ipmi",
+    "name": "IPMI",
+    "match": "\\bIPMI\\b|\\biDRAC\\b|\\bBMC\\b",
+    "categories": [],
+    "case": true
+  },
+  {
+    "slug": "dell",
+    "name": "Dell PowerEdge",
+    "match": "\\bdell\\b|\\bpoweredge\\b",
+    "categories": []
+  },
+  {
+    "slug": "raid",
+    "name": "RAID & disks",
+    "match": "\\bRAID\\b|\\bmdadm\\b|\\bsmartctl\\b|\\bhard ?disks?\\b|\\bSSD\\b|\\bHDD\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "backups",
+    "name": "Backups",
+    "match": "\\bbackups?\\b|\\brestore\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "jetbackup",
+    "name": "JetBackup",
+    "match": "\\bjet ?backup\\b",
+    "categories": []
+  },
+  {
+    "slug": "malware",
+    "name": "Malware",
+    "match": "\\bmalware\\b|\\bmalicious\\b|\\bbackdoor\\b|\\bweb ?shell\\b|\\bhacked\\b|\\binfected\\b|\\bshell\\b(?= ?(script|uploaded|file))",
+    "categories": []
+  },
+  {
+    "slug": "security",
+    "name": "Security",
+    "match": "\\bsecurity\\b|\\bvulnerab(le|ility|ilities)\\b|\\bhardening\\b|\\bexploits?\\b|\\bCVE-\\d",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "ddos",
+    "name": "DDoS",
+    "match": "\\bDDoS\\b|\\bslowloris\\b|\\bflood\\b",
+    "categories": []
+  },
+  {
+    "slug": "brute-force",
+    "name": "Brute force",
+    "match": "\\bbrute[- ]?force\\b|\\bfail2ban\\b|\\bcPHulk\\b",
+    "categories": []
+  },
+  {
+    "slug": "modsecurity",
+    "name": "ModSecurity",
+    "match": "\\bmod_?security\\b|\\bWAF\\b|\\bOWASP\\b",
+    "categories": []
+  },
+  {
+    "slug": "performance",
+    "name": "Performance",
+    "match": "\\bperformance\\b|\\bslow\\b|\\bhigh (load|cpu|memory)\\b|\\boptimi[sz]",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "disk-space",
+    "name": "Disk space & inodes",
+    "match": "\\binodes?\\b|\\bdisk (space|usage|quota)\\b|\\bdf -h\\b|\\bdu -",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "logs",
+    "name": "Logs",
+    "match": "\\blogs?\\b|\\blog files?\\b|\\bjournalctl\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "networking",
+    "name": "Networking",
+    "match": "\\bnetwork(ing)?\\b|\\bIP address(es)?\\b|\\bports?\\b|\\bnetstat\\b|\\bss -tulpn\\b|\\bTCP\\b",
+    "categories": [
+      "networking"
+    ],
+    "title_only": true
+  },
+  {
+    "slug": "permissions",
+    "name": "File permissions",
+    "match": "\\bpermissions?\\b|\\bchmod\\b|\\bchown\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "git",
+    "name": "Git",
+    "match": "\\bgit\\b|\\bgithub\\b",
+    "categories": [],
+    "title_only": true
+  },
+  {
+    "slug": "openpanel",
+    "name": "OpenPanel",
+    "match": "\\bopenpanel\\b|\\bopenadmin\\b|\\bopencli\\b",
+    "categories": [
+      "openpanel"
+    ]
+  },
+  {
+    "slug": "cyberpanel",
+    "name": "CyberPanel",
+    "match": "\\bcyberpanel\\b",
+    "categories": [
+      "cyberpanel"
+    ]
+  },
+  {
+    "slug": "plesk",
+    "name": "Plesk",
+    "match": "\\bplesk\\b",
+    "categories": [
+      "plesk"
+    ]
+  },
+  {
+    "slug": "directadmin",
+    "name": "DirectAdmin",
+    "match": "\\bdirectadmin\\b",
+    "categories": [
+      "directadmin"
+    ]
+  },
+  {
+    "slug": "cwp",
+    "name": "CentOS Web Panel",
+    "match": "\\bCWP\\b|[Cc]ent[Oo][Ss] [Ww]eb [Pp]anel|[Cc]ontrol [Ww]eb [Pp]anel",
+    "categories": [
+      "cwp",
+      "cwp-2"
+    ],
+    "case": true
+  },
+  {
+    "slug": "softaculous",
+    "name": "Softaculous",
+    "match": "\\bsoftaculous\\b",
+    "categories": []
+  },
+  {
+    "slug": "coldfusion",
+    "name": "ColdFusion",
+    "match": "\\bcold ?fusion\\b|\\bCFML\\b|\\bCFIDE\\b",
+    "categories": [
+      "cf"
+    ]
+  },
+  {
+    "slug": "seo",
+    "name": "SEO",
+    "match": "\\bSEO\\b|\\bgoogle search console\\b|\\bsitemap\\b",
+    "categories": [
+      "seo"
+    ]
+  },
+  {
+    "slug": "javascript",
+    "name": "JavaScript",
+    "match": "\\bjavascript\\b|\\bjquery\\b",
+    "categories": []
+  },
+  {
+    "slug": "printers",
+    "name": "Printers",
+    "match": "\\bprinters?\\b|\\binkjet\\b|\\btoner\\b",
+    "categories": []
+  },
+  {
+    "slug": "ups",
+    "name": "UPS",
+    "match": "\\bUPS\\b|\\bapcupsd\\b|\\bNUT\\b",
+    "categories": [],
+    "case": true
+  }
+]

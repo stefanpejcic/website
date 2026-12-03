@@ -5,6 +5,7 @@ date: "2022-05-15T11:49:00+00:00"
 updated: "2022-04-13T14:23:23+00:00"
 categories: ["mysql", "db"]
 image: "/blog/media/2022/04/image-80.png"
+tags: ["Backups"]
 ---
 
 I recommend setting a new MySQL user for backups and never using the root MySQL account to do backups.

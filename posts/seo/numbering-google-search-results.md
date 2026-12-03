@@ -3,7 +3,6 @@ title: "Numbering Google Search Results"
 description: "Sometimes it’s convenient when looking at Google search results, to know the position in the ranking order for a particular URL or domain."
 date: "2021-01-18T19:08:21+00:00"
 categories: ["seo"]
-tags: ["google", "SEO", "tip"]
 image: "/blog/media/2021/01/Google-SEO-1.jpg"
 ---
 

@@ -3,7 +3,7 @@ title: "🖨️ Laser Printers"
 description: "Laser printers are one of the most common types of printers. They can produce high-quality printouts of text or images and they are also able to work very…"
 date: "2021-01-03T13:06:41+00:00"
 categories: ["hardware"]
-tags: ["Laser Printers", "printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

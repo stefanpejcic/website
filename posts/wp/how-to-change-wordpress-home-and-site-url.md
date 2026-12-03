@@ -5,6 +5,7 @@ date: "2020-11-09T20:42:41+00:00"
 updated: "2020-11-15T07:53:48+00:00"
 categories: ["wp"]
 image: "/blog/media/2020/11/change-site-url.png"
+tags: ["MySQL", "phpMyAdmin", "SSL/TLS", "PHP"]
 ---
 
 ## **Using wp-admin**:

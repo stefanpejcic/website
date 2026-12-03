@@ -4,7 +4,7 @@ description: "When looking at MySQL output, it is sometimes more convenient to s
 date: "2014-05-01T19:34:00+00:00"
 updated: "2021-01-18T19:37:44+00:00"
 categories: ["php", "mysql"]
-tags: ["MYSQL", "PAGINATION", "PHP"]
+tags: ["MySQL"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

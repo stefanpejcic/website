@@ -4,7 +4,6 @@ description: "A system administrator has quickly become one of the most importan
 date: "2018-01-18T12:27:00+00:00"
 updated: "2021-01-03T12:39:06+00:00"
 categories: ["linux"]
-tags: ["admin", "duties", "education", "job", "skills", "sysadmin", "system admin", "system administrator"]
 image: "/blog/media/2018/01/matrix-434035_1920.jpg"
 ---
 

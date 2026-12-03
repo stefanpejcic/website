@@ -4,7 +4,6 @@ description: "From the root of your Magento installation enter the app/etc/ fold
 date: "2023-02-07T09:42:52+00:00"
 updated: "2023-02-03T09:44:32+00:00"
 categories: ["magento"]
-tags: ["magento"]
 image: "/blog/media/2023/02/image-1.png"
 ---
 

@@ -4,7 +4,7 @@ description: "By default PostfixMG only scans the subject for bad words, but you
 date: "2022-11-09T12:56:00+00:00"
 updated: "2022-12-23T07:41:56+00:00"
 categories: ["linux"]
-tags: ["Postfix"]
+tags: ["Postfix", "Proxmox"]
 image: "/blog/media/2022/10/image-5.png"
 ---
 

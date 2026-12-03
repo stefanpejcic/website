@@ -5,6 +5,7 @@ date: "2020-12-24T18:45:00+00:00"
 updated: "2021-03-06T07:48:37+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["SSH"]
 ---
 
 scp – secure copy (remote file copy program)

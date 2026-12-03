@@ -4,7 +4,7 @@ description: "In this article We will generate SSL and then enable HTTPS on Apac
 date: "2022-03-24T18:15:00+00:00"
 updated: "2022-03-25T15:28:50+00:00"
 categories: ["linux"]
-tags: ["acme", "apache", "apache2", "linux"]
+tags: ["SSL/TLS", "Apache", "Let's Encrypt", "Ubuntu"]
 image: "/blog/media/2022/03/image-25.png"
 ---
 

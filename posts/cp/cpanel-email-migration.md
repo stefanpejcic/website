@@ -4,7 +4,7 @@ description: "The mail for an individual cPanel account is stored in /home/$user
 date: "2021-01-18T18:34:49+00:00"
 updated: "2021-01-24T19:18:06+00:00"
 categories: ["cp"]
-tags: ["migrate"]
+tags: ["Email"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

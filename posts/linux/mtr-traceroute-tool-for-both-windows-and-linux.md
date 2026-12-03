@@ -5,6 +5,7 @@ date: "2020-12-06T19:15:01+00:00"
 updated: "2021-03-06T07:48:48+00:00"
 categories: ["linux", "win"]
 image: "/blog/media/2020/12/maxresdefault.jpg"
+tags: ["Windows"]
 ---
 
 MTR is a traceroute tool that tests the network connections or path between your physical location and your hosting server. Combining the functionality of ping and traceroute, mtr allows you to constantly poll a remote server and see how the latency and performance changes over time.

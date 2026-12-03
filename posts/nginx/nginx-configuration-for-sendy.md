@@ -3,7 +3,6 @@ title: "NGINX Configuration for Sendy"
 description: "Sendy natively has an .htaccess file and some simple rules in order for it to work correctly. I came across some other configurations via Google but most…"
 date: "2021-01-18T19:11:46+00:00"
 categories: ["nginx"]
-tags: ["conf", "NGINX", "PHP5-FPM", "SENDY"]
 image: "/blog/media/2021/01/what-is-nginx.png"
 ---
 

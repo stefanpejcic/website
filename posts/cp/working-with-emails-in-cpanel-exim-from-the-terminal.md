@@ -3,7 +3,7 @@ title: "Working with emails in cPanel/Exim from the terminal"
 description: "Is there exim at all? WHO DID IT WHO deleted email account WHO suspended email account SINGLE MSG / ADDRESS Check a single message by exim ID List all…"
 date: "2021-04-05T16:32:25+00:00"
 categories: ["cp"]
-tags: ["Exim"]
+tags: ["Email", "Exim"]
 image: "/blog/media/2021/04/2019.03.07.exim_.png"
 ---
 

@@ -4,7 +4,7 @@ description: "Back in 2017 Cloudflare released a cPanel plugin making it easier 
 date: "2020-12-12T15:42:57+00:00"
 updated: "2021-03-06T12:26:09+00:00"
 categories: ["cp"]
-tags: ["cache", "CDN", "Cloudflare", "dns"]
+tags: ["Cloudflare"]
 image: "/blog/media/2020/12/screencapture-54-244-113-231-2083-cpsess4831232703-frontend-paper_lantern-cloudflare-index-live-php-1460137488617.png"
 ---
 

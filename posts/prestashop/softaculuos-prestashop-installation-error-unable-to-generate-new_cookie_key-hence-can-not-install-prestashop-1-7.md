@@ -5,6 +5,7 @@ date: "2022-04-01T09:38:00+00:00"
 updated: "2022-03-09T10:15:59+00:00"
 categories: ["prestashop", "cp"]
 image: "/blog/media/2022/03/image-11.png"
+tags: ["Softaculous"]
 ---
 
 When installing PrestaShop 1.7 via Softaculous auto-installer the following error is displayed: *Unable to generate new_cookie_key, hence can not install Prestashop 1.7*

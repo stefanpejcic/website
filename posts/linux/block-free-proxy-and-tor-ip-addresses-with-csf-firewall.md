@@ -4,7 +4,7 @@ description: "To block Block Free Proxy and Tor IP Addresses with CSF Firewall e
 date: "2023-02-15T11:09:24+00:00"
 updated: "2023-02-04T11:10:35+00:00"
 categories: ["linux"]
-tags: ["CSF", "Firewall", "tor"]
+tags: ["CSF Firewall", "Firewall", "Networking"]
 image: "/blog/media/2023/02/chrome_5diVZc2Qed.png"
 ---
 

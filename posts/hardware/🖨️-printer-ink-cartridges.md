@@ -4,6 +4,7 @@ description: "Inkjet printers use ink cartridges that are filled with black or c
 date: "2021-01-03T13:12:33+00:00"
 categories: ["hardware"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
+tags: ["Printers"]
 ---
 
 [Inkjet printers](/blog/hardware/%f0%9f%96%a8%ef%b8%8f-inkjet-printers/) use ink cartridges that are filled with black or colored ink. The printer sprays tiny drops of ink onto the paper or other medium, which is being used. These droplets are positioned, sized, and colored precisely in order to create the desired effect.

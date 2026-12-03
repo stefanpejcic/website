@@ -3,7 +3,7 @@ title: "How to stop xmlrpc.php attacks on Cpanel / WHM"
 description: "xmlrpc.com is a WordPress file that was intended to be used for API’s but lately it’s more and more used as a way for hackers to brute-force WordPress…"
 date: "2021-03-06T09:58:58+00:00"
 categories: ["cp"]
-tags: ["cpanel", "htaccess", "xmlrpc.php"]
+tags: ["PHP", "WHM"]
 image: "/blog/media/2021/03/whm-prevent-xmlrpc-attack.png"
 ---
 

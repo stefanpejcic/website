@@ -71,3 +71,7 @@ main p { line-height: 1.75; }
 @media (min-width: 640px) { .site-footer { padding: 0 4rem 4rem; } }
 @media (min-width: 978px) { .site-footer { padding: 0 6rem 4rem; } }
 .inline-flex { display: inline-flex; }
+
+/* home has no footer: no extra space below it, so a page that fits does not scroll */
+.home-main { padding-bottom: 0 !important; margin-bottom: 1.5rem !important; }
+.home-main > section { margin-bottom: 0 !important; }

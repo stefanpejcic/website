@@ -4,7 +4,7 @@ description: "ConfigServer MailScanner by default enables maximum 30 entries per
 date: "2021-08-30T18:24:15+00:00"
 updated: "2021-10-04T19:33:47+00:00"
 categories: ["cp"]
-tags: ["configserver", "mailscanner"]
+tags: ["Spam"]
 image: "/blog/media/2021/08/F35LAw8.png"
 ---
 

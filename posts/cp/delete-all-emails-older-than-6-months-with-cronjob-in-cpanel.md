@@ -5,6 +5,7 @@ date: "2021-05-11T16:39:20+00:00"
 updated: "2021-05-12T17:32:29+00:00"
 categories: ["cp"]
 image: "/blog/media/2021/05/tmpwatch-remove-emails.png"
+tags: ["Email"]
 ---
 
 Here is how to delete all emails older than 6 months from cPanel using a cronjob.

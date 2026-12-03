@@ -5,6 +5,7 @@ date: "2019-02-16T13:12:00+00:00"
 updated: "2021-02-16T13:14:16+00:00"
 categories: ["linux"]
 image: "/blog/media/2020/11/linux.jpg"
+tags: ["Ubuntu"]
 ---
 
 With Gnome, this is as easy as opening a file browser &gt; select file(s) &gt; right click &gt; Compress…

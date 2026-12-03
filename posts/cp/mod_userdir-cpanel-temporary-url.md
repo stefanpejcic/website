@@ -3,7 +3,6 @@ title: "mod_userdir – cPanel temporary URL"
 description: "For servers where ‘mod_userdir’ module is enabled, you can access your websites via temporary URLs instead of the domain name. The format of this…"
 date: "2021-01-17T09:58:37+00:00"
 categories: ["cp"]
-tags: ["cpanel", "link", "mod_rewrite", "mod_userdir", "url", "whm"]
 image: "/blog/media/2021/01/what-is-cpanel.png"
 ---
 

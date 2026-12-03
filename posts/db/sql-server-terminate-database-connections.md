@@ -4,7 +4,6 @@ description: "Each application taht uses your SQL Server database creates a conn
 date: "2021-02-13T14:47:25+00:00"
 updated: "2021-03-06T08:50:19+00:00"
 categories: ["db", "ms-sql"]
-tags: ["SQL Server 2008 R2", "SQL Server Scripts", "SQL10", "TSQL"]
 image: "/blog/media/2021/02/Windows-Server-2008-Robot-Ad-Wallpapers1920x1200-2-Apps-Directories.png"
 ---
 

@@ -4,7 +4,7 @@ description: "You can customize Apache virtual hosts with Include Files, by crea
 date: "2023-03-24T12:00:54+00:00"
 updated: "2023-02-24T09:30:39+00:00"
 categories: ["cp", "apache", "linux"]
-tags: ["vhosts"]
+tags: ["Apache"]
 image: "/blog/media/2023/02/chrome_h3nDAdjxo1.png"
 ---
 

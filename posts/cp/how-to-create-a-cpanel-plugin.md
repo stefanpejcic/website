@@ -5,6 +5,7 @@ date: "2022-06-03T08:44:00+00:00"
 updated: "2022-06-24T13:52:55+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/05/lastlogin-cpanel-plugin-example.png"
+tags: ["PHP"]
 ---
 
 You don’t need to be a system administrator or a cPanel expert to create your own cPanel plugin. Anyone who can write PHP code should have no trouble building a plugin. Within a day, I have created my first plugin: [LastLogin](https://cpanelplugins.com/plugins/login-log-cpanel-plugin/) – which outputs the content of the .lastlogin file.

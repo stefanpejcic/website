@@ -1,1398 +1,210 @@
 [
   {
-    "slug": "htaccess-2",
-    "name": ".htaccess"
+    "slug": "cpanel",
+    "name": "cPanel"
   },
   {
-    "slug": "10-min",
-    "name": "10 min"
-  },
-  {
-    "slug": "11211",
-    "name": "11211"
-  },
-  {
-    "slug": "8",
-    "name": "8"
-  },
-  {
-    "slug": "8-1",
-    "name": "8.1"
-  },
-  {
-    "slug": "access",
-    "name": "access"
-  },
-  {
-    "slug": "acme",
-    "name": "acme"
-  },
-  {
-    "slug": "admin",
-    "name": "admin"
-  },
-  {
-    "slug": "adobe",
-    "name": "adobe"
-  },
-  {
-    "slug": "alert",
-    "name": "alert"
-  },
-  {
-    "slug": "apache",
-    "name": "apache"
-  },
-  {
-    "slug": "apache2",
-    "name": "apache2"
-  },
-  {
-    "slug": "aplication",
-    "name": "aplication"
-  },
-  {
-    "slug": "app",
-    "name": "app"
-  },
-  {
-    "slug": "appcmd",
-    "name": "appcmd"
-  },
-  {
-    "slug": "arch",
-    "name": "arch"
-  },
-  {
-    "slug": "archlinux",
-    "name": "archlinux"
-  },
-  {
-    "slug": "atomic",
-    "name": "atomic"
-  },
-  {
-    "slug": "attack",
-    "name": "attack"
-  },
-  {
-    "slug": "backend",
-    "name": "backend"
-  },
-  {
-    "slug": "backup",
-    "name": "backup"
-  },
-  {
-    "slug": "base64",
-    "name": "base64"
-  },
-  {
-    "slug": "bash",
-    "name": "bash"
-  },
-  {
-    "slug": "binary",
-    "name": "BINARY"
-  },
-  {
-    "slug": "boot",
-    "name": "boot"
-  },
-  {
-    "slug": "buffer",
-    "name": "buffer"
-  },
-  {
-    "slug": "cache",
-    "name": "cache"
-  },
-  {
-    "slug": "cakephp",
-    "name": "cakephp"
-  },
-  {
-    "slug": "cdn",
-    "name": "CDN"
-  },
-  {
-    "slug": "centos",
-    "name": "centos"
-  },
-  {
-    "slug": "certificate",
-    "name": "certificate"
-  },
-  {
-    "slug": "cf",
-    "name": "cf"
-  },
-  {
-    "slug": "cf7",
-    "name": "CF7"
-  },
-  {
-    "slug": "change",
-    "name": "change"
-  },
-  {
-    "slug": "check",
-    "name": "check"
-  },
-  {
-    "slug": "cli",
-    "name": "cli"
-  },
-  {
-    "slug": "clock",
-    "name": "clock"
-  },
-  {
-    "slug": "cloudflare",
-    "name": "Cloudflare"
+    "slug": "whm",
+    "name": "WHM"
   },
   {
     "slug": "cloudlinux",
-    "name": "cloudlinux"
-  },
-  {
-    "slug": "cmd",
-    "name": "cmd"
-  },
-  {
-    "slug": "code",
-    "name": "code"
-  },
-  {
-    "slug": "coldfusion",
-    "name": "coldfusion"
-  },
-  {
-    "slug": "command",
-    "name": "command"
-  },
-  {
-    "slug": "command-line",
-    "name": "command line"
-  },
-  {
-    "slug": "conf",
-    "name": "conf"
-  },
-  {
-    "slug": "configserver",
-    "name": "configserver"
-  },
-  {
-    "slug": "configserver-security-firewall",
-    "name": "ConfigServer Security & Firewall"
-  },
-  {
-    "slug": "connection",
-    "name": "connection"
-  },
-  {
-    "slug": "contact",
-    "name": "contact"
-  },
-  {
-    "slug": "contact-form",
-    "name": "contact form"
-  },
-  {
-    "slug": "control-panel",
-    "name": "control panel"
-  },
-  {
-    "slug": "cp",
-    "name": "cp"
-  },
-  {
-    "slug": "cpaenl",
-    "name": "cpaenl"
-  },
-  {
-    "slug": "cpanel",
-    "name": "cpanel"
-  },
-  {
-    "slug": "cphulk",
-    "name": "CPHulk"
-  },
-  {
-    "slug": "crack",
-    "name": "crack"
-  },
-  {
-    "slug": "cron",
-    "name": "cron"
-  },
-  {
-    "slug": "crond",
-    "name": "crond"
-  },
-  {
-    "slug": "cronjob",
-    "name": "cronjob"
-  },
-  {
-    "slug": "crontab",
-    "name": "crontab"
+    "name": "CloudLinux"
   },
   {
     "slug": "csf",
-    "name": "CSF"
-  },
-  {
-    "slug": "curl",
-    "name": "cURL"
-  },
-  {
-    "slug": "cve",
-    "name": "CVE"
-  },
-  {
-    "slug": "cwp",
-    "name": "cwp"
-  },
-  {
-    "slug": "cyberpanel",
-    "name": "cyberpanel"
-  },
-  {
-    "slug": "damn",
-    "name": "damn"
-  },
-  {
-    "slug": "database",
-    "name": "database"
-  },
-  {
-    "slug": "database-tagsdata-directory",
-    "name": "DATABASE TAGSDATA DIRECTORY"
-  },
-  {
-    "slug": "db",
-    "name": "db"
-  },
-  {
-    "slug": "dbo-sysprocesses",
-    "name": "dbo.sysprocesses"
-  },
-  {
-    "slug": "ddos",
-    "name": "ddos"
-  },
-  {
-    "slug": "debian",
-    "name": "debian"
-  },
-  {
-    "slug": "decode",
-    "name": "decode"
-  },
-  {
-    "slug": "delete",
-    "name": "delete"
-  },
-  {
-    "slug": "detect",
-    "name": "detect"
-  },
-  {
-    "slug": "devicemapper",
-    "name": "devicemapper"
-  },
-  {
-    "slug": "df",
-    "name": "df"
-  },
-  {
-    "slug": "dig",
-    "name": "dig"
-  },
-  {
-    "slug": "directadmin",
-    "name": "directadmin"
-  },
-  {
-    "slug": "disk",
-    "name": "disk"
-  },
-  {
-    "slug": "disk-usage",
-    "name": "disk usage"
-  },
-  {
-    "slug": "dns",
-    "name": "dns"
-  },
-  {
-    "slug": "dnssec",
-    "name": "DNSSEC"
-  },
-  {
-    "slug": "dom",
-    "name": "DOM"
-  },
-  {
-    "slug": "domain",
-    "name": "domain"
-  },
-  {
-    "slug": "domainkeys",
-    "name": "domainkeys"
-  },
-  {
-    "slug": "dos",
-    "name": "dos"
-  },
-  {
-    "slug": "dovecot",
-    "name": "dovecot"
-  },
-  {
-    "slug": "du",
-    "name": "du"
-  },
-  {
-    "slug": "dupeguru",
-    "name": "dupeguru"
-  },
-  {
-    "slug": "duties",
-    "name": "duties"
-  },
-  {
-    "slug": "dynamicdns",
-    "name": "DynamicDNS"
-  },
-  {
-    "slug": "easyapache",
-    "name": "easyapache"
-  },
-  {
-    "slug": "education",
-    "name": "education"
-  },
-  {
-    "slug": "email",
-    "name": "email"
-  },
-  {
-    "slug": "encode",
-    "name": "encode"
-  },
-  {
-    "slug": "error",
-    "name": "error"
-  },
-  {
-    "slug": "esxi",
-    "name": "esxi"
-  },
-  {
-    "slug": "exigrep",
-    "name": "exigrep"
-  },
-  {
-    "slug": "exim",
-    "name": "Exim"
-  },
-  {
-    "slug": "exploit",
-    "name": "Exploit"
-  },
-  {
-    "slug": "exploits",
-    "name": "exploits"
-  },
-  {
-    "slug": "explot",
-    "name": "explot"
-  },
-  {
-    "slug": "featured",
-    "name": "Featured"
-  },
-  {
-    "slug": "file",
-    "name": "file"
-  },
-  {
-    "slug": "find",
-    "name": "find"
+    "name": "CSF Firewall"
   },
   {
     "slug": "firewall",
     "name": "Firewall"
   },
   {
-    "slug": "floppy",
-    "name": "floppy"
-  },
-  {
-    "slug": "forking",
-    "name": "FORKING"
-  },
-  {
-    "slug": "fqdn",
-    "name": "FQDN"
-  },
-  {
-    "slug": "free",
-    "name": "free"
-  },
-  {
-    "slug": "frozen",
-    "name": "frozen"
-  },
-  {
-    "slug": "ftp",
-    "name": "FTP"
-  },
-  {
-    "slug": "ftps",
-    "name": "FTPS"
-  },
-  {
-    "slug": "git",
-    "name": "git"
-  },
-  {
-    "slug": "google",
-    "name": "google"
-  },
-  {
-    "slug": "greylisting",
-    "name": "greylisting"
-  },
-  {
-    "slug": "gridsome",
-    "name": "gridsome"
-  },
-  {
-    "slug": "gutenberg",
-    "name": "gutenberg"
-  },
-  {
-    "slug": "harddisk",
-    "name": "harddisk"
-  },
-  {
-    "slug": "hdparm",
-    "name": "hdparm"
-  },
-  {
-    "slug": "horde",
-    "name": "horde"
-  },
-  {
-    "slug": "hosting",
-    "name": "hosting"
-  },
-  {
-    "slug": "hostname",
-    "name": "hostname"
-  },
-  {
-    "slug": "how-to",
-    "name": "how to"
-  },
-  {
-    "slug": "htaccess",
-    "name": "htaccess"
-  },
-  {
-    "slug": "htapasswd",
-    "name": "htapasswd"
-  },
-  {
-    "slug": "html",
-    "name": "HTML"
-  },
-  {
-    "slug": "https",
-    "name": "https"
-  },
-  {
-    "slug": "iis",
-    "name": "IIS"
-  },
-  {
-    "slug": "image",
-    "name": "image"
-  },
-  {
-    "slug": "imagemagick",
-    "name": "ImageMagick"
-  },
-  {
-    "slug": "imagick",
-    "name": "imagick"
-  },
-  {
-    "slug": "imap",
-    "name": "imap"
-  },
-  {
-    "slug": "injection",
-    "name": "injection"
-  },
-  {
-    "slug": "inkjet-printers",
-    "name": "Inkjet Printers"
-  },
-  {
-    "slug": "innodb",
-    "name": "INNODB"
-  },
-  {
-    "slug": "install",
-    "name": "install"
-  },
-  {
-    "slug": "ios",
-    "name": "iOS"
-  },
-  {
-    "slug": "ip",
-    "name": "IP"
-  },
-  {
-    "slug": "ip-address",
-    "name": "IP address"
-  },
-  {
-    "slug": "iptables",
-    "name": "iptables"
-  },
-  {
-    "slug": "iso",
-    "name": "ISo"
-  },
-  {
-    "slug": "java",
-    "name": "java"
-  },
-  {
-    "slug": "javascript",
-    "name": "javascript"
-  },
-  {
-    "slug": "jetbackup",
-    "name": "jetbackup"
-  },
-  {
-    "slug": "jetbackup5",
-    "name": "jetbackup5"
-  },
-  {
-    "slug": "jetmongod",
-    "name": "jetmongod"
-  },
-  {
-    "slug": "job",
-    "name": "job"
-  },
-  {
-    "slug": "jquery",
-    "name": "jQuery"
-  },
-  {
-    "slug": "js",
-    "name": "js"
-  },
-  {
-    "slug": "kill",
-    "name": "kill"
-  },
-  {
-    "slug": "kill-sql-connections",
-    "name": "kill SQL connections"
-  },
-  {
-    "slug": "kill-the-connection",
-    "name": "kill the connection"
-  },
-  {
-    "slug": "label-printing",
-    "name": "Label Printing"
-  },
-  {
-    "slug": "laravel",
-    "name": "laravel"
-  },
-  {
-    "slug": "laser-printers",
-    "name": "Laser Printers"
-  },
-  {
-    "slug": "letsencrypt",
-    "name": "letsencrypt"
-  },
-  {
-    "slug": "lfd",
-    "name": "LFD"
-  },
-  {
-    "slug": "limit",
-    "name": "limit"
-  },
-  {
-    "slug": "link",
-    "name": "link"
-  },
-  {
-    "slug": "linux",
-    "name": "linux"
-  },
-  {
-    "slug": "litespeed",
-    "name": "LiteSpeed"
-  },
-  {
-    "slug": "local",
-    "name": "local"
-  },
-  {
-    "slug": "locate",
-    "name": "locate"
-  },
-  {
-    "slug": "log",
-    "name": "log"
-  },
-  {
-    "slug": "magento",
-    "name": "magento"
-  },
-  {
-    "slug": "mail",
-    "name": "mail"
-  },
-  {
-    "slug": "maildir",
-    "name": "maildir"
-  },
-  {
-    "slug": "mailer",
-    "name": "mailer"
-  },
-  {
-    "slug": "mailscanner",
-    "name": "mailscanner"
-  },
-  {
-    "slug": "malicious",
-    "name": "Malicious"
-  },
-  {
-    "slug": "malware",
-    "name": "malware"
-  },
-  {
-    "slug": "malware-wordpress",
-    "name": "Malware. WordPress"
-  },
-  {
-    "slug": "max_allowed_packet",
-    "name": "max_allowed_packet"
-  },
-  {
-    "slug": "mbox",
-    "name": "mbox"
-  },
-  {
-    "slug": "md5",
-    "name": "MD5"
-  },
-  {
-    "slug": "memcache",
-    "name": "memcache"
-  },
-  {
-    "slug": "memory",
-    "name": "memory"
-  },
-  {
-    "slug": "menuconfig",
-    "name": "menuconfig"
-  },
-  {
-    "slug": "metadata",
-    "name": "metadata"
-  },
-  {
-    "slug": "microsoft",
-    "name": "Microsoft"
-  },
-  {
-    "slug": "migrate",
-    "name": "migrate"
-  },
-  {
-    "slug": "minicom",
-    "name": "minicom"
-  },
-  {
-    "slug": "modsecurity",
-    "name": "ModSecurity"
-  },
-  {
-    "slug": "mod_rewrite",
-    "name": "mod_rewrite"
-  },
-  {
-    "slug": "mod_sec",
-    "name": "Mod_Sec"
-  },
-  {
-    "slug": "mod_userdir",
-    "name": "mod_userdir"
-  },
-  {
-    "slug": "mongo",
-    "name": "mongo"
-  },
-  {
-    "slug": "mongod",
-    "name": "mongod"
-  },
-  {
-    "slug": "mongodb",
-    "name": "mongodb"
-  },
-  {
-    "slug": "mount",
-    "name": "mount"
-  },
-  {
-    "slug": "murmurhash",
-    "name": "MURMURHASH"
-  },
-  {
-    "slug": "mysql",
-    "name": "MYSQL"
-  },
-  {
-    "slug": "mysqladmin",
-    "name": "mysqladmin"
-  },
-  {
-    "slug": "myth",
-    "name": "myth"
-  },
-  {
-    "slug": "new",
-    "name": "new"
-  },
-  {
-    "slug": "nginx",
-    "name": "NGINX"
-  },
-  {
-    "slug": "node",
-    "name": "node"
-  },
-  {
-    "slug": "node-js",
-    "name": "node.js"
-  },
-  {
-    "slug": "nodejs",
-    "name": "nodejs"
-  },
-  {
-    "slug": "novnc",
-    "name": "NoVNC"
-  },
-  {
-    "slug": "npm",
-    "name": "npm"
-  },
-  {
-    "slug": "nscd",
-    "name": "nscd"
-  },
-  {
-    "slug": "ojs",
-    "name": "ojs"
-  },
-  {
-    "slug": "opencart",
-    "name": "opencart"
-  },
-  {
-    "slug": "openpanel",
-    "name": "openpanel"
-  },
-  {
-    "slug": "optimisation",
-    "name": "OPTIMISATION"
-  },
-  {
-    "slug": "os",
-    "name": "os"
-  },
-  {
-    "slug": "pagination",
-    "name": "PAGINATION"
-  },
-  {
-    "slug": "parse-html",
-    "name": "PARSE HTML"
-  },
-  {
-    "slug": "partition",
-    "name": "partition"
-  },
-  {
-    "slug": "password",
-    "name": "password"
-  },
-  {
-    "slug": "pcntl_fork",
-    "name": "PCNTL_FORK"
-  },
-  {
-    "slug": "pgadmin",
-    "name": "pgAdmin"
-  },
-  {
-    "slug": "pg_activity",
-    "name": "pg_activity"
-  },
-  {
-    "slug": "photo",
-    "name": "photo"
-  },
-  {
-    "slug": "php",
-    "name": "PHP"
-  },
-  {
-    "slug": "php-ini",
-    "name": "php.ini"
-  },
-  {
-    "slug": "php5-fpm",
-    "name": "PHP5-FPM"
-  },
-  {
-    "slug": "phpmyadmin",
-    "name": "phpmyadmin"
-  },
-  {
-    "slug": "pid",
-    "name": "PID"
-  },
-  {
-    "slug": "plesk",
-    "name": "plesk"
-  },
-  {
-    "slug": "plugin",
-    "name": "plugin"
-  },
-  {
-    "slug": "pop",
-    "name": "pop"
-  },
-  {
-    "slug": "pop3",
-    "name": "POP3"
-  },
-  {
-    "slug": "port",
-    "name": "port"
+    "slug": "exim",
+    "name": "Exim"
   },
   {
     "slug": "postfix",
     "name": "Postfix"
   },
   {
-    "slug": "postgesql",
-    "name": "postgeSQL"
-  },
-  {
-    "slug": "postgre",
-    "name": "postgre"
-  },
-  {
-    "slug": "postgres",
-    "name": "postgres"
-  },
-  {
-    "slug": "postgresql",
-    "name": "postgresql"
-  },
-  {
-    "slug": "poweradmin",
-    "name": "poweradmin"
-  },
-  {
-    "slug": "powerdns",
-    "name": "powerdns"
-  },
-  {
-    "slug": "prestashop",
-    "name": "Prestashop"
-  },
-  {
-    "slug": "printer",
-    "name": "printer"
-  },
-  {
-    "slug": "process",
-    "name": "process"
-  },
-  {
-    "slug": "propagation",
-    "name": "propagation"
-  },
-  {
-    "slug": "proxmox",
-    "name": "Proxmox"
-  },
-  {
-    "slug": "proxy",
-    "name": "proxy"
-  },
-  {
-    "slug": "python",
-    "name": "python"
-  },
-  {
-    "slug": "queue",
-    "name": "queue"
-  },
-  {
-    "slug": "rbl",
-    "name": "RBL"
-  },
-  {
-    "slug": "rdate",
-    "name": "rdate"
-  },
-  {
-    "slug": "redis",
-    "name": "redis"
-  },
-  {
-    "slug": "register_globals",
-    "name": "register_globals"
-  },
-  {
-    "slug": "relay",
-    "name": "relay"
-  },
-  {
-    "slug": "remote",
-    "name": "remote"
-  },
-  {
-    "slug": "reset",
-    "name": "reset"
-  },
-  {
-    "slug": "restrict",
-    "name": "restrict"
-  },
-  {
     "slug": "roundcube",
-    "name": "roundcube"
+    "name": "Roundcube"
   },
   {
-    "slug": "samba",
-    "name": "Samba"
+    "slug": "zimbra",
+    "name": "Zimbra"
   },
   {
-    "slug": "schedule",
-    "name": "schedule"
-  },
-  {
-    "slug": "script",
-    "name": "script"
-  },
-  {
-    "slug": "secure",
-    "name": "secure"
-  },
-  {
-    "slug": "security",
-    "name": "security"
-  },
-  {
-    "slug": "selinux",
-    "name": "SELinux"
-  },
-  {
-    "slug": "sendmail",
-    "name": "sendmail"
-  },
-  {
-    "slug": "sendy",
-    "name": "SENDY"
-  },
-  {
-    "slug": "sentora",
-    "name": "sentora"
-  },
-  {
-    "slug": "seo",
-    "name": "SEO"
-  },
-  {
-    "slug": "server",
-    "name": "server"
-  },
-  {
-    "slug": "session",
-    "name": "session"
-  },
-  {
-    "slug": "sh",
-    "name": "sh"
-  },
-  {
-    "slug": "shell",
-    "name": "shell"
-  },
-  {
-    "slug": "shutdown",
-    "name": "shutdown"
-  },
-  {
-    "slug": "sitemap",
-    "name": "SITEMAP"
-  },
-  {
-    "slug": "sitepad",
-    "name": "sitepad"
-  },
-  {
-    "slug": "skills",
-    "name": "skills"
-  },
-  {
-    "slug": "slowloris",
-    "name": "slowloris"
-  },
-  {
-    "slug": "small",
-    "name": "small"
-  },
-  {
-    "slug": "sms",
-    "name": "sms"
+    "slug": "email",
+    "name": "Email"
   },
   {
     "slug": "smtp",
     "name": "SMTP"
   },
   {
-    "slug": "snippet",
-    "name": "snippet"
+    "slug": "spam",
+    "name": "Spam"
   },
   {
-    "slug": "softaculous",
-    "name": "softaculous"
+    "slug": "dns",
+    "name": "DNS"
   },
   {
-    "slug": "spade",
-    "name": "spade"
+    "slug": "bind",
+    "name": "BIND"
   },
   {
-    "slug": "sql",
-    "name": "sql"
+    "slug": "nginx",
+    "name": "Nginx"
   },
   {
-    "slug": "sql-connections",
-    "name": "SQL connections"
+    "slug": "apache",
+    "name": "Apache"
   },
   {
-    "slug": "sql-processes",
-    "name": "sql processes"
+    "slug": "htaccess",
+    "name": ".htaccess"
   },
   {
-    "slug": "sql-server",
-    "name": "SQL Server"
+    "slug": "litespeed",
+    "name": "LiteSpeed"
   },
   {
-    "slug": "sql-server-2005",
-    "name": "SQL Server 2005"
+    "slug": "tomcat",
+    "name": "Tomcat"
   },
   {
-    "slug": "sql-server-2008",
-    "name": "SQL Server 2008"
+    "slug": "php",
+    "name": "PHP"
   },
   {
-    "slug": "sql-server-2008-r2",
-    "name": "SQL Server 2008 R2"
+    "slug": "php-fpm",
+    "name": "PHP-FPM"
   },
   {
-    "slug": "sql-server-scripts",
-    "name": "SQL Server Scripts"
+    "slug": "nodejs",
+    "name": "Node.js"
   },
   {
-    "slug": "sql10",
-    "name": "SQL10"
+    "slug": "python",
+    "name": "Python"
+  },
+  {
+    "slug": "wordpress",
+    "name": "WordPress"
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL"
+  },
+  {
+    "slug": "mariadb",
+    "name": "MariaDB"
+  },
+  {
+    "slug": "phpmyadmin",
+    "name": "phpMyAdmin"
+  },
+  {
+    "slug": "ssl",
+    "name": "SSL/TLS"
+  },
+  {
+    "slug": "letsencrypt",
+    "name": "Let's Encrypt"
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare"
   },
   {
     "slug": "ssh",
     "name": "SSH"
   },
   {
-    "slug": "ssl",
-    "name": "ssl"
+    "slug": "ftp",
+    "name": "FTP & SFTP"
   },
   {
-    "slug": "storing-md5-values",
-    "name": "Storing MD5 Values"
+    "slug": "cron",
+    "name": "Cron jobs"
   },
   {
-    "slug": "svg",
-    "name": "SVG"
+    "slug": "bash",
+    "name": "Bash scripting"
   },
   {
-    "slug": "swat",
-    "name": "SWAT"
+    "slug": "proxmox",
+    "name": "Proxmox"
   },
   {
-    "slug": "sysadmin",
-    "name": "sysadmin"
-  },
-  {
-    "slug": "system-admin",
-    "name": "system admin"
-  },
-  {
-    "slug": "system-administrator",
-    "name": "system administrator"
-  },
-  {
-    "slug": "table",
-    "name": "table"
-  },
-  {
-    "slug": "telnet",
-    "name": "telnet"
-  },
-  {
-    "slug": "terminating-sql-processes",
-    "name": "Terminating SQL processes"
-  },
-  {
-    "slug": "the-kill-takes-connections",
-    "name": "the kill takes connections"
-  },
-  {
-    "slug": "theme",
-    "name": "theme"
-  },
-  {
-    "slug": "time",
-    "name": "time"
-  },
-  {
-    "slug": "tip",
-    "name": "tip"
-  },
-  {
-    "slug": "tls",
-    "name": "tls"
-  },
-  {
-    "slug": "to-finalizing-the-transaction",
-    "name": "to finalizing the transaction"
-  },
-  {
-    "slug": "to-terminate-sql-connections",
-    "name": "to terminate SQL connections"
-  },
-  {
-    "slug": "tomcat",
-    "name": "tomcat"
-  },
-  {
-    "slug": "tool",
-    "name": "tool"
-  },
-  {
-    "slug": "tor",
-    "name": "tor"
-  },
-  {
-    "slug": "traceroute",
-    "name": "traceroute"
-  },
-  {
-    "slug": "transfer",
-    "name": "transfer"
-  },
-  {
-    "slug": "truncate",
-    "name": "truncate"
-  },
-  {
-    "slug": "tsql",
-    "name": "TSQL"
+    "slug": "centos",
+    "name": "CentOS"
   },
   {
     "slug": "ubuntu",
-    "name": "ubuntu"
+    "name": "Ubuntu"
   },
   {
-    "slug": "udp",
-    "name": "UDP"
-  },
-  {
-    "slug": "ups",
-    "name": "ups"
-  },
-  {
-    "slug": "url",
-    "name": "url"
-  },
-  {
-    "slug": "url-shortener",
-    "name": "URL SHORTENER"
-  },
-  {
-    "slug": "varnish",
-    "name": "varnish"
-  },
-  {
-    "slug": "version",
-    "name": "version"
-  },
-  {
-    "slug": "vesta",
-    "name": "vesta"
-  },
-  {
-    "slug": "vestacp",
-    "name": "vestacp"
-  },
-  {
-    "slug": "vhosts",
-    "name": "vhosts"
-  },
-  {
-    "slug": "vim",
-    "name": "vim"
-  },
-  {
-    "slug": "virtual-machine",
-    "name": "virtual machine"
-  },
-  {
-    "slug": "virtualbox",
-    "name": "virtualbox"
-  },
-  {
-    "slug": "virtualizor",
-    "name": "virtualizor"
-  },
-  {
-    "slug": "virus",
-    "name": "virus"
-  },
-  {
-    "slug": "vm",
-    "name": "vm"
-  },
-  {
-    "slug": "vmdk",
-    "name": "vmdk"
-  },
-  {
-    "slug": "vmware",
-    "name": "vmware"
-  },
-  {
-    "slug": "vnc",
-    "name": "VNC"
-  },
-  {
-    "slug": "vsphere",
-    "name": "vsphere"
-  },
-  {
-    "slug": "vulnerabilities",
-    "name": "vulnerabilities"
-  },
-  {
-    "slug": "vulnerability",
-    "name": "vulnerability"
-  },
-  {
-    "slug": "webdisk",
-    "name": "webdisk"
-  },
-  {
-    "slug": "webmail",
-    "name": "webmail"
-  },
-  {
-    "slug": "whitelist",
-    "name": "Whitelist"
-  },
-  {
-    "slug": "whm",
-    "name": "whm"
-  },
-  {
-    "slug": "whmcs",
-    "name": "WHMCS"
+    "slug": "debian",
+    "name": "Debian"
   },
   {
     "slug": "windows",
-    "name": "windows"
+    "name": "Windows"
   },
   {
-    "slug": "windows-10",
-    "name": "windows 10"
+    "slug": "backups",
+    "name": "Backups"
   },
   {
-    "slug": "wordpress",
-    "name": "wordpress"
+    "slug": "jetbackup",
+    "name": "JetBackup"
   },
   {
-    "slug": "wp",
-    "name": "wp"
+    "slug": "malware",
+    "name": "Malware"
   },
   {
-    "slug": "wso",
-    "name": "WSO"
+    "slug": "security",
+    "name": "Security"
   },
   {
-    "slug": "xfs",
-    "name": "xfs"
+    "slug": "ddos",
+    "name": "DDoS"
   },
   {
-    "slug": "xinetd",
-    "name": "xinetd"
+    "slug": "modsecurity",
+    "name": "ModSecurity"
   },
   {
-    "slug": "xml",
-    "name": "XML"
+    "slug": "disk-space",
+    "name": "Disk space & inodes"
   },
   {
-    "slug": "xmlrpc-php",
-    "name": "xmlrpc.php"
+    "slug": "logs",
+    "name": "Logs"
   },
   {
-    "slug": "yum",
-    "name": "yum"
+    "slug": "networking",
+    "name": "Networking"
   },
   {
-    "slug": "zimbra",
-    "name": "zimbra"
+    "slug": "permissions",
+    "name": "File permissions"
   },
   {
-    "slug": "zone",
-    "name": "zone"
+    "slug": "git",
+    "name": "Git"
+  },
+  {
+    "slug": "softaculous",
+    "name": "Softaculous"
+  },
+  {
+    "slug": "printers",
+    "name": "Printers"
   }
 ]

@@ -4,6 +4,7 @@ description: "Here are my top 10 du commands with examples: Disk usage for all f
 date: "2021-07-07T18:22:54+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/07/du9.png"
+tags: ["Disk space & inodes"]
 ---
 
 Here are my top 10 du commands with examples:

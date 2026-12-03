@@ -4,7 +4,6 @@ description: "MySQL: ERROR 1153 (08S01): Got a packet bigger than 'max_allowed_p
 date: "2023-02-17T11:14:41+00:00"
 updated: "2023-02-18T12:04:31+00:00"
 categories: ["mysql"]
-tags: ["max_allowed_packet"]
 image: "/blog/media/2023/02/chrome_g99zpa8bdB.png"
 ---
 

@@ -5,6 +5,7 @@ date: "2018-03-06T15:20:00+00:00"
 updated: "2021-03-06T15:23:24+00:00"
 categories: ["iis"]
 image: "/blog/media/2021/03/iis-server-certificate.png"
+tags: ["SSL/TLS"]
 ---
 
 Here is how to delete SSL certificate in IIS:

@@ -4,7 +4,6 @@ description: "To completely remove jQuery from your WordPress website add the fo
 date: "2021-02-19T20:52:00+00:00"
 updated: "2021-03-06T08:49:15+00:00"
 categories: ["wp"]
-tags: ["jQuery"]
 image: "/blog/media/2021/01/jquery.jpeg"
 ---
 

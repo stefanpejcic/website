@@ -4,7 +4,7 @@ description: "First log into Poweradmin and click on Add master zone: In this ex
 date: "2026-04-27T12:43:12+00:00"
 updated: "2026-07-05T19:06:46+00:00"
 categories: ["linux"]
-tags: ["poweradmin", "powerdns"]
+tags: ["DNS"]
 image: "/blog/media/2022/06/chrome_jlFx5SHChc.png"
 ---
 

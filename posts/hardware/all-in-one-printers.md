@@ -3,7 +3,7 @@ title: "🖨️ All in One Printers"
 description: "Most computer users want to be able to print out documents, photos or other types of material, but it is also common to require other types of peripheral…"
 date: "2021-01-03T13:09:36+00:00"
 categories: ["hardware"]
-tags: ["printer"]
+tags: ["Printers"]
 image: "/blog/media/2021/01/printer-1910685_1280.png"
 ---
 

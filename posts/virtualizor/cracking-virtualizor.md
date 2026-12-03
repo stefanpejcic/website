@@ -4,7 +4,6 @@ description: "Virtualizor has a license verification function inside: content is
 date: "2019-11-29T12:25:00+00:00"
 updated: "2022-12-02T16:53:42+00:00"
 categories: ["virtualizor", "linux"]
-tags: ["crack", "virtualizor"]
 ---
 
 Virtualizor has a license verification function inside:

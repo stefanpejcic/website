@@ -4,7 +4,7 @@ description: "After installing LiteSpeed in our server, new uploads in WordPress
 date: "2021-02-19T20:30:53+00:00"
 updated: "2021-03-06T08:49:27+00:00"
 categories: ["cp", "linux"]
-tags: ["cpanel", "error", "Firewall", "LiteSpeed", "ModSecurity", "Mod_Sec"]
+tags: ["ModSecurity", "LiteSpeed"]
 image: "/blog/media/2021/02/suexec.png"
 ---
 

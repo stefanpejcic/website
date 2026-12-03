@@ -6,6 +6,7 @@ date: "2021-03-17T20:55:00+00:00"
 updated: "2022-11-28T11:05:20+00:00"
 categories: ["wp"]
 image: "/blog/media/2021/03/wordpress-cleanup-1.jpg"
+tags: ["Malware", "Backups", "Security", "File permissions", "cPanel"]
 ---
 
 Is your website loading slowly? Redirects? Popups? Can’t login? Strange folders? Files with weird names? Huge number of failed/deferred emails that you didn’t even send?

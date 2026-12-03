@@ -4,7 +4,6 @@ description: "Simply open the php.ini file and remove the bad directive (in my c
 date: "2021-10-14T18:40:00+00:00"
 updated: "2021-12-23T10:34:23+00:00"
 categories: ["php"]
-tags: ["apache", "cpanel", "linux", "PHP", "php.ini", "register_globals"]
 image: "/blog/media/2021/09/notepad_dz3IcnBzXZ.png"
 ---
 

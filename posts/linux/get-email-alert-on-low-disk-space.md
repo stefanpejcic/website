@@ -3,7 +3,7 @@ title: "Get Email Alert on low Disk Space"
 description: "Here is a small script that will send you an email when the disk usage rises above the percentage specified by the THRESHOLD variable."
 date: "2021-01-03T12:03:06+00:00"
 categories: ["linux"]
-tags: ["alert", "centos", "cron", "disk", "disk usage", "ubuntu"]
+tags: ["Disk space & inodes", "Email"]
 image: "/blog/media/2021/01/email-3249062_1280.png"
 ---
 

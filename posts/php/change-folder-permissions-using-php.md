@@ -5,6 +5,7 @@ date: "2022-02-22T13:13:00+00:00"
 updated: "2022-01-01T13:23:23+00:00"
 categories: ["php"]
 image: "/blog/media/2022/01/fixpermsphp.png"
+tags: ["File permissions", "FTP & SFTP"]
 ---
 
 Sometimes it’s useful to enable visitors to your site to upload content, for example, photos, which can then be displayed on the site.

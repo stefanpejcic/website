@@ -5,6 +5,7 @@ date: "2022-04-08T10:03:00+00:00"
 updated: "2022-04-15T15:20:44+00:00"
 categories: ["drupal", "cp"]
 image: "/blog/media/2022/03/image-14.png"
+tags: ["Softaculous"]
 ---
 
 The following problem appears after installing Drupal 9.3.7 using the Softaculous auto installation and entering into the administrator area: *The website encountered an unexpected error. Please try again later.*

@@ -5,6 +5,7 @@ date: "2020-12-24T17:39:00+00:00"
 updated: "2021-03-14T17:43:34+00:00"
 categories: ["plesk"]
 image: "/blog/media/2021/03/php74.png"
+tags: ["PHP"]
 ---
 
 To list available PHP versions to install run

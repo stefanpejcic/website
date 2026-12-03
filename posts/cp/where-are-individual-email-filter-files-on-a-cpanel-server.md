@@ -4,6 +4,7 @@ description: "Recently I did an article on Where are autoresponders and forwarde
 date: "2022-06-20T18:39:15+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/06/chrome_7KylPVg1w7.png"
+tags: ["Email"]
 ---
 
 Recently I did an article on [Where are autoresponders and forwarders files on a cPanel server](/blog/cp/where-are-autoresponders-and-forwarders-files-on-a-cpanel-server/) but what about email filters?

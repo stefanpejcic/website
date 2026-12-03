@@ -4,7 +4,7 @@ description: "I have an SMS booking app running on Ubuntu and will be setting up
 date: "2023-03-22T10:19:56+00:00"
 updated: "2023-02-24T09:50:46+00:00"
 categories: ["linux"]
-tags: ["minicom", "sms"]
+tags: ["Ubuntu", "Debian"]
 image: "/blog/media/2022/05/modem-unlocker-huawei.png"
 ---
 

@@ -5,6 +5,7 @@ date: "2022-04-04T08:32:00+00:00"
 updated: "2022-03-14T08:56:14+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/03/image-23.png"
+tags: ["Email"]
 ---
 
 On cPanel emails are stored by default in Maildir format where each email is stored as a separate file in the /home/user/mail/domain/email//cur directory. On older systems and even cPanel in the past used Mbox format as the default where many emails are stored in the same file on the server. Even today, some servers still use it and the following error happened when trying to move/delete email that are stored in a corrupt mbox file:

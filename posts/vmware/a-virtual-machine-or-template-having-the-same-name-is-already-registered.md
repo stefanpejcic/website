@@ -5,7 +5,6 @@ description: "How to solve A virtual machine or template having the same name is
 date: "2020-07-11T14:51:35+00:00"
 updated: "2020-08-06T08:08:54+00:00"
 categories: ["vmware"]
-tags: ["error", "esxi", "virtual machine", "vm", "vmdk", "vmware", "vsphere"]
 image: "/blog/media/2020/07/VMware-featured-2100x1200-1.jpg"
 ---
 

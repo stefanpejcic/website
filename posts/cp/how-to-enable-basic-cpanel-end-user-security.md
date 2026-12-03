@@ -5,6 +5,7 @@ date: "2014-08-13T06:26:00+00:00"
 updated: "2022-08-12T10:37:59+00:00"
 categories: ["cp"]
 image: "/blog/media/2022/08/image-32.png"
+tags: ["Security", "SSL/TLS", "WHM"]
 ---
 
 As much as you are concerned about the security of your servers, your end users are likely just as concerned about what measures you have in place to protect their accounts against hacking attempts and unauthorized access. The following tips will help you increase your server’s security for end users, for both cPanel and FTP.

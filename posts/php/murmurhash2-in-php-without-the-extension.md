@@ -4,7 +4,6 @@ description: "Murmurhash is a nice and speedy hashing algorithm that is handy fo
 date: "2016-01-18T19:11:00+00:00"
 updated: "2021-01-18T19:17:31+00:00"
 categories: ["php"]
-tags: ["MURMURHASH", "PHP"]
 image: "/blog/media/2021/01/what-is-php-3-1.png"
 ---
 

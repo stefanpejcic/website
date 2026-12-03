@@ -4,6 +4,7 @@ description: "In this document i write down the steps i’ve used to create a lo
 date: "2021-01-16T17:47:53+00:00"
 categories: ["linux"]
 image: "/blog/media/2021/01/mirror.jpg"
+tags: ["Ubuntu", "Nginx", "Postfix", "Debian", "Networking"]
 ---
 
 If you need to update more than one Ubuntu based Workstation or Server on a regular base, it can save you a good amount of bandwidth if you provide new packages and updates through a local Ubuntu mirror. In this document i write down the steps i’ve used to create one, based on Ubuntu 10.04 LTS, apt-mirror and the NGINX webserver.
