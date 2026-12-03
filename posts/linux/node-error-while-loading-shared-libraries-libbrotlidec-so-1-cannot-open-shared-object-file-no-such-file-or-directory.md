@@ -14,5 +14,5 @@ node: error while loading shared libraries: libbrotlidec.so.1: cannot open share
 Solution:
 
 ```
-yum install broccoli
+yum install brotli
 ```
