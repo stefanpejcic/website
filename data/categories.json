@@ -138,12 +138,6 @@
     "description": "MySQL is an open-source relational database management system. A relational database organizes data into one or more data tables in which data types may be related to each other; these relations help structure the data.\r\n\r\nIt's free and open-source software under the terms of the GNU License, and is also available under a variety of proprietary licenses.\r\n<p style=\"text-align: right;\"><a href=\"https://www.mysql.com/\">www.mysql.com</a></p>"
   },
   {
-    "slug": "networking",
-    "name": "Networking",
-    "parent": "hardware",
-    "description": ""
-  },
-  {
     "slug": "nginx",
     "name": "NGINX",
     "parent": "",

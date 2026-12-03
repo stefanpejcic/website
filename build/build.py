@@ -712,6 +712,19 @@ def main():
                      f'<meta http-equiv="refresh" content="0; url={e(target)}" /></head>'
                      f'<body><p>Moved to <a href="{e(target)}">{e(to)}</a>.</p></body></html>')
 
+    # deleted posts (thin or broken WordPress leftovers) point at their category
+    redirects = ROOT / 'data/post-redirects.json'
+    if redirects.exists():
+        for old, target in json.loads(redirects.read_text(encoding='utf-8')).items():
+            f = OUT / old / 'index.html'
+            if f.exists():
+                continue
+            to = SITE + target
+            write(f, f'<!doctype html><html lang="en"><head><meta charset="utf-8" /><title>Moved</title>'
+                     f'<link rel="canonical" href="{e(to)}" /><meta name="robots" content="noindex,follow" />'
+                     f'<meta http-equiv="refresh" content="0; url={e(target)}" /></head>'
+                     f'<body><p>Moved to <a href="{e(target)}">{e(to)}</a>.</p></body></html>')
+
     # GitHub Pages serves /404.html for every missing path
     write(OUT / '404.html', layout({
         'title': f'Page not found · {NAME}', 'desc': 'This page does not exist.', 'url': DST + '/', 'robots': 'noindex,follow', 'image': BLOG_OG,

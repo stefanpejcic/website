@@ -644,12 +644,6 @@
     "categories": []
   },
   {
-    "slug": "printers",
-    "name": "Printers",
-    "match": "\\bprinters?\\b|\\binkjet\\b|\\btoner\\b",
-    "categories": []
-  },
-  {
     "slug": "ups",
     "name": "UPS",
     "match": "\\bUPS\\b|\\bapcupsd\\b|\\bNUT\\b",
