@@ -3,6 +3,8 @@ title: "WP CLI CheatSheet"
 description: "WP-CLI is the command-line interface for WordPress. You can update plugins, configure multisite installs, and much more, without using a web browser. Here…"
 date: "2021-03-13T18:55:53+00:00"
 updated: "2022-08-13T10:03:47+00:00"
+categories: ["cheatsheets", "wp"]
+tags: ["Cheat sheet", "WordPress"]
 ---
 
 [WP-CLI](https://wp-cli.org/) is the command-line interface for [WordPress](/blog/category/wp/). You can update plugins, configure multisite installs, and much more, without using a web browser.

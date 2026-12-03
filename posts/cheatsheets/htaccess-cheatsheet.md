@@ -3,6 +3,8 @@ title: ".htaccess CheatSheet"
 description: "All the important Apache .htaccess web server rules and config options Rewrite and Redirection (Note: It is assumed that you have `mod_rewrite` installed…"
 date: "2022-08-13T09:41:04+00:00"
 updated: "2022-08-25T13:22:30+00:00"
+categories: ["cheatsheets", "apache"]
+tags: ["Cheat sheet", ".htaccess", "Apache"]
 ---
 
 All the important Apache .htaccess web server rules and config options

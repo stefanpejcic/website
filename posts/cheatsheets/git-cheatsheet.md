@@ -3,6 +3,8 @@ title: "Git CheatSheet"
 description: "This is a practical git tutorial for beginner, focus on the commands that are used daily by every programmer. Related: Complete guide to Git in cPanel SVN…"
 date: "2020-07-18T19:46:38+00:00"
 updated: "2022-08-13T09:58:07+00:00"
+categories: ["cheatsheets", "linux"]
+tags: ["Cheat sheet", "Git"]
 ---
 
 ![](/blog/media/2020/07/1280px-Git-logo.svg-1024x428.png)

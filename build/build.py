@@ -58,10 +58,9 @@ EXT_ICON = ('<svg class="ext-icon" xmlns="http://www.w3.org/2000/svg" width="1em
             '<path d="M777.3 201.3a32 32 0 0 1 45.4 45.4l-544 544a32 32 0 0 1-45.4-45.4z"/></svg>')
 
 FOOT_LINKS = ('<a href="/blog/">Blog</a>'
-              '<a href="https://github.com/stefanpejcic" target="_blank" rel="me noopener">GitHub</a>'
-              '<a href="https://www.linkedin.com/in/stefan-pejcic" target="_blank" rel="me noopener">LinkedIn</a>'
               '<a href="mailto:stefan@pejcic.rs">Email</a>'
-              '<a href="/blog/feed.xml">RSS</a>')
+              '<a href="/blog/feed.xml">RSS</a>'
+              '<a href="/blog/disclaimer/">Disclaimer</a>')
 
 
 def e(s):
@@ -116,6 +115,21 @@ def headings(body):
 
     body = re.sub(r'<h([23])([^>]*)>(.*?)</h\1>', rep, body, flags=re.S)
     return body, toc
+
+
+def code_anchors(body):
+    """Give every <pre> an id (code-1, code-2, ...) and return the code text of each, for the snippet search."""
+    snips = []
+
+    def rep(m):
+        text = html.unescape(re.sub(r'<[^>]+>', '', m.group(2))).strip()
+        n = len(snips) + 1
+        snips.append({'id': f'code-{n}', 'text': text})
+        attrs = m.group(1) if 'id=' in m.group(1) else m.group(1) + f' id="code-{n}"'
+        return f'<pre{attrs}>{m.group(2)}</pre>'
+
+    body = re.sub(r'<pre(\b[^>]*)>(.*?)</pre>', rep, body, flags=re.S)
+    return body, snips
 
 
 def fill_alt(body, title):
@@ -264,6 +278,7 @@ def load():
             body = MD.convert(text)
             title = meta['title']
             body, toc = headings(body)
+            body, snips = code_anchors(body)
             body = wrap_tables(sized_images(lazy_images(fill_alt(body, title))))
             pub = parse_date(meta['date'])
             upd = parse_date(meta['updated']) if meta.get('updated') else pub
@@ -281,7 +296,7 @@ def load():
                 'body': body, 'toc': toc, 'words': len(txt.split()),
                 'pub': pub, 'upd': upd, 'cats': [cat_by[s] for s in cslugs],
                 'cat': cat_by[cslugs[0]] if cslugs else None, 'tags': tags,
-                'image': meta.get('image', ''), 'md': text,
+                'image': meta.get('image', ''), 'md': text, 'snips': snips,
             })
     items.sort(key=lambda i: i['pub'], reverse=True)
     return items, cats, cat_by
@@ -369,6 +384,7 @@ def layout(a, v):
   </div>
 </footer>
 <script src="/blog/assets/blog.js?v={v["blog"]}" defer></script>
+<script src="/blog/assets/palette.js?v={v["blog"]}" defer></script>
 </body>
 </html>
 '''
@@ -419,19 +435,18 @@ def cat_ancestors(c, cat_by):
 
 def build_post(it, posts, cat_by, v):
     is_post = it['kind'] == 'post'
-    cr = [('Home', SITE + '/'), ('Blog', DST + '/')]
+    # pages (Disclaimer, the cheat sheet index) are site pages like About: no Blog crumb, byline or author box
+    cr = [('Home', SITE + '/')] + ([('Blog', DST + '/')] if is_post else [])
     if it['cat']:
         cr += [(c['name'], c['url']) for c in cat_ancestors(it['cat'], cat_by)] + [(it['cat']['name'], it['cat']['url'])]
     cr.append((it['title'], it['url']))
     updated = (it['upd'] - it['pub']).total_seconds() > 86400
-    meta = '<div class="meta">By <a href="/about" rel="author">' + NAME + '</a>'
+    meta = ''
     if is_post:
-        meta += f' · <time datetime="{it["pub"].isoformat()}">{fmt_date(it["pub"])}</time>'
-    if updated:
-        meta += f' · Updated <time datetime="{it["upd"].isoformat()}">{fmt_date(it["upd"])}</time>'
-    if is_post:
-        meta += f' · {max(1, round(it["words"] / 200))} min read'
-    meta += '</div>'
+        meta = ('<div class="meta">By <a href="/about" rel="author">' + NAME + '</a>'
+                f' · <time datetime="{it["pub"].isoformat()}">{fmt_date(it["pub"])}</time>'
+                + (f' · Updated <time datetime="{it["upd"].isoformat()}">{fmt_date(it["upd"])}</time>' if updated else '')
+                + f' · {max(1, round(it["words"] / 200))} min read</div>')
     chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
 
     toc = ''
@@ -464,7 +479,7 @@ def build_post(it, posts, cat_by, v):
         n = older_same[0] if older_same else (posts[idx + 1] if idx + 1 < len(posts) else None)
         nxt = rel_url(n['url']) if n else ''
 
-    author = ('<aside class="author-box"><img src="/assets/stefanpejcic_cropped.jpg" alt="' + NAME + '" width="72" height="72" loading="lazy" />'
+    author = '' if not is_post else ('<aside class="author-box"><img src="/assets/stefanpejcic_cropped.jpg" alt="' + NAME + '" width="72" height="72" loading="lazy" />'
               '<div><p class="name"><a href="/about" rel="author">' + NAME + '</a></p>'
               '<p>Sysadmin and co-founder of <a href="https://openpanel.com/?utm_source=pejcic.rs" rel="noopener">OpenPanel</a>, with more than a decade in web hosting, Linux servers and WordPress. Everything here was solved on real production servers.</p>'
               '<p class="links"><a href="/about">About</a> · <a href="https://github.com/stefanpejcic" rel="me noopener">GitHub</a> · <a href="https://www.linkedin.com/in/stefan-pejcic" rel="me noopener">LinkedIn</a> · <a href="mailto:stefan@pejcic.rs">Email</a></p></div></aside>')
@@ -586,9 +601,13 @@ def main():
         shutil.rmtree(OUT)
     # the static site (home, about, projects) and its assets
     shutil.copytree(ROOT / 'site', OUT)
+    v = {'blog': hashlib.md5(b''.join((ROOT / 'build/assets' / f).read_bytes() for f in ('blog.css', 'blog.js', 'palette.js'))).hexdigest()[:8],
+         'refresh': hashlib.md5((ROOT / 'site/assets/refresh.css').read_bytes()).hexdigest()[:8]}
     # Home, About and Websites are one Alpine page. Each route gets its own file (GitHub Pages has no
     # rewrites) with its own title, description, canonical URL and Open Graph card.
     spa = (OUT / 'index.html').read_text(encoding='utf-8')
+    # the search palette (/ or Ctrl+K) works on these pages too
+    spa = spa.replace('</body>', f'<script src="/blog/assets/palette.js?v={v["blog"]}" defer></script>\n</body>', 1)
     routes = {
         '': ('Stefan Pejčić · Sysadmin & OpenPanel co-founder',
              'Co-founder of OpenPanel and a sysadmin with more than a decade in web hosting, Linux servers and WordPress.',
@@ -631,8 +650,6 @@ def main():
         write(OUT / route / 'index.html', page)
     shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
     shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
-    v = {'blog': hashlib.md5((ROOT / 'build/assets/blog.css').read_bytes() + (ROOT / 'build/assets/blog.js').read_bytes()).hexdigest()[:8],
-         'refresh': hashlib.md5((ROOT / 'site/assets/refresh.css').read_bytes()).hexdigest()[:8]}
 
     items, cats, cat_by = load()
     posts = [i for i in items if i['kind'] == 'post']
@@ -656,7 +673,7 @@ def main():
         'base': DST + '/', 'h1': 'Blog', 'og': BLOG_OG, 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
         'desc': 'Practical fixes for Linux servers, cPanel/WHM, OpenPanel, WordPress, MySQL, Exim and web servers, from a sysadmin with more than a decade in web hosting.',
         'intro': f'<p class="site-description">{e(TAGLINE)}</p>',
-        'extra': (f'<div class="search"><input type="search" id="blog-search" placeholder="Search {len(posts)} posts…" aria-label="Search posts" autocomplete="off" /></div>'
+        'extra': (f'<div class="search"><input type="search" id="blog-search" placeholder="Search {len(posts)} posts… (press / to search commands too)" aria-label="Search posts" autocomplete="off" /></div>'
                   f'<div class="tags cat-chips">{chips}</div>'),
         'crumbs': [('Home', SITE + '/'), ('Blog', DST + '/')]}, posts, v)
 
@@ -706,6 +723,10 @@ def main():
     write(OUT / 'blog/search.json', json.dumps(
         [{'t': p['title'], 'u': rel_url(p['url']), 'd': p['desc'], 'c': p['cat']['name'] if p['cat'] else '',
           'k': ' '.join(t['name'] for t in p['tags'])} for p in posts], ensure_ascii=False, separators=(',', ':')))
+    # every code block, for the command search in the palette (/ or Ctrl+K on any page)
+    write(OUT / 'blog/snippets.json', json.dumps(
+        [{'t': p['title'], 'u': rel_url(p['url']) + '#' + s['id'], 'x': s['text'][:1500]}
+         for p in posts for s in p['snips'] if len(s['text']) >= 3], ensure_ascii=False, separators=(',', ':')))
 
     now = dt.datetime.now(dt.timezone.utc)
     rss = ['<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
@@ -750,7 +771,7 @@ def main():
         lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in lst]
     pg = [i for i in items if i['kind'] == 'page']
     if pg:
-        lines.append('\n## Cheat sheets and pages\n')
+        lines.append('\n## Pages\n')
         lines += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in pg]
     write(OUT / 'blog/llms.txt', '\n'.join(lines) + '\n')
     full = [f'# {NAME} · Sysadmin Blog: all posts\n',
@@ -785,7 +806,7 @@ def main():
     root += [f'- [{c["name"]}]({c["url"]}): {counts[c["slug"]]} posts' for c in shown[:14]]
     root.append('\n## Most-read guides\n')
     root += [f'- [{md_link(by_slug[s]["title"])}]({by_slug[s]["url"]}): {by_slug[s]["desc"]}' for s in featured if s in by_slug]
-    cs = [p for p in pg if '/cheatsheets/' in p['url']]
+    cs = [p for p in posts if p['cat'] and p['cat']['slug'] == 'cheatsheets']
     if cs:
         root.append('\n## Cheat sheets\n')
         root += [f'- [{md_link(p["title"])}]({p["url"]}): {p["desc"]}' for p in cs]

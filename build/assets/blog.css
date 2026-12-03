@@ -111,6 +111,7 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
   padding: .12rem .4rem; border-radius: .3rem; border: 1px solid rgb(70 70 70);
 }
 .prose .code-block { position: relative; }
+.prose pre[id] { scroll-margin-top: 6rem; }
 .prose pre {
   font-family: var(--mono); font-size: .85rem; line-height: 1.6; color: rgb(220 220 220);
   background: #0b0b0b; border: 1px solid rgb(60 60 60); border-radius: .5rem; padding: 1rem 1.1rem; overflow-x: auto; white-space: pre;

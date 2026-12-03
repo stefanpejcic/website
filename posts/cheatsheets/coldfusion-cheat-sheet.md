@@ -3,6 +3,8 @@ title: "ColdFusion Cheat Sheet"
 description: "This is a quick and dirty cheatsheet for Adobe ColdFusion 10+, many snippets can be used on the older version. Set Variables Use cfset to create a…"
 date: "2020-07-12T07:01:00+00:00"
 updated: "2022-08-13T09:47:33+00:00"
+categories: ["cheatsheets", "cf"]
+tags: ["Cheat sheet"]
 ---
 
 This is a quick and dirty cheatsheet for Adobe [C](/blog/category/vmware/)oldFusion 10+, many snippets can be used on the older version.

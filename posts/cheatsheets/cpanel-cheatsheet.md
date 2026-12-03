@@ -3,6 +3,8 @@ title: "cPanel CheatSheet"
 description: "This is a practical cPanel cheatsheet for beginners, with focus on the commands that may be useful to new sysadmins. Basic Setup Install Installatron…"
 date: "2020-11-15T08:25:30+00:00"
 updated: "2022-08-13T09:52:36+00:00"
+categories: ["cheatsheets", "cp"]
+tags: ["Cheat sheet", "cPanel", "WHM"]
 ---
 
 This is a practical cPanel cheatsheet for beginners, with focus on the commands that may be useful to new sysadmins.

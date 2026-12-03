@@ -206,5 +206,9 @@
   {
     "slug": "printers",
     "name": "Printers"
+  },
+  {
+    "slug": "cheat-sheet",
+    "name": "Cheat sheet"
   }
 ]

@@ -655,5 +655,13 @@
     "match": "\\bUPS\\b|\\bapcupsd\\b|\\bNUT\\b",
     "categories": [],
     "case": true
+  },
+  {
+    "slug": "cheat-sheet",
+    "name": "Cheat sheet",
+    "match": "\\bcheat ?sheets?\\b",
+    "categories": [
+      "cheatsheets"
+    ]
   }
 ]
