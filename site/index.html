@@ -21,6 +21,9 @@
     <meta name="twitter:image" content="https://pejcic.rs/assets/og.jpg" />
     <link rel="alternate" type="application/rss+xml" title="Stefan Pejčić · Blog" href="https://pejcic.rs/blog/feed.xml" />
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://pejcic.rs/#profile","url":"https://pejcic.rs/","name":"Stefan Pejčić · Sysadmin & OpenPanel co-founder","inLanguage":"en","mainEntity":{"@id":"https://pejcic.rs/#person"}},{"@type":"Person","@id":"https://pejcic.rs/#person","name":"Stefan Pejčić","alternateName":"Stefan Pejcic","url":"https://pejcic.rs/","image":"https://pejcic.rs/assets/stefanpejcic_cropped.jpg","jobTitle":"System Administrator","description":"Sysadmin and co-founder of OpenPanel with more than a decade in web hosting, Linux servers and WordPress.","email":"mailto:stefan@pejcic.rs","address":{"@type":"PostalAddress","addressLocality":"Belgrade","addressCountry":"RS"},"worksFor":[{"@type":"Organization","name":"OpenPanel, LLC","url":"https://openpanel.com/"},{"@type":"Organization","name":"NETOPS Group","url":"https://netops.com/"}],"knowsAbout":["Linux server administration","Web hosting","cPanel & WHM","OpenPanel","WordPress","MySQL and MariaDB","Exim and Postfix","Apache, Nginx and LiteSpeed","Docker and Podman","Virtualization (VMware, Virtualizor, Proxmox)"],"sameAs":["https://github.com/stefanpejcic","https://www.linkedin.com/in/stefan-pejcic","https://www.instagram.com/stefanpejcic/","https://profiles.wordpress.org/stefanpejcic/"]},{"@type":"WebSite","@id":"https://pejcic.rs/#website","url":"https://pejcic.rs/","name":"Stefan Pejčić","publisher":{"@id":"https://pejcic.rs/#person"},"inLanguage":"en"}]}</script>
+    <!-- Google tag (GA4); in-app page changes send their own page_view (see navigate) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BTSSVRMPWT"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BTSSVRMPWT');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
@@ -391,6 +394,7 @@
             if (this.currentPage !== path) {
               this.currentPage = path;
               history.pushState(null, '', path);
+              if (window.gtag) gtag('event', 'page_view', { page_location: location.href, page_path: path, page_title: document.title });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }
           }

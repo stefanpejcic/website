@@ -335,6 +335,8 @@ def layout(a, v):
 <meta name="twitter:title" content="{e(og_title)}" />
 <meta name="twitter:description" content="{e(a["desc"])}" />
 <meta name="twitter:image" content="{e(img)}" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BTSSVRMPWT"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-BTSSVRMPWT');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />

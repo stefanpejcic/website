@@ -186,9 +186,10 @@
     posts.forEach(function (p) { if (p.getBoundingClientRect().top < window.innerHeight * 0.35) current = p; });
     var url = current.getAttribute('data-url'), title = current.getAttribute('data-title');
     if (url && location.pathname !== url) {
-      history.replaceState({ infinite: true }, '', url);
       if (title) document.title = title;
+      history.replaceState({ infinite: true }, '', url);
       document.dispatchEvent(new CustomEvent('blog:postview', { detail: { url: url, title: title } }));
+      if (window.gtag) gtag('event', 'page_view', { page_location: location.href, page_path: url, page_title: document.title });
     }
   }, { rootMargin: '0px 0px -60% 0px', threshold: [0, 1] }) : null;
 
