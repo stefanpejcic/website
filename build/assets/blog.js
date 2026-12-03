@@ -52,7 +52,13 @@
           setTimeout(function () { b.textContent = 'copy'; }, 1500);
         });
       });
-      pre.appendChild(b);
+      // The button lives in a wrapper that does not scroll, so it stays at the
+      // right edge while a long line is scrolled sideways inside the <pre>.
+      var wrap = document.createElement('div');
+      wrap.className = 'code-block';
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+      wrap.appendChild(b);
     });
   }
 
