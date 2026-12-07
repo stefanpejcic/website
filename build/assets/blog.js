@@ -12,6 +12,7 @@
     'TIP: in less F = tail -f',
     'Look ma, no code!',
     'There&#39;s no place like 127.0.0.1',
+    'It&#39;s JSON all the way down',
     'I also blog on <a href="https://wpxss.com">WPXSS.com</a>'
   ];
   document.querySelectorAll('.site-description').forEach(function (el) {
