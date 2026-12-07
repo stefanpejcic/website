@@ -117,6 +117,20 @@ def headings(body):
     return body, toc
 
 
+def heading_links(body, toc):
+    """Put a # link to itself before every heading that is in "On this page" (shown on hover)."""
+    ids = {t['id'] for t in toc}
+
+    def rep(m):
+        idm = re.search(r'\bid="([^"]*)"', m.group(2))
+        if not idm or html.unescape(idm.group(1)) not in ids:
+            return m.group(0)
+        return (f'<h{m.group(1)}{m.group(2)}><a class="h-anchor" href="#{idm.group(1)}" aria-label="Link to this section">#</a>'
+                f'{m.group(3)}</h{m.group(1)}>')
+
+    return re.sub(r'<h([23])([^>]*)>(.*?)</h\1>', rep, body, flags=re.S)
+
+
 def code_anchors(body):
     """Give every <pre> an id (code-1, code-2, ...) and return the code text of each, for the snippet search."""
     snips = []
@@ -491,7 +505,7 @@ def build_post(it, posts, cat_by, v):
             attrs += f' data-next="{e(nxt)}"'
     body = (crumbs_html(cr) + f'<article class="post"{attrs}><header><h1>{e(it["title"])}</h1>{meta}'
             + (f'<div class="tags">{chips}</div>' if chips else '') + '</header>'
-            + f'<div class="post-body">{toc}<div class="prose">{it["body"]}</div></div>{author}</article>{related}')
+            + f'<div class="post-body">{toc}<div class="prose">{heading_links(it["body"], it["toc"])}</div></div>{author}</article>{related}')
 
     art = {'@type': 'TechArticle' if is_post else 'WebPage', '@id': it['url'] + '#article',
            'headline': it['title'][:110], 'description': it['desc'], 'url': it['url'], 'mainEntityOfPage': it['url'],
