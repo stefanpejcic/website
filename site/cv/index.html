@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="icon" href="/assets/favicon.ico" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV · Stefan Pejčić</title>
+    <meta name="description" content="CV of Stefan Pejčić: system administrator and co-founder of OpenPanel. Work history, projects, skills and certifications, with a PDF to download." />
+    <link rel="canonical" href="https://pejcic.rs/cv/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://pejcic.rs/cv/" />
+    <meta property="og:site_name" content="Stefan Pejčić" />
+    <meta property="og:title" content="CV · Stefan Pejčić" />
+    <meta property="og:description" content="CV of Stefan Pejčić: system administrator and co-founder of OpenPanel. Work history, projects, skills and certifications, with a PDF to download." />
+    <meta property="og:image" content="https://pejcic.rs/assets/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://pejcic.rs/assets/og.jpg" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://pejcic.rs/cv/#page","url":"https://pejcic.rs/cv/","name":"CV · Stefan Pejčić","inLanguage":"en","mainEntity":{"@id":"https://pejcic.rs/#person"}}</script>
+    <!-- Google tag (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BTSSVRMPWT"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-BTSSVRMPWT');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="/assets/index.css" />
+    <link rel="stylesheet" href="/assets/refresh.css?v=872537f1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#111111" />
+    <style>
+      .cv { --head: rgb(234 234 234); --text: rgb(177 177 177); --muted: rgb(130 130 130); --line: #36363699; --accent: rgb(99 102 241); --mono-bold: MonoLisaBold, Monaco, "Source Code Pro", monospace; }
+      .cv { color: var(--text); font-size: .95rem; line-height: 1.65; }
+      .cv a { color: rgb(217 217 217); border-bottom: 1px solid rgb(108 108 108); transition: color .15s, border-color .15s; }
+      .cv a:hover { color: var(--accent); border-color: var(--accent); }
+      .cv h1, .cv h2, .cv h3 { font-family: var(--mono-bold); color: var(--head); }
+
+      .cv-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+      .cv-head h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.15; }
+      .cv-head h1 span { color: var(--accent); }
+      .cv-role { margin-top: .5rem; font-size: 1.05rem; color: var(--head); }
+      .cv-contact { margin-top: .9rem; display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; font-size: .875rem; }
+      .cv-contact li { list-style: none; }
+      .cv-pdf { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border-radius: .375rem; background: rgb(46 46 46); border: 1px solid rgb(70 70 70) !important; color: rgb(246 246 246) !important; font: .875rem/1.4 var(--mono-bold); white-space: nowrap; }
+      .cv-pdf:hover { background: rgb(60 60 60); border-color: var(--accent) !important; }
+      .cv-pdf svg { width: 1rem; height: 1rem; }
+
+      .cv-body { display: grid; grid-template-columns: 1fr; gap: 2.5rem; margin-top: 2.5rem; }
+      @media (min-width: 900px) { .cv-body { grid-template-columns: minmax(0, 1fr) 15rem; gap: 3.5rem; } }
+      .cv section + section { margin-top: 2.5rem; }
+      .cv h2 { font-size: 1.3rem; margin-bottom: 1.1rem; }
+      .cv aside h2 { font-size: 1rem; margin-bottom: .6rem; }
+      .cv aside section + section { margin-top: 2rem; }
+      .cv aside ul { list-style: none; padding: 0; font-size: .875rem; }
+      .cv aside li + li { margin-top: .4rem; }
+      .cv aside .sub { display: block; color: var(--muted); font-size: .8rem; }
+
+      .job { break-inside: avoid; }
+      .job + .job { margin-top: 1.75rem; }
+      .job-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; }
+      .job h3 { font-size: 1rem; }
+      .job .when { font-size: .85rem; color: var(--muted); white-space: nowrap; }
+      .job .what { color: var(--head); font-size: .9rem; }
+      .job .what span { color: var(--muted); }
+      .job p, .job ul { margin-top: .5rem; }
+      .job ul { padding-left: 1.1rem; list-style: disc; }
+      .job li + li { margin-top: .2rem; }
+      .job li::marker { color: var(--muted); }
+      .job .repo-meta { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+
+      /* The PDF (and Ctrl+P) is the same page on white paper: no navigation, no button, tighter spacing */
+      @page { size: A4; margin: 14mm 15mm; }
+      @media print {
+        nav, .no-print { display: none !important; }
+        body { background: #fff !important; color: #222 !important; }
+        main { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+        .cv { --head: #111; --text: #333; --muted: #6b6b6b; --line: #d4d4d4; --accent: #4f46e5; font-size: 9.6pt; line-height: 1.5; }
+        .cv a { color: #111; border-bottom: 0; }
+        .cv-head { padding-bottom: 1.1rem; }
+        .cv-head h1 { font-size: 22pt; }
+        .cv-body { grid-template-columns: minmax(0, 1fr) 13rem; gap: 2rem; margin-top: 1.4rem; }
+        .cv section + section { margin-top: 1.4rem; }
+        .cv h2 { margin-bottom: .6rem; font-size: 12.5pt; }
+        .job + .job { margin-top: 1rem; }
+        .cv aside ul { font-size: 9pt; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav class="bottom-0 px-3 py-3 flex justify-between items-center border-b-[1px] border-border_sm fixed w-full bg-navbar_back backdrop-blur-sm sm:top-0 sm:bottom-auto sm:px-6 lg:py-4">
+      <div class="h-[1px] top-0 absolute left-0 w-full bg-topbar lg:h-1"></div>
+      <a href="/" class="font-logo text-3xl font-normal select-none slg:font-semibold lg:text-4xl">Pejcic</a>
+      <div class="flex text-sm items-center gap-1 sm:gap-4">
+        <a href="/" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base">Home</a>
+        <a href="/about/" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base">About</a>
+        <a href="/projects/" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base">Websites</a>
+        <a href="/blog/" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base">Blog</a>
+      </div>
+    </nav>
+
+    <main class="max-w-screen-lg mt-16 mb-20 px-8 mx-auto pb-24 sm:mt-28 sm:px-16 slg:px-24 lg:mt-48">
+      <article class="cv">
+        <header class="cv-head">
+          <div>
+            <h1>Stefan Pejčić<span>.</span></h1>
+            <p class="cv-role">Senior System Administrator</p>
+            <ul class="cv-contact">
+              <li>Belgrade, Serbia</li>
+              <li><a href="mailto:stefan@pejcic.rs">stefan@pejcic.rs</a></li>
+              <li><a href="https://pejcic.rs/">pejcic.rs</a></li>
+              <li><a href="https://www.linkedin.com/in/stefan-pejcic" rel="me noopener">linkedin.com/in/stefan-pejcic</a></li>
+              <li><a href="https://github.com/stefanpejcic" rel="me noopener">github.com/stefanpejcic</a></li>
+            </ul>
+          </div>
+          <a class="cv-pdf no-print" href="/cv/stefan-pejcic-cv.pdf" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Download PDF
+          </a>
+        </header>
+
+        <div class="cv-body">
+          <div>
+            <section>
+              <h2>Profile</h2>
+              <p>
+                Sysadmin with more than a decade in web hosting, Linux servers and WordPress. I co-founded
+                OpenPanel, a container-based hosting control panel, and lead the technical support team at
+                NETOPS Group. I like turning the scripts and fixes from day-to-day server work into small
+                open-source tools, and I write them up on <a href="https://pejcic.rs/blog/">my sysadmin blog</a>.
+              </p>
+            </section>
+
+            <section>
+              <h2>Experience</h2>
+
+              <div class="job">
+                <div class="job-top"><h3>OpenPanel, LLC</h3><span class="when">Jul 2023 – present</span></div>
+                <p class="what">Co-Founder <span>· Amsterdam, Netherlands</span></p>
+                <p>
+                  Co-founded <a href="https://openpanel.com/">OpenPanel</a>, a container-based hosting control panel,
+                  and work across the whole product and company:
+                </p>
+                <ul>
+                  <li>Run the company day to day and organise the team, priorities and releases.</li>
+                  <li>Design the architecture of the panel and decide how its parts fit together.</li>
+                  <li>Write a large part of the code and review the rest.</li>
+                  <li>Test every release before it ships.</li>
+                  <li>Handle customer support and use what customers report to shape the product.</li>
+                </ul>
+              </div>
+
+              <div class="job">
+                <div class="job-top"><h3>NETOPS Group</h3><span class="when">Sep 2020 – present</span></div>
+                <p class="what">Senior System Administrator, Technical Support Team Lead <span>· Belgrade, Serbia</span></p>
+                <ul>
+                  <li>Run the technical support team day to day: hiring, onboarding, training and mentoring.</li>
+                  <li>Handle technical escalations and take them to Tier 3 and product managers when needed.</li>
+                  <li>Track SLAs, KPIs and team metrics and report on all incoming support requests.</li>
+                  <li>Write support documentation and self-service material for customers.</li>
+                  <li>Analyse WHMCS ticket trends and put preventive fixes in place so issues do not come back.</li>
+                  <li>Take part in the rollout and UAT of new services.</li>
+                </ul>
+              </div>
+
+              <div class="job">
+                <div class="job-top"><h3>Mega Computer Engineering</h3><span class="when">Dec 2019 – Sep 2020</span></div>
+                <p class="what">System Administrator <span>· Belgrade, Serbia</span></p>
+                <ul>
+                  <li>Maintained, supported and upgraded servers, workstations and their operating systems.</li>
+                  <li>Planned and carried out software installs and OS upgrades in line with IT policy.</li>
+                  <li>Monitored and tuned systems for performance and led the modernisation of the servers.</li>
+                  <li>Set up backup schedules and database archiving so data could always be restored.</li>
+                  <li>Wrote standard operating procedures and ran hardware and software compliance audits.</li>
+                </ul>
+              </div>
+
+              <div class="job">
+                <div class="job-top"><h3>WPorb d.o.o.</h3><span class="when">Jan 2019 – Dec 2019</span></div>
+                <p class="what">Junior PHP Developer <span>· Belgrade, Serbia</span></p>
+              </div>
+
+              <div class="job">
+                <div class="job-top"><h3>Atiscom Sàrl</h3><span class="when">Jul 2016 – Feb 2017</span></div>
+                <p class="what">WordPress Developer <span>· Geneva, Switzerland</span></p>
+                <ul>
+                  <li>Maintained and improved WordPress sites: performance, bug fixes, UX and content structure.</li>
+                  <li>Built interactive web tools in PHP.</li>
+                  <li>Helped plan development road maps and documented all work.</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="no-print">
+              <h2>Open-source projects</h2>
+              <!-- github:pinned (build.py puts the repos pinned on the GitHub profile here) -->
+              <div class="job">
+                <div class="job-top"><h3><a href="https://golubmail.com/">Golub</a></h3></div>
+                <p>Free, open-source webmail for any IMAP/SMTP server, written in Go. One 7 MB container, no PHP, no database, no tracking.</p>
+              </div>
+              <div class="job">
+                <div class="job-top"><h3><a href="https://github.com/stefanpejcic/EmailFilter">EmailFilter</a></h3></div>
+                <p>Self-hosted, privacy-focused email validation.</p>
+              </div>
+              <div class="job">
+                <div class="job-top"><h3><a href="https://github.com/stefanpejcic/heimdall">Heimdall</a></h3></div>
+                <p>Monitors domain WHOIS, SSL certificates and uptime with GitHub Actions.</p>
+              </div>
+              <div class="job">
+                <div class="job-top"><h3><a href="https://kangaroo.pejcic.rs/">Kangaroo</a></h3></div>
+                <p>Terminal-based SSH jump server.</p>
+              </div>
+              <!-- /github:pinned -->
+            </section>
+          </div>
+
+          <aside>
+            <section>
+              <h2>Skills</h2>
+              <ul>
+                <li>Linux server administration</li>
+                <li>Web hosting</li>
+                <li>cPanel &amp; WHM, OpenPanel</li>
+                <li>Apache, Nginx, LiteSpeed</li>
+                <li>MySQL, MariaDB</li>
+                <li>Exim, Postfix</li>
+                <li>Docker, Podman</li>
+                <li>VMware, Proxmox, Virtualizor</li>
+                <li>WordPress, PHP, Python, Go</li>
+                <li>Team leadership, technical support</li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>Certifications</h2>
+              <ul>
+                <li>cPanel &amp; WHM System Administrator I Certification <span class="sub">CWSA-1</span></li>
+                <li>cPanel &amp; WHM Administrator Certification</li>
+                <li>cPanel &amp; WHM Sales Professional</li>
+                <li>JetBackup Certification <span class="sub">JBCP</span></li>
+                <li>Imunify360 Certification <span class="sub">I360CP</span></li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>Education</h2>
+              <ul>
+                <li>ITAcademy by LINKgroup <span class="sub">Certificate, Python Programming · 2019 – 2021</span></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>

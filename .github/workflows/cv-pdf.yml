@@ -1,0 +1,39 @@
+name: CV PDF
+
+# Runs only when the CV page (or the script that prints it) changes: makes site/cv/stefan-pejcic-cv.pdf,
+# commits it, then starts "Build and deploy" again so the site serves the new PDF.
+# (A commit pushed with GITHUB_TOKEN does not start other workflows by itself; workflow_dispatch does.)
+on:
+  push:
+    branches: [main]
+    paths:
+      - site/cv/index.html
+      - build/cv-pdf.sh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: cv-pdf
+  cancel-in-progress: true
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # ubuntu-latest ships with Google Chrome
+      - run: ./build/cv-pdf.sh
+      - name: Commit the PDF and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add site/cv/stefan-pejcic-cv.pdf
+          if git diff --cached --quiet; then echo "PDF unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "CV: regenerate the PDF"
+          git pull --rebase --quiet && git push
+          gh workflow run pages.yml --ref main

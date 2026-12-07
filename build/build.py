@@ -17,7 +17,9 @@ import math
 import os
 import re
 import shutil
+import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 from urllib.parse import quote
 
@@ -610,6 +612,80 @@ def rfc822(d):
 
 # ------------------------------------------------------------------ main
 
+GITHUB_USER = 'stefanpejcic'
+GITHUB_QUERY = """{ user(login: "%s") {
+  pinnedItems(first: 6, types: [REPOSITORY]) { nodes { ... on Repository { ...r } } }
+  repositories(first: 30, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false, orderBy: {field: STARGAZERS, direction: DESC}) {
+    totalCount nodes { ...r isArchived } } } }
+fragment r on Repository { name description url stargazerCount primaryLanguage { name } }""" % GITHUB_USER
+ARROW = ('<svg xmlns="http://www.w3.org/2000/svg" class="inline text-xl" width="1em" height="1em" viewBox="0 0 1024 1024" fill="currentColor" aria-hidden="true">'
+         '<path d="M768 256H353.6a32 32 0 1 1 0-64H800a32 32 0 0 1 32 32v448a32 32 0 0 1-64 0z"></path>'
+         '<path d="M777.3 201.3a32 32 0 0 1 45.4 45.4l-544 544a32 32 0 0 1-45.4-45.4z"></path></svg>')
+
+
+def github_repos():
+    """Pinned and most-starred repos from the GitHub GraphQL API, or None (the pages then keep their hand-written lists).
+    The token is GITHUB_TOKEN (GitHub Actions) or GH_TOKEN, else the one `gh` is logged in with."""
+    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
+    if not token:
+        try:
+            token = subprocess.run(['gh', 'auth', 'token'], capture_output=True, text=True, timeout=10).stdout.strip()
+        except (OSError, subprocess.SubprocessError):
+            token = ''
+    if not token:
+        print('github: no token, keeping the hand-written project lists')
+        return None
+    req = urllib.request.Request('https://api.github.com/graphql', data=json.dumps({'query': GITHUB_QUERY}).encode(),
+                                 headers={'Authorization': f'bearer {token}', 'Content-Type': 'application/json', 'User-Agent': 'static-site-build'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            user = json.load(r)['data']['user']
+    except Exception as ex:  # network, auth or API error: the build must not fail because of it
+        print(f'github: {ex}, keeping the hand-written project lists')
+        return None
+    top = [x for x in user['repositories']['nodes'] if not x['isArchived'] and x['stargazerCount'] > 0][:10]
+    return {'pinned': user['pinnedItems']['nodes'], 'top': top, 'total': user['repositories']['totalCount']}
+
+
+def repo_meta(r):
+    lang = r['primaryLanguage']['name'] if r['primaryLanguage'] else ''
+    return f'<span class="repo-meta">★ {r["stargazerCount"]:,}' + (f' · {e(lang)}' if lang else '') + '</span>'
+
+
+def fill_marker(page, name, content):
+    """Replace what is between <!-- github:NAME ... --> and <!-- /github:NAME --> (the markers stay)."""
+    page, n = re.subn(r'(<!-- github:%s\b[^>]*-->\n).*?(\s*<!-- /github:%s -->)' % (name, name),
+                      lambda m: m.group(1) + content + m.group(2), page, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f'no <!-- github:{name} --> marker')
+    return page
+
+
+def websites_repos(page, gh):
+    if not gh:
+        return page
+    items = ''.join(
+        '                <article class="flex flex-col gap-1">\n'
+        f'                  <a class="font-theme_bold text-head_text text-lg inline-flex items-center gap-1" href="{e(r["url"])}?utm_src=pejcic.rs" target="_blank" rel="noopener">'
+        f'<span>{e(r["name"])}</span>{ARROW}</a>\n'
+        + (f'                  <p class="text-sm lg:text-lg">{e(r["description"])}</p>\n' if r['description'] else '')
+        + f'                  {repo_meta(r)}\n                </article>\n' for r in gh['top'])
+    items += (f'                <p class="text-sm"><a class="border-b-2 border-link_border hover:border-link_border_hover hover:text-link_text_hover transition-colors text-link" '
+              f'href="https://github.com/{GITHUB_USER}?tab=repositories&amp;sort=stargazers" target="_blank" rel="me noopener">All {gh["total"]} repositories on GitHub</a></p>')
+    return fill_marker(page, 'top', items)
+
+
+def cv_repos(page, gh):
+    if not gh or not gh['pinned']:
+        return page
+    items = ''.join(
+        '              <div class="job">\n'
+        f'                <div class="job-top"><h3><a href="{e(r["url"])}">{e(r["name"])}</a></h3>{repo_meta(r)}</div>\n'
+        + (f'                <p>{e(r["description"])}</p>\n' if r['description'] else '')
+        + '              </div>\n' for r in gh['pinned'])
+    return fill_marker(page, 'pinned', items.rstrip('\n'))
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -620,6 +696,8 @@ def main():
     # Home, About and Websites are one Alpine page. Each route gets its own file (GitHub Pages has no
     # rewrites) with its own title, description, canonical URL and Open Graph card.
     spa = (OUT / 'index.html').read_text(encoding='utf-8')
+    gh = github_repos()
+    spa = websites_repos(spa, gh)
     spa = re.sub(r'refresh\.css\?v=[0-9a-f]+', f'refresh.css?v={v["refresh"]}', spa)
     # the search palette (/ or Ctrl+K) works on these pages too
     spa = spa.replace('</body>', f'<script src="/blog/assets/palette.js?v={v["blog"]}" defer></script>\n</body>', 1)
@@ -663,6 +741,9 @@ def main():
             return re.sub(r'<(/?)h1\b', r'<\1h2', sec)
         page = re.sub(r'<section\b.*?</section>', demote, page, flags=re.S)
         write(OUT / route / 'index.html', page)
+    # the CV is a plain page with the pinned GitHub repos; its PDF (without them) is committed by .github/workflows/cv-pdf.yml
+    cv = OUT / 'cv' / 'index.html'
+    cv.write_text(cv_repos(re.sub(r'refresh\.css\?v=[0-9a-f]+', f'refresh.css?v={v["refresh"]}', cv.read_text(encoding='utf-8')), gh), encoding='utf-8')
     shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
     shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
 
@@ -778,7 +859,7 @@ def main():
     sm += [f'<url><loc>{xml(t["url"])}</loc></url>' for t in tags.values() if len(t['posts']) >= 3]
     write(OUT / 'blog/sitemap.xml', ''.join(sm) + '</urlset>')
     write(OUT / 'sitemap-pages.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + ''.join(f'<url><loc>{SITE}{p}</loc></url>' for p in ('/', '/about/', '/projects/')) + '</urlset>')
+          + ''.join(f'<url><loc>{SITE}{p}</loc></url>' for p in ('/', '/about/', '/projects/', '/cv/')) + '</urlset>')
     write(OUT / 'sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           f'<sitemap><loc>{SITE}/sitemap-pages.xml</loc></sitemap><sitemap><loc>{DST}/sitemap.xml</loc><lastmod>{now.isoformat()}</lastmod></sitemap></sitemapindex>')
     write(OUT / 'robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
@@ -823,6 +904,7 @@ def main():
             '## About\n',
             f'- [About {NAME}]({SITE}/about/): background, work history (OpenPanel, NETOPS Group, Mega Computer Engineering, WPorb)',
             f'- [Websites and projects]({SITE}/projects/): OpenPanel, Golub, wpXSS and open-source tools',
+            f'- [CV]({SITE}/cv/): work history, skills and certifications ([PDF]({SITE}/cv/stefan-pejcic-cv.pdf))',
             '- [OpenPanel](https://openpanel.com/): the hosting control panel he co-founded',
             '- [GitHub](https://github.com/stefanpejcic): OpenPanel, Golub and other open-source code',
             '- [LinkedIn](https://www.linkedin.com/in/stefan-pejcic)\n',

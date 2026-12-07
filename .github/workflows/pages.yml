@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # daily, so GitHub stars and pinned repos on /projects and /cv stay current
+  schedule:
+    - cron: '17 5 * * *'
 
 permissions:
   contents: read
@@ -30,6 +33,8 @@ jobs:
           key: og-${{ hashFiles('build/og.py', 'build/fonts/**', 'site/assets/stefanpejcic_cropped.jpg') }}-${{ github.sha }}
           restore-keys: og-${{ hashFiles('build/og.py', 'build/fonts/**', 'site/assets/stefanpejcic_cropped.jpg') }}-
       - run: python3 build/build.py _site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -57,9 +57,6 @@ main p { line-height: 1.75; }
   border: 1px solid rgb(70 70 70);
 }
 
-.archive a { color: rgb(160 160 160); }
-.archive a:hover { color: rgb(99 102 241); }
-.archive p { color: rgb(130 130 130); }
 
 /* 2026-12 shared footer (pejcic.rs + /blog) */
 .site-footer { max-width: 1024px; margin: 0 auto; padding: 0 2rem 7rem; font-size: .85rem; color: rgb(130 130 130); }
@@ -88,3 +85,6 @@ main p { line-height: 1.75; }
   .sites-sticky { position: static; overflow-x: auto; scroll-snap-type: x mandatory; }
   .sites-track > article { scroll-snap-align: start; }
 }
+
+/* GitHub stars and language under each open-source project (filled in by build.py) */
+.repo-meta { font: .8rem/1.5 MonoLisa, Monaco, "Source Code Pro", monospace; color: rgb(130 130 130); }
