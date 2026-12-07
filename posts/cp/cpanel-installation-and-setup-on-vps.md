@@ -80,7 +80,7 @@ or **WHM &gt; Server Configuration &gt; Server Time**
 
 Another useful feature of CSF is LFD deamon that will alert you when processes get stuck, someone logs to ssh, RAM usage is high, etc.
 
-<iframe frameborder="0" height="282" src="/blog/cp/install-csf-firewall-on-rhel-centos-8/embed/#?secret=9QfGPVw5w4#?secret=6LPzndMWQY" title="“Install 🛡️ CSF Firewall on RHEL / CentOS 8” — SysAdmin Blog" width="500"></iframe>
+Full guide: [Install CSF Firewall on RHEL / CentOS 8](/blog/cp/install-csf-firewall-on-rhel-centos-8/)
 
 ```
 cd /usr/src  && wget https://download.configserver.com/csf.tgz

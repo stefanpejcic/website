@@ -14,8 +14,6 @@ By default, Varnish caches every `GET` request on your website.
 
 To purge cache, you can disable and enable Varnish service from **OpenPanel &gt; Caching &gt; Varnish** or install the **[Proxy Cache Purge](https://wordpress.org/plugins/varnish-http-purge/)** plugin to purge cache directly from wp-admin.
 
-<iframe frameborder="0" height="282" src="https://wordpress.org/plugins/varnish-http-purge/embed/#?secret=E4LSU05OXg#?secret=x6U853z6FB" title="“Proxy Cache Purge” — Plugin Directory" width="500"></iframe>
-
 Install and activate the plugin, then open it’s settings page and under ‘Set Custom IP’ option set: **varnish** then click on ‘Save IP Settings’ button:
 
 ![](/blog/media/2026/02/Снимак-екрана-направљен-дана-2026-02-28-00-21-36.png)

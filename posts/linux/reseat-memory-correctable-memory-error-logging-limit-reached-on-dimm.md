@@ -27,7 +27,7 @@ If all RAM is visible and usable, then the problem was detected on time and you 
 
 Update the service processor firmware and BIOS for the server.
 
-<iframe frameborder="0" height="282" src="/blog/hardware/how-to-upgrade-bios-on-supermicro-servers/embed/#?secret=FuaRLYLHXk#?secret=64esjnSMi2" title="“How to upgrade BIOS on Supermicro servers” — SysAdmin Blog" width="500"></iframe>
+Related: [How to upgrade BIOS on Supermicro servers](/blog/hardware/how-to-upgrade-bios-on-supermicro-servers/)
 
 ---
 
