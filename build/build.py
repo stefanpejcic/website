@@ -435,7 +435,7 @@ def cat_ancestors(c, cat_by):
 
 def build_post(it, posts, cat_by, v):
     is_post = it['kind'] == 'post'
-    # pages (Disclaimer, the cheat sheet index) are site pages like About: no Blog crumb, byline or author box
+    # pages (Disclaimer) are site pages like About: no Blog crumb, byline or author box
     cr = [('Home', SITE + '/')] + ([('Blog', DST + '/')] if is_post else [])
     if it['cat']:
         cr += [(c['name'], c['url']) for c in cat_ancestors(it['cat'], cat_by)] + [(it['cat']['name'], it['cat']['url'])]
