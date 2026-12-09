@@ -238,5 +238,11 @@
     "name": "Cheat Sheets",
     "parent": "",
     "description": "Quick-reference cheat sheets for the commands and config a sysadmin needs but does not type every day: cPanel, CSF, Git, .htaccess, IIS, VMware ESXi, WP-CLI and more."
+  },
+  {
+    "slug": "whmcs",
+    "name": "WHMCS",
+    "parent": "",
+    "description": "WHMCS is the most widely used client management, billing and support platform for web hosting businesses. These posts cover running, securing and customising a WHMCS install.\r\n<p style=\"text-align: right\"><a href=\"https://www.whmcs.com/\">www.whmcs.com</a></p>"
   }
 ]
