@@ -657,5 +657,14 @@
     "categories": [
       "cheatsheets"
     ]
+  },
+  {
+    "slug": "ai",
+    "name": "AI",
+    "match": "\\bAI\\b|\\bLLM\\b|\\bChatGPT\\b|\\bClaude\\b",
+    "categories": [
+      "ai"
+    ],
+    "case": true
   }
 ]

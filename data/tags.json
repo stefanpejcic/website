@@ -206,5 +206,9 @@
   {
     "slug": "cheat-sheet",
     "name": "Cheat sheet"
+  },
+  {
+    "slug": "ai",
+    "name": "AI"
   }
 ]
