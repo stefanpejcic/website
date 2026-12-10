@@ -244,5 +244,11 @@
     "name": "WHMCS",
     "parent": "",
     "description": "WHMCS is the most widely used client management, billing and support platform for web hosting businesses. These posts cover running, securing and customising a WHMCS install.\r\n<p style=\"text-align: right\"><a href=\"https://www.whmcs.com/\">www.whmcs.com</a></p>"
+  },
+  {
+    "slug": "ai",
+    "name": "AI",
+    "parent": "",
+    "description": "AI tools and services from a sysadmin's point of view: what using them for real work looks like, including accounts, billing and support."
   }
 ]
