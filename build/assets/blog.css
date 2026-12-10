@@ -74,6 +74,9 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
 .post header { margin-bottom: 2rem; }
 .post header .meta { margin-top: .9rem; }
 .post header .tags { margin-top: 1rem; }
+.post header .meta .tags { display: inline-flex; vertical-align: middle; margin: 0 0 0 .6rem; }
+.meta .tags a.tag { color: rgb(200 200 200); border-color: rgb(70 70 70); }
+.meta .tags a.tag:hover { color: var(--head); border-color: var(--accent); }
 .post .hero { width: 100%; height: auto; border-radius: .5rem; margin-bottom: 2rem; border: 1px solid var(--line); }
 
 .toc { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: .9rem; }

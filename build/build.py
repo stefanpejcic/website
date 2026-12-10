@@ -457,13 +457,14 @@ def build_post(it, posts, cat_by, v):
         cr += [(c['name'], c['url']) for c in cat_ancestors(it['cat'], cat_by)] + [(it['cat']['name'], it['cat']['url'])]
     cr.append((it['title'], it['url']))
     updated = (it['upd'] - it['pub']).total_seconds() > 86400
+    chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
     meta = ''
     if is_post:
         meta = ('<div class="meta">By <a href="/about" rel="author">' + NAME + '</a>'
                 f' · <time datetime="{it["pub"].isoformat()}">{fmt_date(it["pub"])}</time>'
                 + (f' · Updated <time datetime="{it["upd"].isoformat()}">{fmt_date(it["upd"])}</time>' if updated else '')
-                + f' · {max(1, round(it["words"] / 200))} min read</div>')
-    chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
+                + f' · {max(1, round(it["words"] / 200))} min read'
+                + (f'<span class="tags">{chips}</span>' if chips else '') + '</div>')
 
     toc = ''
     entries = it['toc']
@@ -506,7 +507,7 @@ def build_post(it, posts, cat_by, v):
         if nxt:
             attrs += f' data-next="{e(nxt)}"'
     body = (crumbs_html(cr) + f'<article class="post"{attrs}><header><h1>{e(it["title"])}</h1>{meta}'
-            + (f'<div class="tags">{chips}</div>' if chips else '') + '</header>'
+            + (f'<div class="tags">{chips}</div>' if chips and not is_post else '') + '</header>'
             + f'<div class="post-body">{toc}<div class="prose">{heading_links(it["body"], it["toc"])}</div></div>{author}</article>{related}')
 
     art = {'@type': 'TechArticle' if is_post else 'WebPage', '@id': it['url'] + '#article',
