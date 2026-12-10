@@ -4,6 +4,7 @@ description: "Lately every AI-built landing page ends with a giant brand name ac
 date: "2026-12-15T10:00:00+01:00"
 categories: ["ai"]
 tags: ["AI"]
+image: "/blog/media/2026/12/footer-wordmark-demo-openpanel.png"
 ---
 
 If you have looked at anything built with Claude, v0, Lovable or Bolt in the last few weeks, you
@@ -41,6 +42,28 @@ It is always the same recipe:
 
 It is decoration. The actual links and copyright sit above it; the big word says nothing new.
 
+## What it looks like on a real site
+
+To show it, I took two sites I run and added the wordmark to their real footers, using the
+exact CSS from further down this post. Neither site ships with it; these are demos.
+
+Here is [openpanel.com](https://openpanel.com), whose footer already has five columns of links,
+with the name added below them and clipped at both edges:
+
+![openpanel.com footer with a giant faint OpenPanel wordmark added below the link columns, clipped at the left and right edges (demo)](/blog/media/2026/12/footer-wordmark-demo-openpanel.png)
+
+And this site. The real pejcic.rs footer is one line, the copyright and four links:
+
+![The real pejcic.rs footer: a single line with the copyright, motto and Blog, Email, RSS and Disclaimer links](/blog/media/2026/12/footer-wordmark-demo-pejcic-before.png)
+
+The same footer with the wordmark added:
+
+![pejcic.rs footer with a giant faint Pejčić wordmark added below the copyright line, cut off at the bottom (demo)](/blog/media/2026/12/footer-wordmark-demo-pejcic.png)
+
+It took one `<div>` and a few lines of CSS on each, and both now look like every other page
+that came out of a generator this month. On OpenPanel it pushes a dense, useful footer further
+from the content; on a one-line footer it turns the end of the page into the biggest thing on it.
+
 ## Why do AI site builders add a giant footer wordmark?
 
 The model is not inventing a style. Oversized footer typography was a real design trend on agency
@@ -55,8 +78,15 @@ nothing meaningful left to put there, and a huge wordmark:
 - scales to any screen with a single `clamp()`, so it never breaks the layout;
 - costs one element and a few lines of CSS.
 
-A model reaches for output that looks impressive and cannot be wrong, and a giant brand name is
-exactly that. It is the same instinct behind the blue-to-purple hero gradient, the three feature
+There is a kinder reading too, and it is worth saying because it is the reason the pattern works
+when a human does reach for it. The giant wordmark is a small easter egg: a reward for the person
+who actually scrolled all the way to the bottom. It also does a real job, which is to mark the end
+of the page. It fills the screen with the brand name and says, plainly, that this is the floor,
+there is nothing below it, stop scrolling. On a page that earned that payoff it is a nice touch.
+
+The catch is that the models apply it by default, to every page, whether it earned the ending or
+not. A model reaches for output that looks impressive and cannot be wrong, and a giant brand name
+is exactly that. It is the same instinct behind the blue-to-purple hero gradient, the three feature
 cards with a check icon, and the "Built with care" line: the [recurring AI-slop template](https://www.sailop.com/blog/ai-slop-2026-state-of-the-ai-generated-web)
 people have started cataloguing.
 
