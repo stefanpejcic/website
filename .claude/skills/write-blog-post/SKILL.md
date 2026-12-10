@@ -67,7 +67,9 @@ image: "/blog/media/2026/12/pm-max-children-error.png"
 - End with how to verify the fix worked, not with a summary of the post.
 
 Voice: Stefan Pejčić, sysadmin and co-founder of OpenPanel, first person, practical, no filler,
-no marketing. Everything on the blog was solved on real servers: do not publish a command that was
+no marketing. **Never use the em-dash (`—`); it is a classic AI-writing tell.** Use a comma,
+colon, parentheses or a full stop instead. The en-dash (`–`) is fine only for a numeric range
+(`2024–2025`). Everything on the blog was solved on real servers: do not publish a command that was
 not checked against the software's documentation or a test server. When OpenPanel can do the same
 task, add an OpenPanel section (check the command in the opencli source or docs.openpanel.com).
 
