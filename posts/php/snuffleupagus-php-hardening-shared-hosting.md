@@ -4,6 +4,7 @@ description: "What I learned adding the Snuffleupagus PHP extension to a hosting
 date: "2026-12-15T20:50:00+01:00"
 categories: ["php", "openpanel"]
 tags: ["PHP", "Security", "WordPress", "Malware"]
+image: "/blog/media/2026/12/snuffleupagus-function-r-benchmark.png"
 seo_title: "Snuffleupagus PHP hardening on shared hosting: safe rules, traps and benchmarks"
 ---
 
@@ -135,6 +136,8 @@ And the WordPress 7.2 homepage (Twenty Twenty-Five, 21 posts), 3 rounds of 200 r
 | Median, one rule per function | 110 ms | 115 ms | 115 ms |
 | 95th percentile, one rule per function | 158 ms | 164 ms | 166 ms |
 
+![Bar chart of the WordPress homepage median response time: 110 ms off, 115 ms in log and block mode with one function() rule per function, and 240 to 242 ms with one function_r() regex rule](/blog/media/2026/12/snuffleupagus-function-r-benchmark.png)
+
 So: never use `function_r()` on a busy server. Write one `function("name")` rule per function, it blocks exactly the same calls.
 
 ## Running it on a shared server
@@ -165,3 +168,5 @@ PHP Warning:  [snuffleupagus][203.0.113.10][disabled_function][simulation] Abort
 Switch to drop mode, request it again, and you get a 500 with `PHP Fatal error: [snuffleupagus]...[drop]` in the log. Delete the file afterwards (a real-time malware scanner may quarantine it first).
 
 In OpenPanel all of this is a button per PHP version, with the caught calls, "Allow this file" and the user's own rules on the same page: see the [Snuffleupagus docs](https://openpanel.com/docs/panel/php/snuffleupagus/) and the [virtual patching post on the OpenPanel blog](https://openpanel.com/blog/php-virtual-patching-with-snuffleupagus).
+
+![OpenPanel Snuffleupagus page listing six blocked calls on a test WordPress site: curl_init with a file:// URL, shell_exec from uploads, system inside eval, putenv LD_PRELOAD, move_uploaded_file to a .php name and ini_set of open_basedir](/blog/media/2026/12/snuffleupagus-caught-calls-openpanel.png)
