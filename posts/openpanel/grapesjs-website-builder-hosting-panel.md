@@ -186,9 +186,19 @@ i18n: {
 
 GrapesJS has no Serbian locale, but its Bosnian one is Latin script and close enough, so `sr` maps to `bs`. Block category labels translate because the block manager looks up `blockManager.categories.<id>` before falling back to the label.
 
-## What's next
+## Cleaning up the blocks
 
-The blocks themselves are the weak part now. They're Tailblocks from 2020: placeholder images from `dummyimage.com` (an outside dependency on every published site), hipster ipsum text, a "Tailblocks" logo and a Twitter link in the footer, and a contact block that embeds Google Maps. Next is a refresh with real placeholder copy, local SVG images and no third-party branding.
+The blocks came from Tailblocks (2020) with its demo content: 74 placeholder images loaded from `dummyimage.com` (an outside request on every published site), hipster ipsum text, a "Tailblocks" logo and the author's Twitter link in every footer, and two contact blocks that embedded Google Maps in an iframe.
+
+I didn't fork the minified plugin. A small script runs right after `grapesjs.init()` and rewrites each block's `content` string before anyone drags it:
+
+- `dummyimage.com/WxH` becomes an inline SVG data URI of the same size (a soft gradient with a picture icon), so the layout doesn't shift and the site makes no outside request.
+- The Maps iframe becomes an `<img>` with an SVG street map and a pin, keeping the iframe's classes. Users can replace it with a screenshot of their own map.
+- 113 exact strings are mapped to neutral copy of similar length ("Use this space for a longer description..."), nav links become Home, About, Services and Contact, buttons say "Get started", all-caps labels stay all caps.
+- The footer credit becomes `© <current year> Your Brand` and the Twitter link is removed.
+- `rounded` on buttons, inputs and images becomes `rounded-lg`.
+
+Doing it on the strings instead of on components means the block thumbnails, categories and the plugin's color theme command keep working unchanged, and a plugin update only needs the string map checked.
 
 ## How to check it on your server
 
@@ -198,4 +208,4 @@ After updating to OpenPanel 2.0.36, open an existing builder site and click **Sa
 curl -s https://example.com/ | grep -E 'stylesheet|<title>|description'
 ```
 
-You should see `tailwind.css?v=...` and `style.css?v=...` as the only stylesheets, your own title and description, and no `cdn.jsdelivr.net` or `cdn.tailwindcss.com` anywhere. The docs for every button are at [docs.openpanel.com](https://openpanel.com/docs/panel/applications/builder/).
+You should see `tailwind.css?v=...` and `style.css?v=...` as the only stylesheets, your own title and description, and no `cdn.jsdelivr.net` or `cdn.tailwindcss.com` anywhere. Every button is described in the [Website Builder docs](https://openpanel.com/docs/panel/applications/builder/) on openpanel.com.
