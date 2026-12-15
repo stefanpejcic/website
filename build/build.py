@@ -337,7 +337,8 @@ def layout(a, v):
     nav = ''.join(
         f'<a href="{h}" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base'
         f'{" router-link-active" if h == "/blog/" else ""}">{l}</a>'
-        for h, l in (('/', 'Home'), ('/about', 'About'), ('/projects', 'Websites'), ('/blog/', 'Blog')))
+        for h, l in (('/', 'Home'), ('/about', 'About'), ('/projects', 'Websites'),
+                     ('/blog/', 'Blog' if a.get('glitch_head') else '<span class="glitch" data-text="Blog">Blog</span>')))
     links = ''
     if a.get('prev'):
         links += f'<link rel="prev" href="{e(a["prev"])}" />\n'
@@ -602,7 +603,7 @@ def build_listing(a, lst, v):
             'image': a.get('og'),
             'prev': (a['base'] if n == 2 else f'{a["base"]}page/{n - 1}/') if n > 1 else None,
             'next': f'{a["base"]}page/{n + 1}/' if n < pages else None,
-            'jsonld': jsonld([page_ld, crumbs_ld(a['crumbs']), BLOG_LD, PERSON]), 'body': body}, v))
+            'jsonld': jsonld([page_ld, crumbs_ld(a['crumbs']), BLOG_LD, PERSON]), 'body': body, 'glitch_head': a.get('glitch')}, v))
 
 
 def xml(s):
