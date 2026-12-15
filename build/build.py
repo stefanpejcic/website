@@ -578,6 +578,8 @@ def build_listing(a, lst, v):
         url = a['base'] if n == 1 else f'{a["base"]}page/{n}/'
         part = lst[(n - 1) * PER_PAGE:n * PER_PAGE]
         h1 = e(a['h1']) + '<span class="text-link_text_hover">.</span>' + (f' <span class="page-no">page {n}</span>' if n > 1 else '')
+        # the main Blog heading gets the glitch effect from dustri.org (::before/::after copy data-text)
+        glitch = f' class="glitch" data-text="{e(a["h1"])}."' if a.get('glitch') else ''
         pager = ''
         if pages > 1:
             u = lambda k: a['base'] if k == 1 else f'{a["base"]}page/{k}/'
@@ -588,7 +590,7 @@ def build_listing(a, lst, v):
             if n < pages:
                 pager += f'<a rel="next" href="{e(rel_url(u(n + 1)))}">Older →</a>'
             pager += '</nav>'
-        body = (crumbs_html(a['crumbs']) + f'<header class="list-head"><h1>{h1}</h1>{a.get("intro", "") if n == 1 else ""}</header>'
+        body = (crumbs_html(a['crumbs']) + f'<header class="list-head"><h1{glitch}>{h1}</h1>{a.get("intro", "") if n == 1 else ""}</header>'
                 + a.get('extra', '') + '<div class="post-list" id="post-list">' + ''.join(card(p) for p in part) + '</div>' + pager)
         page_ld = {'@type': 'CollectionPage', '@id': url, 'url': url, 'name': a['h1'], 'description': a['desc'],
                    'isPartOf': {'@id': DST + '/#blog'}, 'inLanguage': 'en', 'breadcrumb': {'@id': a['crumbs'][-1][1] + '#breadcrumb'},
@@ -767,7 +769,7 @@ def main():
     chips = ''.join(f'<a class="tag" href="{e(rel_url(c["url"]))}">{e(c["name"])} <small>{counts[c["slug"]]}</small></a>' for c in shown[:16])
     BLOG_OG = og_image(DST + '/', 'Linux, cPanel, OpenPanel & WordPress fixes', 'pejcic.rs/blog')
     build_listing({
-        'base': DST + '/', 'h1': 'Blog', 'og': BLOG_OG, 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
+        'base': DST + '/', 'h1': 'Blog', 'glitch': True,'og': BLOG_OG, 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
         'desc': 'Practical fixes for Linux servers, cPanel/WHM, OpenPanel, WordPress, MySQL, Exim and web servers, from a sysadmin with more than a decade in web hosting.',
         'intro': f'<p class="site-description">{e(TAGLINE)}</p>',
         'extra': (f'<div class="search"><input type="search" id="blog-search" placeholder="Search {len(posts)} posts… (press / to search commands too)" aria-label="Search posts" autocomplete="off" /></div>'
