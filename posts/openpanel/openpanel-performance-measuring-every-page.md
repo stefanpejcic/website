@@ -186,6 +186,22 @@ When something does match, the old path runs unchanged: lock, parse everything, 
 
 Sentinel now takes 1.65 seconds and 1.0 second of CPU, about 12 CPU seconds an hour instead of 52. Most of the remaining wall time is a one second CPU sample, which is idle time, not work.
 
+## One more: every response was compressed twice
+
+Caddy sits in front of every account's web server and already compresses responses with zstd or gzip. Apache and Nginx inside the accounts compressed them too, so a CSS or JavaScript file was compressed by Apache with gzip at level 6. Caddy then saw a response that was already compressed and passed it on, so its own, cheaper zstd never got a chance.
+
+I requested the same 143 KB CSS file through Caddy on the test server with three settings in the account's Apache:
+
+| Apache setting | Requests per second | Apache CPU per request |
+|---|---|---|
+| DEFLATE level 6 (the old default) | 72 | 6.9 ms |
+| DEFLATE level 1 | 129 | 3.8 ms |
+| Off, Caddy compresses with zstd | 141 | 1.2 ms, plus about 2 ms in Caddy |
+
+So compression moved to Caddy only. Apache gets `SetEnv no-gzip 1`, which also stops DEFLATE rules a user puts in `.htaccess`, and Nginx gets `gzip off`. `gzip_static` still serves prebuilt `.gz` files. The 2.0.36 update makes that edit in every account's config without restarting anything, and it applies the next time the account's web server restarts. Visitors still get compressed responses, only from Caddy.
+
+The same round of measuring found that Caddy's own memory grew by about 3 MB for every domain with the web firewall on. That has [its own post](/blog/caddy/coraza-waf-on-caddy-memory-optimization/).
+
 ## What I left alone
 
 Some slow things are slow because they have to be live, and caching them would change the answer:
