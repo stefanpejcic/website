@@ -2,6 +2,7 @@
 title: "Snuffleupagus on shared hosting: PHP rules that stop web shells without breaking (or slowing) WordPress"
 description: "What I learned adding the Snuffleupagus PHP extension to a hosting panel: which rules are safe for WordPress, which upstream examples break sites, and the function_r() trap that doubled response time."
 date: "2026-12-15T20:50:00+01:00"
+updated: "2026-12-16T15:00:00+01:00"
 categories: ["php", "openpanel"]
 tags: ["PHP", "Security", "WordPress", "Malware"]
 image: "/blog/media/2026/12/snuffleupagus-function-r-benchmark.png"
@@ -140,6 +141,40 @@ And the WordPress 7.2 homepage (Twenty Twenty-Five, 21 posts), 3 rounds of 200 r
 
 So: never use `function_r()` on a busy server. Write one `function("name")` rule per function, it blocks exactly the same calls.
 
+### Other rules that cost the same as function_r()
+
+`function_r()` isn't the only way to get there. Snuffleupagus hooks a rule's function directly only when it is a built-in PHP function it can find by its exact name. Anything else ends up in the same "check every call" path. I measured each case on PHP 8.5, adding one extra rule to the OpenPanel rules, with a loop that calls a function, a method, `strlen()` and `count()` 3 million times (best of 5 runs):
+
+| Rules | Loop time |
+|---|---|
+| no extension | 255–277 ms |
+| OpenPanel rules (Block or Log only) | 296–316 ms |
+| OpenPanel rules + `disable_functions=exec,system,...` in php.ini | ~306 ms |
+| + `function("PDO::query")`, a class method | 891 ms |
+| + `function("wp_mail")`, a function from the site's own code | 835 ms |
+| + `function("no_such_function")`, a function this PHP build doesn't have | 825–933 ms |
+
+The same goes for a name with capital letters (`System` instead of `system`). The lookup is case-sensitive, so the hook fails silently. Rules on methods and on the site's own functions are exactly what virtual patching a vulnerable plugin needs, so they're fine for a few days until the plugin is updated. Just don't leave them in place for good.
+
+`disable_functions` costs nothing extra. Snuffleupagus hooks the functions at startup, before PHP removes them.
+
+### Where the last 5 ms go
+
+With every rule hooked directly, the rules themselves don't show up in any benchmark. The 5 ms that are left on the WordPress page (10–40% on the bare call loop, depending on the run) are there even with an empty rules file. Snuffleupagus always replaces two engine hooks:
+
+- `zend_execute_internal`, for calls to built-in functions. It has to stay. I tried a build without it, and PHP 8.4+ then compiles calls like `strpos()` as "frameless" calls that skip the replaced handler. A `function("strpos").param("needle").value("evil").drop()` rule stopped blocking anything.
+- `zend_execute_ex`, for calls to functions written in PHP. With it replaced, PHP runs every one of those calls through a C function instead of inside its VM loop. It's only needed for `eval_blacklist`/`eval_whitelist`, `readonly_exec`, `max_execution_depth` and the "check every call" rules above.
+
+A build that installs `zend_execute_ex` only when the config needs it passes all 327 upstream tests. It brings a config without eval rules back to about the speed of not loading the extension at all (same loop, three rounds):
+
+| | No extension | 0.15.0 | Patched |
+|---|---|---|---|
+| Empty config | 181–225 ms | 257–278 ms | 194–205 ms |
+| Rules without `eval_blacklist` | 181–225 ms | 247–278 ms | 196–214 ms |
+| Rules with `eval_blacklist` | 181–225 ms | 252–281 ms | 253–280 ms |
+
+The OpenPanel rules use `eval_blacklist`, because shell commands inside `eval()` are how most obfuscated web shells run, so they keep the 5 ms either way. I suggested the change upstream in [snuffleupagus#582](https://github.com/jvoisin/snuffleupagus/issues/582).
+
 ## Running it on a shared server
 
 A few operational details that took me longer than the rules:
@@ -147,6 +182,7 @@ A few operational details that took me longer than the rules:
 - **Use folder bind mounts for rules, not single-file mounts.** A single-file bind mount points to the inode. When an editor or `sed -i` writes a new file, the container keeps reading the old one, and a php-fpm reload changes nothing. Mount the folder and `kill -USR2` the php-fpm master to apply new rules.
 - **Replace the `.so` with a new file, never overwrite it in place.** Truncating a shared library that running php-fpm workers have mapped can crash them with SIGBUS. Write `snuffleupagus.so.new` and `rename()` it over the old one. The same goes for the ionCube loader.
 - **Hits come from the PHP error log**, so with PHP-FPM in containers they're in `podman logs` (or `docker logs`). Recreating the container loses them, so save them first if you show them to users.
+- **Check the rules the way php-fpm loads them.** On PHP 8.5, a `.ret()` rule makes php-fpm segfault on start when the ionCube loader is loaded too. `php -n -d extension=snuffleupagus.so` loads neither ionCube nor the other extensions, so a check like that passes and php-fpm then refuses to start. Check with the same conf.d, the same extensions and every PHP version you run. `opencli php-snuffleupagus --check` does that in a throwaway container per version, and it also warns about the "check every call" rules above.
 - **The IP in the log line is whatever PHP sees.** Behind a reverse proxy it's the proxy, not the visitor.
 - **A blocked call returns HTTP 500.** If you report 5xx errors per site, don't count the ones Snuffleupagus caused twice.
 
