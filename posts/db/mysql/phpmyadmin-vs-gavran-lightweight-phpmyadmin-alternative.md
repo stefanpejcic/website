@@ -77,8 +77,6 @@ All three clients read the same MySQL 8.4 on the same server: a table of 10,000,
 | Peak RAM, 10 users | **10 MB** | 104 MB | 26 MB |
 | First 50 rows of the 10M-row table, 10 users | **313 req/s**, 31 ms | 45 req/s, 218 ms | 50 req/s, 197 ms |
 | SQL export of the 10M-row table | **27 s**, 16 MB RAM | stopped after 600 s | 106 s, 33 MB RAM |
-| Login page download | 227 KB | 505 KB | **23 KB** |
-| Sign in to the start page | 143 ms | 243 ms | **130 ms** |
 | Open the 10M-row table | 105 ms | 394 ms | **71 ms** |
 
 The export row is the one I see most in support tickets. phpMyAdmin's default time limit ended the export at row 6,998,443 with "Maximum execution time of 600 seconds exceeded" written into the file, so the dump looked complete until someone tried to restore it. Gavran writes rows as it reads them, so the same dump took 27 seconds and 16 MB of memory.
