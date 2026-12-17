@@ -1,42 +1,80 @@
 ---
-title: "Uninstall Apache Tomcat 10 on Windows or Linux"
-description: "Remove Apache Tomcat 10 completely: stop the Tomcat service, uninstall the program and delete the installation folder, on Windows and on Linux."
+title: "Uninstall Apache Tomcat on Linux or Windows"
+description: "Uninstall Apache Tomcat on Ubuntu or Debian with apt, remove a Tomcat unpacked from an archive with its systemd service, or uninstall it on Windows."
 date: "2020-07-15T20:03:28+00:00"
-updated: "2020-08-07T17:33:26+00:00"
+updated: "2026-12-17T16:11:08+00:00"
 categories: ["tomcat", "apache"]
 tags: ["Tomcat", "Windows"]
 image: "/blog/media/2020/07/maxresdefault.jpg"
 ---
 
-You can uninstall Apache Tomcat from either a Windows or Linux server with the following steps:
+How you uninstall Tomcat depends on how it was installed. If it came from a package, remove the package. If you unpacked it yourself, stop it, remove its service and delete the folder.
 
-## Step 1: Stop the Tomcat service
+**Before you start**, copy what you want to keep: your applications in `webapps` and the configuration in `conf`.
 
-- On Windows: On the machine where the product is installed, click **Start &gt; Control Panel &gt; Administrative Tools** and double-click **Services**. In the Services window, click Apache Tomcat in the **Name** column. In the left pane, click the **Stop** link.
+## Uninstall Tomcat on Ubuntu and Debian
 
-![](/blog/media/2020/07/image-24.png)
-
-- On Linux: Go to the **%TomcatDir%/bin/** directory and type the following command:
+Check which package is installed:
 
 ```
-./shutdown.sh
+dpkg -l | grep tomcat
 ```
 
-## Step 2. Remove the program
-
-- On Windows: On the machine where the product is installed, click **Start &gt; Control Panel** and open the **Uninstall or change program** dialog box. Right-click **Apache Software Foundation Tomcat 6 (remove only)** and click **Uninstall**.
-
-- On Linux: Open a command prompt and type:
+Then remove it, here for Tomcat 10:
 
 ```
-chkconfig --del tomcat6 rm -f /etc/init.d/tomcat10
+sudo systemctl stop tomcat10
+sudo apt purge tomcat10
+sudo apt autoremove
 ```
 
-## Step 3. Delete the installation folder
+`purge` also deletes the configuration in `/etc/tomcat10`. To keep it, use `apt remove`.
 
-- On Windows: Delete the Apache Tomcat installation folder; for example: `C:\Program Files\Apache Software Foundation`
-- On Linux: In the command prompt, type:
+## Uninstall Tomcat installed from an archive on Linux
+
+Stop it with the script from its `bin` folder:
 
 ```
-rm -rf /opt/ixiasoft/apache-tomcat10.0.xx
+/opt/tomcat/bin/shutdown.sh
 ```
+
+If you made a systemd service for it, remove the service:
+
+```
+sudo systemctl disable --now tomcat
+sudo rm /etc/systemd/system/tomcat.service
+sudo systemctl daemon-reload
+```
+
+Check that the path is right, then delete the folder:
+
+```
+ls /opt/tomcat
+sudo rm -rf /opt/tomcat
+```
+
+## Uninstall Tomcat on Windows
+
+1. Open **Services**, click Apache Tomcat in the **Name** column and then click **Stop**.
+
+![Stopping the Apache Tomcat service on Windows](/blog/media/2020/07/image-24.png)
+
+2. Open **Control Panel**, then **Uninstall a program**, right-click **Apache Tomcat** and click **Uninstall**.
+3. Delete the folder that is left in `C:\Program Files\Apache Software Foundation`.
+
+If you used the zip archive, there is no entry in the list of programs. Open the command prompt as Administrator in Tomcat's `bin` folder, remove the service and then delete the folder:
+
+```
+service.bat remove
+```
+
+## Check that Tomcat is gone
+
+On Linux, both commands should print nothing:
+
+```
+pgrep -fa org.apache.catalina.startup.Bootstrap
+sudo ss -ltnp | grep 8080
+```
+
+If the second one still prints something, another program uses port 8080.

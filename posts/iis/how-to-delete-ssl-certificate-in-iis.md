@@ -1,20 +1,46 @@
 ---
 title: "Delete an SSL certificate in IIS"
-description: "Remove an old or unused SSL certificate from IIS in four steps: open IIS Manager, select the server, open Server Certificates and delete the certificate."
+description: "Delete an SSL certificate in IIS Manager or with PowerShell, and check with netsh that no site still uses it, so that HTTPS doesn't stop working."
 date: "2018-03-06T15:20:00+00:00"
-updated: "2021-03-06T15:23:24+00:00"
+updated: "2026-12-17T16:11:08+00:00"
 categories: ["iis"]
 image: "/blog/media/2021/03/iis-server-certificate.png"
 tags: ["SSL/TLS", "Windows"]
 ---
 
-Here is how to delete SSL certificate in IIS:
+To delete an SSL certificate in IIS:
 
-1. Start Internet Information Service (IIS) Manager
-2. Click on Server Name (server hostname)
-3. On the right side, click on the **Server Certificates** button.
-4. Right-click on any of the certficate and delete it.
+1. Start Internet Information Services (IIS) Manager
+2. Click on the server name (server hostname)
+3. Open **Server Certificates**
+4. Right-click the certificate and click **Remove**
 
-![](/blog/media/2021/03/iis-server-certificate.png)
+![Server Certificates page in IIS Manager](/blog/media/2021/03/iis-server-certificate.png)
 
-*IIS SSL page*
+## Check that no site uses it
+
+Do this before you delete it. A site that still uses the certificate stops working over HTTPS. Open the command prompt as Administrator and run:
+
+```
+netsh http show sslcert
+```
+
+Every binding has a **Certificate Hash**. Compare it with the **Thumbprint** of the certificate, which you find in IIS when you double-click the certificate and open **Details**. If it is in the list, first choose the new certificate in **Bindings** of that site.
+
+## Delete the certificate with PowerShell
+
+Open PowerShell as Administrator and list the certificates with their thumbprints and expiry dates:
+
+```
+Get-ChildItem Cert:\LocalMachine\My | Format-Table Thumbprint, Subject, NotAfter
+```
+
+Delete the one you don't need. `-DeleteKey` also deletes its private key:
+
+```
+Remove-Item Cert:\LocalMachine\My\THUMBPRINT -DeleteKey
+```
+
+There is no undo. If you may need the certificate again, first export it with the private key: right-click it in IIS and click **Export**.
+
+IIS shows certificates from the **Personal** and **Web Hosting** stores. If yours isn't in the list above, look in `Cert:\LocalMachine\WebHosting`.

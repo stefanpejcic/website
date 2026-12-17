@@ -337,7 +337,7 @@ def layout(a, v):
     nav = ''.join(
         f'<a href="{h}" class="cursor-pointer hover:bg-action_back font-theme_bold px-3 py-1 pb-2 rounded-md transition-all sm:px-6 sm:py-2 lg:text-base'
         f'{" router-link-active" if h == "/blog/" else ""}">{l}</a>'
-        for h, l in (('/', 'Home'), ('/about', 'About'), ('/projects', 'Websites'),
+        for h, l in (('/', 'Home'), ('/about/', 'About'), ('/projects/', 'Websites'),
                      ('/blog/', 'Blog' if a.get('glitch_head') else '<span class="glitch" data-text="Blog">Blog</span>')))
     links = ''
     if a.get('prev'):
@@ -461,7 +461,7 @@ def build_post(it, posts, cat_by, v):
     chips = ''.join(f'<a class="tag tag-muted" href="{e(rel_url(t["url"]))}">#{e(t["name"])}</a>' for t in it['tags'])
     meta = ''
     if is_post:
-        meta = ('<div class="meta">By <a href="/about" rel="author">' + NAME + '</a>'
+        meta = ('<div class="meta">By <a href="/about/" rel="author">' + NAME + '</a>'
                 f' · <time datetime="{it["pub"].isoformat()}">{fmt_date(it["pub"])}</time>'
                 + (f' · Updated <time datetime="{it["upd"].isoformat()}">{fmt_date(it["upd"])}</time>' if updated else '')
                 + f' · {max(1, round(it["words"] / 200))} min read'
@@ -498,13 +498,13 @@ def build_post(it, posts, cat_by, v):
         nxt = rel_url(n['url']) if n else ''
 
     author = '' if not is_post else ('<aside class="author-box"><img src="/assets/stefanpejcic_cropped.jpg" alt="' + NAME + '" width="72" height="72" loading="lazy" />'
-              '<div><p class="name"><a href="/about" rel="author">' + NAME + '</a></p>'
+              '<div><p class="name"><a href="/about/" rel="author">' + NAME + '</a></p>'
               '<p>Sysadmin and co-founder of <a href="https://openpanel.com/?utm_source=pejcic.rs" rel="noopener">OpenPanel</a>, with more than a decade in web hosting, Linux servers and WordPress. Everything here was solved on real production servers.</p>'
-              '<p class="links"><a href="/about">About</a> · <a href="https://github.com/stefanpejcic" rel="me noopener">GitHub</a> · <a href="https://www.linkedin.com/in/stefan-pejcic" rel="me noopener">LinkedIn</a> · <a href="mailto:stefan@pejcic.rs">Email</a></p></div></aside>')
+              '<p class="links"><a href="/about/">About</a> · <a href="https://github.com/stefanpejcic" rel="me noopener">GitHub</a> · <a href="https://www.linkedin.com/in/stefan-pejcic" rel="me noopener">LinkedIn</a> · <a href="mailto:stefan@pejcic.rs">Email</a></p></div></aside>')
 
     attrs = f' data-url="{e(rel_url(it["url"]))}" data-title="{e(it["seo"])}"'
     if is_post:
-        attrs += f' data-published="{it["pub"].isoformat()}" data-edit="{e(REPO_EDIT + quote(it["src"]))}"'
+        attrs += f' data-published="{it["pub"].isoformat()}" data-updated="{it["upd"].isoformat()}" data-edit="{e(REPO_EDIT + quote(it["src"]))}"'
         if nxt:
             attrs += f' data-next="{e(nxt)}"'
     body = (crumbs_html(cr) + f'<article class="post"{attrs}><header><h1>{e(it["title"])}</h1>{meta}'
@@ -525,7 +525,7 @@ def build_post(it, posts, cat_by, v):
             art['keywords'] = ', '.join(t['name'] for t in it['tags'])
         head = (f'<meta property="article:published_time" content="{it["pub"].isoformat()}" />\n'
                 f'<meta property="article:modified_time" content="{it["upd"].isoformat()}" />\n'
-                f'<meta property="article:author" content="{SITE}/about" />\n'
+                f'<meta property="article:author" content="{SITE}/about/" />\n'
                 + (f'<meta property="article:section" content="{e(it["cat"]["name"])}" />\n' if it['cat'] else ''))
     md_url = rel_url(it['url']) + 'index.md'
     head += f'<link rel="alternate" type="text/markdown" title="Markdown" href="{e(md_url)}" />\n'
@@ -561,7 +561,7 @@ def og_image(url, title, kicker):
 def md_copy(it):
     """Plain Markdown of a post for AI tools and readers: title, source, date, then the text."""
     lines = [f'# {it["title"]}', '', f'> {it["desc"]}', '',
-             f'- URL: {it["url"]}', f'- Author: {NAME} ({SITE}/about)',
+             f'- URL: {it["url"]}', f'- Author: {NAME} ({SITE}/about/)',
              f'- Published: {it["pub"].date().isoformat()}']
     if (it['upd'] - it['pub']).total_seconds() > 86400:
         lines.append(f'- Updated: {it["upd"].date().isoformat()}')
@@ -877,7 +877,7 @@ def main():
     lines = [f'# {NAME} · Sysadmin Blog: full post index\n',
              f'> Every post on {DST}/ with a one-line summary, grouped by topic. Written by {NAME}, sysadmin and co-founder of OpenPanel, '
              'with more than a decade in web hosting, Linux servers and WordPress. Fixes come from real production hosting servers.\n',
-             f'About the author: {SITE}/about · Site overview: {SITE}/llms.txt · Full text of all posts: {DST}/llms-full.txt',
+             f'About the author: {SITE}/about/ · Site overview: {SITE}/llms.txt · Full text of all posts: {DST}/llms-full.txt',
              'Every post is also available as Markdown: add index.md to its URL.']
     for name, lst in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
         lines.append(f'\n## {name}\n')

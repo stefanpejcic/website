@@ -29,6 +29,9 @@
     var pub = new Date(post.getAttribute('data-published'));
     var years = (Date.now() - pub.getTime()) / (365.25 * 24 * 3600 * 1000);
     if (!(years >= 3)) return;
+    // a post refreshed in the last 3 years is not outdated
+    var upd = new Date(post.getAttribute('data-updated'));
+    if ((Date.now() - upd.getTime()) / (365.25 * 24 * 3600 * 1000) < 3) return;
     var when = pub.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
     var edit = post.getAttribute('data-edit');
     var note = document.createElement('aside');

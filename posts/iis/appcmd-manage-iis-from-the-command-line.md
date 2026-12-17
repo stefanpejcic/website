@@ -1,8 +1,8 @@
 ---
-title: "APPCMD: manage IIS from the command line"
-description: "Get started with AppCmd.exe, the command-line tool for IIS 7 and later: where it lives, its syntax, commands and objects, and how to automate IIS tasks."
+title: "AppCmd.exe: location, syntax and commands to manage IIS"
+description: "Where AppCmd.exe is, its syntax and the commands used most: list sites, worker processes, application pools and config, recycle a pool and back up IIS."
 date: "2020-07-18T14:40:24+00:00"
-updated: "2020-08-09T16:13:24+00:00"
+updated: "2026-12-17T16:11:08+00:00"
 categories: ["iis", "win"]
 tags: ["Windows"]
 image: "/blog/media/2020/07/Untitled-1.png"
@@ -12,9 +12,22 @@ image: "/blog/media/2020/07/Untitled-1.png"
 
 AppCmd enables you to easily control the server without using a graphical administration tool and to quickly automate server management tasks without writing code.
 
+The commands I use most often, from a command prompt opened as Administrator:
+
+| Task | Command |
+| --- | --- |
+| List all sites | `%systemroot%\system32\inetsrv\appcmd list sites` |
+| List only stopped sites | `appcmd list sites /state:Stopped` |
+| List worker processes (w3wp.exe) and their pools | `appcmd list wps` |
+| List application pools | `appcmd list apppools` |
+| Restart an application pool | `appcmd recycle apppool "DefaultAppPool"` |
+| Stop and start a site | `appcmd stop site "Default Web Site"` and `appcmd start site "Default Web Site"` |
+| Show the configuration of a site | `appcmd list config "Default Web Site/"` |
+| Back up the IIS configuration | `appcmd add backup MyBackup` |
+
 ## Getting started with APPCMD
 
-AppCmd.exe is located in the **%systemroot%\system32\inetsrv\** directory which is not path, so you will have to use the full path to executable or add the inetsrv directory to the path of your machine.
+AppCmd.exe is located in the **%systemroot%\system32\inetsrv\** directory which is not in the path, so you will have to use the full path to executable or add the inetsrv directory to the path of your machine.
 
 So, first let’s cd into the directory where AppCmd.exe file is located:
 

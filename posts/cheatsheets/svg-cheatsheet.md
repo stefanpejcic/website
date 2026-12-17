@@ -1,24 +1,15 @@
 ---
-title: "SVG cheat sheet: shapes, paths and strokes"
-description: "SVG cheat sheet with examples you can paste into an HTML file: basic shapes, polylines, paths with lineto and cubic curves, stroke styles and coordinates."
+title: "SVG cheat sheet: path commands, shapes and strokes"
+description: "SVG cheat sheet with a reference table of all path commands (M, L, H, V, C, S, Q, T, A, Z) and examples of shapes, curves and strokes to copy into HTML."
 date: "2020-08-05T13:50:41+00:00"
-updated: "2022-08-13T10:12:03+00:00"
+updated: "2026-12-17T16:11:08+00:00"
 categories: ["cheatsheets"]
 tags: ["Cheat sheet"]
 ---
 
 SVG is XML. You can put any of the following SVG examples in an HTML file, and open the file in browser.
 
-SVG logo
-The logo combines 2 entities displayed horizontally: the drawing of a flower or star shape with eight arms; and the text ‘SVG’. These 2 entities are set horizontally.
-
-SVG logo
-image/svg+xml
-
-2007-11-01
-
-The logo combines 2 entities displayed horizontally: the drawing of a flower or star shape with eight arms; and the text ‘SVG’. These 2 entities are set horizontally.
-SVG
+For paths, go straight to the [SVG path commands reference](#svg-path-commands-reference).
 
 ---
 
@@ -101,6 +92,34 @@ Path element is also the most complex to understand. If you are scripting SVG wi
     <path d = "M 700 50 l 100 100 m 0 -100 l 100 100 m 0 -100 l 100 100" stroke = "blue" stroke-width = "3"/>
 </svg>
 ```
+
+### SVG path commands reference
+
+All commands that can be in the `d` attribute. With a capital letter the coordinates are absolute, with a small letter they are relative to the current point.
+
+| Command | Name | Values | What it draws |
+| --- | --- | --- | --- |
+| `M` `m` | moveto | `x y` | Moves the pen without drawing |
+| `L` `l` | lineto | `x y` | Straight line to the point |
+| `H` `h` | horizontal lineto | `x` | Horizontal line |
+| `V` `v` | vertical lineto | `y` | Vertical line |
+| `C` `c` | cubic Bézier curve | `x1 y1 x2 y2 x y` | Curve with two control points |
+| `S` `s` | smooth cubic curve | `x2 y2 x y` | Continues a `C` curve, the first control point is mirrored |
+| `Q` `q` | quadratic Bézier curve | `x1 y1 x y` | Curve with one control point |
+| `T` `t` | smooth quadratic curve | `x y` | Continues a `Q` curve, the control point is mirrored |
+| `A` `a` | elliptical arc | `rx ry rotation large-arc sweep x y` | Part of an ellipse, the two flags are 0 or 1 |
+| `Z` `z` | closepath | none | Straight line back to the start |
+
+An example with a line, both kinds of curves, an arc and closepath:
+
+```
+<svg width="220" height="120" viewBox="0 0 220 120">
+<path d="M 10 60 H 40 C 50 10 70 10 80 60 Q 100 110 120 60 A 30 30 0 0 1 180 60 V 110 H 10 Z"
+fill="none" stroke="black" stroke-width="3"/>
+</svg>
+```
+
+If you repeat the same command, you can leave out the letter: `L 10 10 20 20` is the same as `L 10 10 L 20 20`. After `M`, further pairs of numbers are read as `L`.
 
 ### moveto, lineto
 

@@ -2,7 +2,7 @@
 title: "IIS APPCMD cheat sheet"
 description: "APPCMD cheat sheet for IIS 7 and later: list, start and stop sites, manage app pools, applications, virtual directories, backups and configuration from cmd."
 date: "2020-07-18T14:41:10+00:00"
-updated: "2022-08-13T09:45:17+00:00"
+updated: "2026-12-17T16:11:08+00:00"
 categories: ["cheatsheets", "iis"]
 tags: ["Cheat sheet", "Windows"]
 ---
@@ -122,7 +122,7 @@ APPCMD list apps /site.name:"Default Web Site"
 Create a new site
 
 ```
-APPCMD add site /name:MyNewSite /id:2 /bindings:"http/*:81:" /physicalPath:"C:MyNewSite"
+APPCMD add site /name:MyNewSite /id:2 /bindings:"http/*:81:" /physicalPath:"C:\MyNewSite"
 ```
 
 Delete the site named “MyNewSite”
@@ -164,7 +164,7 @@ APPCMD list vdirs /app.name:"Default Web Site/"
 Create a new virtual directory
 
 ```
-APPCMD add vdir /app.name:"MySite/app1" /path:/vdir1 /physicalPath:C:inetpubmysiteapp1vdir1
+APPCMD add vdir /app.name:"MySite/app1" /path:/vdir1 /physicalPath:C:\inetpub\mysite\app1\vdir1
 ```
 
 ---
