@@ -1,7 +1,7 @@
 ---
 title: "phpMyAdmin vs Gavran: a lightweight phpMyAdmin and pgAdmin alternative"
 description: "phpMyAdmin, pgAdmin, Adminer and Gavran side by side: how each is built, features, memory and speed on the same MySQL and PostgreSQL server, with the benchmark scripts."
-date: "2026-12-17T15:00:00+01:00"
+date: "2026-12-07T15:00:00+01:00"
 categories: ["mysql", "postgresql", "docker"]
 tags: ["phpMyAdmin", "MySQL", "MariaDB", "cPanel"]
 image: "/blog/media/2026/12/gavran-mysql-table.jpg"
