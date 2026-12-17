@@ -20,3 +20,5 @@ and change the following values:
 upload_max_filesize = 150M
 post_max_size = 150M
 ```
+
+For SQL files of several gigabytes, raising PHP's limits only goes so far. [Gavran](/blog/db/mysql/phpmyadmin-vs-gavran-lightweight-phpmyadmin-alternative/), a database client that installs next to phpMyAdmin in cPanel, streams imports and exports instead of holding them in PHP's memory.

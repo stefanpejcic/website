@@ -36,3 +36,5 @@ session.save_path = /tmp
 ```
 chmod 1777 /tmp
 ```
+
+If you need a database client while phpMyAdmin's sessions are broken, [Gavran](/blog/db/mysql/phpmyadmin-vs-gavran-lightweight-phpmyadmin-alternative/) installs next to it in cPanel and keeps its session in an encrypted cookie, so it does not use PHP sessions or `/tmp` at all.
