@@ -71,8 +71,8 @@ All three clients read the same MySQL 8.4 on the same server: a table of 10,000,
 
 | | Gavran 0.1.0 | phpMyAdmin 5.2.3 | Adminer 6.3.1 |
 |---|---|---|---|
-| Image download (amd64) | **5.8 MB** | 197 MB | 54.3 MB |
-| Image unpacked | **14.3 MB** | 589 MB | 175 MB |
+| Image download (amd64) | **6.9 MB**\* | 197 MB | 54.3 MB |
+| Image unpacked | **18.5 MB**\* | 589 MB | 175 MB |
 | RAM at idle | **3.6 MB** | 26 MB | 22 MB |
 | Peak RAM, 10 users | **10 MB** | 104 MB | 26 MB |
 | First 50 rows of the 10M-row table, 10 users | **313 req/s**, 31 ms | 45 req/s, 218 ms | 50 req/s, 197 ms |
@@ -81,7 +81,7 @@ All three clients read the same MySQL 8.4 on the same server: a table of 10,000,
 
 The export row is the one I see most in support tickets. phpMyAdmin's default time limit ended the export at row 6,998,443 with "Maximum execution time of 600 seconds exceeded" written into the file, so the dump looked complete until someone tried to restore it. Gavran writes rows as it reads them, so the same dump took 27 seconds and 16 MB of memory.
 
-Gavran 0.2.0, the first release with PostgreSQL, is 6.9 MB to download.
+\* Image sizes are of Gavran 0.2.0, the first release with PostgreSQL; the rest was measured on 0.1.0.
 
 ## Benchmark on PostgreSQL: pgAdmin, Adminer, pgweb and Gavran
 
