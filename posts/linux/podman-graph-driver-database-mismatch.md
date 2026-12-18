@@ -3,7 +3,7 @@ title: "Fix: Podman database graph driver does not match our graph driver"
 description: "Why Podman refuses to start with a graph driver mismatch on a fresh VPS cloned from a template, and how to reset its storage state before writing storage.conf."
 date: "2024-09-12T10:00:00+02:00"
 updated: "2026-12-18T10:00:00+01:00"
-categories: ["linux", "openpanel"]
+categories: ["linux", "podman", "openpanel"]
 tags: ["Ubuntu", "Debian", "Bash scripting"]
 ---
 

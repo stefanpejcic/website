@@ -2,7 +2,7 @@
 title: "Making a hosting panel faster: what we found measuring every page and cron job of OpenPanel"
 description: "How I timed every page and background command of OpenPanel, why most of the time went to helper processes like podman, apt and Perl, and the five fixes that cut it."
 date: "2026-12-16T16:00:00+01:00"
-categories: ["openpanel"]
+categories: ["openpanel", "podman"]
 tags: ["Cron jobs", "Logs", "Ubuntu"]
 image: "/blog/media/2026/12/openpanel-optimization-slowest.png"
 seo_title: "Making OpenPanel faster: measuring every page and cron job"
