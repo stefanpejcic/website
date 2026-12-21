@@ -241,13 +241,59 @@
     rails.forEach(function (r) { buildRail(r); updateRail(r); });
   });
 
+  // Top bar on posts (wide screens): the title of the post being read, once its own h1 is out of view,
+  // and a reading-progress line for that post. Follows infinite loading.
+  var topNav = posts.length && posts[0].getAttribute('data-published') && document.querySelector('body > nav, nav.fixed');
+  var navTitle = null, navBar = null;
+  if (topNav && topNav.children.length >= 2) {
+    navTitle = document.createElement('a');
+    navTitle.className = 'nav-post-title';
+    navTitle.href = '#';
+    navTitle.setAttribute('aria-hidden', 'true');
+    navTitle.tabIndex = -1;
+    navTitle.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var p = navTitle._post;
+      if (p) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+    topNav.insertBefore(navTitle, topNav.lastElementChild);
+    navBar = document.createElement('div');
+    navBar.className = 'nav-progress';
+    navBar.innerHTML = '<span></span>';
+    topNav.appendChild(navBar);
+  }
+  function updateNav() {
+    if (!navTitle || !wide.matches) return;
+    var navH = topNav.getBoundingClientRect().bottom, current = posts[0];
+    posts.forEach(function (p) { if (p.getBoundingClientRect().top < window.innerHeight * 0.35) current = p; });
+    if (navTitle._post !== current) {
+      navTitle._post = current;
+      var h1 = current.querySelector('h1');
+      navTitle.textContent = h1 ? h1.textContent : '';
+      navTitle.title = navTitle.textContent;
+    }
+    var h = current.querySelector('h1'), r = current.getBoundingClientRect();
+    // left-aligned with the post; ends 2rem before the menu
+    var navR = topNav.getBoundingClientRect(), menu = topNav.querySelector('.nav-post-title + *');
+    var logo = navTitle.previousElementSibling;
+    var left = Math.max(r.left - navR.left, logo ? logo.getBoundingClientRect().right - navR.left + 32 : 0), right = (menu ? menu.getBoundingClientRect().left : navR.right) - navR.left - 32;
+    navTitle.style.left = left + 'px';
+    navTitle.style.maxWidth = Math.max(0, right - left) + 'px';
+    var show = h && h.getBoundingClientRect().bottom < navH;
+    navTitle.classList.toggle('show', !!show);
+    navBar.classList.toggle('show', !!show);
+    var p = (navH - r.top) / Math.max(1, r.height - window.innerHeight + navH);
+    navBar.firstChild.style.transform = 'scaleX(' + Math.min(1, Math.max(0, p)) + ')';
+  }
+  updateNav();
+
   var ticking = false;
   window.addEventListener('scroll', function () {
     if (ticking) return;
     ticking = true;
-    window.requestAnimationFrame(function () { ticking = false; rails.forEach(updateRail); compactAuthors(); });
+    window.requestAnimationFrame(function () { ticking = false; rails.forEach(updateRail); compactAuthors(); updateNav(); });
   }, { passive: true });
-  var rebuild = function () { rails.forEach(function (r) { buildRail(r); updateRail(r); }); };
+  var rebuild = function () { rails.forEach(function (r) { buildRail(r); updateRail(r); }); updateNav(); };
   window.addEventListener('resize', rebuild);
   if (wide.addEventListener) wide.addEventListener('change', rebuild);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(rebuild);

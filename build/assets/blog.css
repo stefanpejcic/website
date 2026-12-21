@@ -196,6 +196,24 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
   .toc li.step-out::before { left: 1px; transform: scaleX(-1); }
 }
 
+/* top bar on posts: current post title + reading progress (blog.js), wide screens only */
+.nav-post-title, .nav-progress { display: none; }
+@media (min-width: 1280px) {
+  .nav-post-title {
+    /* left edge and width are set by blog.js: starts where the post starts, stops before the menu */
+    display: block; position: absolute; top: 50%; text-align: left;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font: 500 .9rem/1.4 Inter, ui-sans-serif, system-ui, sans-serif; color: var(--head);
+    opacity: 0; transform: translateY(calc(-50% - 4px)); pointer-events: none; transition: opacity .25s ease, transform .25s ease, color .15s;
+  }
+  .nav-post-title.show { opacity: 1; transform: translateY(-50%); pointer-events: auto; }
+  .nav-post-title:hover { color: var(--accent); }
+  .nav-progress { display: block; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; opacity: 0; transition: opacity .25s ease; pointer-events: none; }
+  .nav-progress.show { opacity: 1; }
+  .nav-progress span { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+}
+@media (prefers-reduced-motion: reduce) { .nav-post-title, .nav-progress { transition: none; } }
+
 /* "Written by" card in the desktop sidebar; the bottom author box stays for narrow screens */
 .side-author { display: none; }
 @media (min-width: 1280px) {
