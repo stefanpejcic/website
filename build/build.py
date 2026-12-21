@@ -482,7 +482,19 @@ def build_post(it, posts, cat_by, v):
                 cls += ' step-out'
             prev = t['level']
             lis += f'<li class="{cls}"><a href="#{e(t["id"])}">{e(t["text"])}</a></li>'
-        toc = f'<div class="toc-wrap"><details class="toc" open><summary>On this page</summary><ol>{lis}</ol></details></div>'
+        toc = f'<details class="toc" open><summary>On this page</summary><ol>{lis}</ol></details>'
+    # desktop sidebar: "Written by" card (posts) above "On this page"; the card shrinks once the reader scrolls
+    side_author = '' if not is_post else (
+        '<div class="side-author"><p class="label">Written by</p><div class="card">'
+        '<a class="who" href="/about/" rel="author"><img src="/assets/stefanpejcic_cropped.jpg" alt="" width="44" height="44" loading="lazy" />'
+        '<span><span class="name">' + NAME + '</span><span class="role">Linux System Administrator</span><span class="exp">10+ years of experience</span></span></a>'
+        '<div class="more"><p class="bio">Web hosting, Linux servers and WordPress. Everything here was solved on real production servers.</p>'
+        '<div class="follow"><p>Never miss a new post</p>'
+        f'<a class="g-pref" href="https://www.google.com/preferences/source?q={quote(SITE.split("//")[1])}" rel="noopener" target="_blank">'
+        '<img src="/assets/img/google-preferred-source-dark.webp" alt="Add as a preferred source on Google" width="676" height="213" loading="lazy" /></a></div>'
+        '</div></div></div>')
+    if toc or side_author:
+        toc = f'<div class="toc-wrap"><div class="side">{side_author}{toc}</div></div>'
 
     related, nxt = '', ''
     if is_post:

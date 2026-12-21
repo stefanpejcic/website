@@ -67,6 +67,8 @@ main p { line-height: 1.75; }
 .site-footer a:hover { color: rgb(99 102 241); }
 @media (min-width: 640px) { .site-footer { padding: 0 4rem 4rem; } }
 @media (min-width: 978px) { .site-footer { padding: 0 6rem 4rem; } }
+/* wide screens: the footer spans what a blog post uses, article (832px) + sidebar (2.5rem + 260px) */
+@media (min-width: 1280px) { .site-footer { max-width: calc(832px + 2.5rem + 260px + 12rem); } }
 .inline-flex { display: inline-flex; }
 
 /* home has no footer: no extra space below it, so a page that fits does not scroll */

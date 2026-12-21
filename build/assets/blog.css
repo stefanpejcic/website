@@ -162,9 +162,14 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
 .post-body { position: relative; }
 @media (min-width: 1280px) {
   /* Cloudflare-docs style: a thin rail, h3 entries step right, active entry marked on the rail */
-  .toc-wrap { position: absolute; top: 0; bottom: 0; left: 100%; margin-left: 2.5rem; width: min(260px, calc((100vw - 832px) / 2 - 3.5rem)); }
+  /* article + sidebar are centred together: the whole column moves left by half the sidebar */
+  .blog-main:has(.toc-wrap) { --side-w: 260px; position: relative; left: calc((2.5rem + var(--side-w)) / -2); }
+  .toc-wrap { position: absolute; top: 0; bottom: 0; left: 100%; margin-left: 2.5rem; width: var(--side-w); }
+  /* title and meta run across the article and the sidebar; the sidebar starts below them */
+  .post:has(.toc-wrap) > header, .blog-main:has(.toc-wrap) > .crumbs { width: calc(100% + 2.5rem + var(--side-w)); }
+  .toc-wrap .side { position: sticky; top: 7rem; max-height: calc(100vh - 9rem); display: flex; flex-direction: column; }
   .toc {
-    position: sticky; top: 7rem; max-height: calc(100vh - 9rem); overflow-y: auto;
+    flex: 1 1 auto; min-height: 0; overflow-y: auto;
     background: none; border: 0; border-radius: 0; padding: 0; margin: 0;
     font: .8125rem/1.375 Inter, ui-sans-serif, system-ui, sans-serif;
   }
@@ -190,6 +195,42 @@ a.more { display: inline-block; margin-top: 1rem; font-family: var(--mono); font
   .toc li.step-in::before { left: -15px; }
   .toc li.step-out::before { left: 1px; transform: scaleX(-1); }
 }
+
+/* "Written by" card in the desktop sidebar; the bottom author box stays for narrow screens */
+.side-author { display: none; }
+@media (min-width: 1280px) {
+  .post > .author-box { display: none; }
+  .side-author { display: block; flex: none; margin-bottom: 1.5rem; font: .8125rem/1.45 Inter, ui-sans-serif, system-ui, sans-serif; transition: margin .3s ease; }
+  /* double border: a 1px line, then a 4px ring of the page background inside it */
+  .side-author .card {
+    padding: 1.1rem 1.15rem; background: var(--card); border: 1px solid #363636; border-radius: .6rem;
+    box-shadow: inset 0 0 0 4px rgb(17 17 17); transition: padding .3s ease;
+  }
+  .side-author .label { max-height: 1.4rem; overflow: hidden; margin-bottom: .6rem; font-size: .875rem; font-weight: 500; color: var(--muted); transition: opacity .25s, max-height .3s ease, margin .3s ease; }
+  .side-author .who { display: flex; align-items: center; gap: .7rem; color: var(--head); }
+  .side-author .who img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: 50% 8%; flex: none; transition: width .3s ease, height .3s ease; }
+  .side-author .who > span { display: flex; flex-direction: column; min-width: 0; }
+  .side-author .name { font-weight: 600; font-size: .875rem; transition: color .15s; }
+  .side-author .who:hover .name { color: var(--accent); }
+  .side-author .role { color: var(--muted); font-size: .75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .side-author .exp { max-height: 1.2rem; overflow: hidden; margin-top: .1rem; font-size: .7rem; color: rgb(110 110 110); transition: max-height .3s ease, opacity .25s ease, margin .3s ease; }
+  .side-author.compact .exp { max-height: 0; opacity: 0; margin-top: 0; }
+  .side-author .more { max-height: 16rem; overflow: hidden; transition: max-height .35s ease, opacity .25s ease; }
+  .side-author .bio { margin-top: .7rem; color: rgb(170 170 170); }
+  /* Google's own "preferred source" badge image */
+  .side-author .follow { margin-top: .9rem; padding-top: .9rem; border-top: 1px solid #36363680; }
+  .side-author .follow p { margin-bottom: .55rem; font-size: .75rem; font-weight: 500; color: var(--muted); }
+  .side-author .g-pref { display: block; width: 140px; transition: opacity .15s, transform .15s; }
+  .side-author .g-pref img { display: block; width: 100%; height: auto; }
+  .side-author .g-pref:hover { opacity: .85; transform: translateY(-1px); }
+  /* compact once scrolled: avatar, name and role only */
+  .side-author.compact { margin-bottom: 1.1rem; }
+  .side-author.compact .card { padding: .7rem .85rem; }
+  .side-author.compact .label { opacity: 0; max-height: 0; margin-bottom: 0; }
+  .side-author.compact .who img { width: 30px; height: 30px; }
+  .side-author.compact .more { max-height: 0; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .side-author, .side-author * { transition: none !important; } }
 
 /* related: titles only */
 .related ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }

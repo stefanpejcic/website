@@ -178,6 +178,8 @@
       sep.className = 'next-post-sep';
       sep.innerHTML = '<span>Next post</span>';
       art = document.importNode(art, true);
+      // the author never changes: the first post's card moves along (blog:postview) instead of a new one
+      art.querySelectorAll('.side-author').forEach(function (c) { c.remove(); });
       main.insertBefore(sep, sentinel);
       main.insertBefore(art, sentinel);
       posts.push(art);
@@ -220,11 +222,30 @@
 
   /* ---------- scroll / resize ---------- */
 
+  // sidebar "Written by" card: full at the top of the post, compact once the reader scrolls into it
+  // With infinite loading there is one card: it moves into the sidebar of the post being read, and stays compact there.
+  function compactAuthors() {
+    document.querySelectorAll('.side-author').forEach(function (c) {
+      var body = c.closest('.post-body');
+      if (body) c.classList.toggle('compact', c.closest('article.post') !== posts[0] || body.getBoundingClientRect().top < 40);
+    });
+  }
+  compactAuthors();
+  document.addEventListener('blog:postview', function (ev) {
+    var card = document.querySelector('.side-author');
+    var target = posts.filter(function (p) { return p.getAttribute('data-url') === ev.detail.url; })[0];
+    var side = target && target.querySelector('.toc-wrap .side');
+    if (!card || !side || side.contains(card)) return;
+    side.insertBefore(card, side.firstChild);
+    compactAuthors();
+    rails.forEach(function (r) { buildRail(r); updateRail(r); });
+  });
+
   var ticking = false;
   window.addEventListener('scroll', function () {
     if (ticking) return;
     ticking = true;
-    window.requestAnimationFrame(function () { ticking = false; rails.forEach(updateRail); });
+    window.requestAnimationFrame(function () { ticking = false; rails.forEach(updateRail); compactAuthors(); });
   }, { passive: true });
   var rebuild = function () { rails.forEach(function (r) { buildRail(r); updateRail(r); }); };
   window.addEventListener('resize', rebuild);
