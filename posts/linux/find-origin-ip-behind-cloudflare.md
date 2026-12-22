@@ -147,6 +147,12 @@ The firewall stops direct HTTP, but the IP can still leak through DNS as shown a
 
 The principle is the same as the firewall one: open and publish only what has to be reachable, and nothing wider.
 
+## On OpenPanel
+
+If you run [OpenPanel](https://openpanel.com), you do not have to assemble the firewall rules by hand for the web layer. OpenPanel ships a built-in Cloudflare-only mode: per domain there is a **Restrict to Cloudflare** action (also available as a bulk action), and once it is on, the server only lets requests in through Cloudflare's proxy and answers everything else with a `403`. That closes the direct-to-origin path for that domain without you touching a single rule. It is documented under [Manage domains](https://openpanel.com/docs/admin/domains/), and the Security center even flags the mismatches for you: domains that are proxied through Cloudflare but not restricted, and domains that are restricted but not actually proxied (whose visitors would get a `403`).
+
+Two things it does not do, so keep them in mind: the toggle enforces at the web server with a `403`, so for the strongest setup you still want the firewall rule above dropping `80`/`443` from non-Cloudflare IPs, and it does nothing about the DNS leaks, so the TXT, MX and subdomain cleanup in the previous sections still applies.
+
 ## Verify
 
 Re-run the direct request against the origin IP. After the firewall change it should no longer serve the site:

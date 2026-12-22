@@ -35,6 +35,9 @@ html { scroll-padding-top: 6rem; }
 @media (min-width: 978px) { .list-head h1 { font-size: 3rem; line-height: 1; } .post h1 { font-size: 2.2rem; } }
 .list-head .page-no { font-size: 1rem; color: var(--muted); font-family: var(--mono); }
 .list-head p, .term-desc p { margin-top: .9rem; font-size: 1.05rem; }
+/* Blog home: tagline sits beside the title, not under it (wraps below on narrow screens) */
+.list-head:has(.site-description) { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1.25rem; row-gap: .25rem; }
+.list-head:has(.site-description) .site-description { margin-top: 0; }
 .term-desc p:last-child:has(a[href*="www."]) { font-size: .85rem; text-align: left !important; }
 .site-description { color: var(--text); }
 .site-description a { color: var(--head); border-bottom: 1px solid rgb(108 108 108); }
