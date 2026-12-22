@@ -1,7 +1,7 @@
 ---
 title: "Varnish tuning for WordPress: OOM kills, purges that never worked and a 404 cached for a day"
 description: "Varnish made WordPress 90 times faster, but a full cache got it OOM killed, purges returned 405 and 404s stuck for a day. The settings and VCL that fix it."
-date: "2026-12-26T10:00:00+01:00"
+date: "2026-11-26T10:00:00+01:00"
 categories: ["linux", "wp"]
 tags: ["WordPress", "Apache", "PHP-FPM"]
 image: "/blog/media/2026/12/varnish-memory-full-cache.png"

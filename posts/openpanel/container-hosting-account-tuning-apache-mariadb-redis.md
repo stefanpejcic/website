@@ -1,7 +1,7 @@
 ---
 title: "Tuning a hosting account in containers: Apache, MariaDB, Redis and OpenLiteSpeed before and after"
 description: "I measured the default configs of an OpenPanel account one service at a time. What was slow, what got killed, what I changed and which tuning did nothing."
-date: "2026-12-28T10:00:00+01:00"
+date: "2026-11-28T10:00:00+01:00"
 categories: ["openpanel", "linux"]
 tags: ["Apache", "MariaDB", "LiteSpeed", "SSL/TLS"]
 image: "/blog/media/2026/12/hosting-account-mariadb-buffer-pool.png"

@@ -1,7 +1,7 @@
 ---
 title: "Linux kernel tuning for a hosting server: which sysctl settings matter"
 description: "Which kernel defaults are already fine on a shared hosting server, the five sysctl settings worth changing for speed and memory, and what OpenPanel ships."
-date: "2026-12-22T10:00:00+01:00"
+date: "2026-11-22T10:00:00+01:00"
 categories: ["linux", "openpanel"]
 tags: ["Networking", "Ubuntu", "Debian"]
 ---
