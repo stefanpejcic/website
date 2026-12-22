@@ -1,5 +1,5 @@
 ---
-title: "cPanel information disclosure: a team user can read the owner account's session IP addresses"
+title: "cPanel information disclosure: team users can read owner account data through ungated UAPI functions"
 description: "A cPanel team user with no privileges can read the owner account's data through several UAPI functions that skip their feature check: active session IPs, FTP accounts, the last-login IP, account info and 2FA status."
 date: "2026-12-25T11:00:00+01:00"
 categories: ["cp", "linux"]
