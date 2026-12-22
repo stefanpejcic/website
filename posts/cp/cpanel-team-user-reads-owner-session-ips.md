@@ -90,3 +90,26 @@ This is a confidentiality issue: a lower-trust team user learns the administrato
 There is no supported per-account toggle for this, so until cPanel changes it, the only lever you have is how many team users you hand out and how much you trust them. I have reported it to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
 
 To verify a fix once it ships, call `list_active_sessions` as a team user again and confirm it no longer returns the owner's sessions.
+
+## The same gap in other functions
+
+cPanel gates a team user's access per UAPI function, mostly through a feature check inside each function. That works for most of the account: as the same low-privilege team user I was refused by `Mysql/*` ("You do not have the feature mysql"), and likewise by the API-tokens, PGP, backups, File Manager, DNSSEC, WP Toolkit and Sitejet functions. The problem is that `ActiveSessions::list_active_sessions` is not the only function that forgot the check. A few more `list`/`get` functions return the owner account's data to a team user that holds no matching privilege:
+
+| Function | What it returns to an unprivileged team user |
+|---|---|
+| `Ftp/list_ftp` | the account's FTP accounts (username and home directory), while `Features/has_feature?name=ftp` reports the team user does not have FTP |
+| `LastLogin/get_last_or_current_logged_in_ip` | a login IP for the account (this one is core cPanel, not the Meridian package) |
+| `Variables/get_user_information` | the owner/reseller name, the account IP, the plan, the home directory, and the contact email if one is set |
+| `TwoFactorAuth/get_user_configuration` | whether the account has two-factor authentication enabled |
+
+The FTP one is the clearest: listing FTP accounts should need the `ftp` feature the same way adding or deleting them does, but the list function skips it. The last-login IP is the same class of leak as the session list. The 2FA flag is minor on its own, but together with the session list's `tfa_verified` it tells a team user whether 2FA actually protects the account.
+
+Reproducing the FTP one, as a team user with no FTP feature:
+
+```bash
+curl -sk -b /tmp/j \
+  "https://SERVER:2083/cpsessXXXX/execute/Ftp/list_ftp"
+# -> status 1, a list of the account's FTP users and home directories
+```
+
+None of this is privilege escalation, and I did not test any write function (I did not want to change the account), but the write side of the same no-feature set is worth cPanel auditing too. The fix is the same in every case: give these `list`/`get` functions the feature gate their own module's management functions already enforce, so a team user without a feature cannot read that feature's data.
