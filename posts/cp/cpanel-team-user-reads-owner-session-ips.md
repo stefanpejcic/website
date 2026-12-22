@@ -1,5 +1,5 @@
 ---
-title: "cPanel: a team user can read the owner account's session IP addresses"
+title: "cPanel information disclosure: a team user can read the owner account's session IP addresses"
 description: "The UAPI ActiveSessions::list_active_sessions has no feature gate, so a low-privilege cPanel team user can read the owner account's session IPs, including the IPs an administrator logged in from. How to reproduce and check."
 date: "2026-12-25T11:00:00+01:00"
 categories: ["cp", "linux"]
