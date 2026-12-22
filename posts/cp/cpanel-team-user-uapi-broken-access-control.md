@@ -137,27 +137,21 @@ Then, logged in as a team user with no roles, call each of the functions above w
 
 ## Severity and the fix
 
-These are mostly confidentiality issues, with one integrity issue on the write side. None of it is privilege escalation, but concretely, a team user who was given no features beyond a password change can do all of the following.
+None of this is an account takeover. But a team user who was handed no features beyond changing their own password can still do all of this.
 
-Read, without any matching feature:
+Read, with no matching feature:
 
-- Pull the IP address and timestamp of every administrator "Switch to User" login into the account, and whether that session passed 2FA, for example see that an admin opened the account from `203.0.113.10` a few minutes ago on an unverified session (`ActiveSessions/list_active_sessions`).
-- Enumerate the account's FTP accounts: each username and the exact home directory it is pointed at, which maps the account's layout for a later targeted attack (`Ftp/list_ftp`).
-- Read the account's last login IP (`LastLogin/get_last_or_current_logged_in_ip`).
-- Read the reseller/owner name, the account's main IP, the hosting plan, the home-directory path, and the contact email if one is set (`Variables/get_user_information`).
-- Learn whether the account has two-factor authentication enabled at all (`TwoFactorAuth/get_user_configuration`).
+- the IP and time of every administrator "Switch to User" login into the account, and whether it passed 2FA (`ActiveSessions/list_active_sessions`)
+- the account's FTP users and the home directory each points at (`Ftp/list_ftp`)
+- the last login IP (`LastLogin/get_last_or_current_logged_in_ip`)
+- the owner/reseller name, account IP, plan, home directory and contact email (`Variables/get_user_information`)
+- whether 2FA is turned on (`TwoFactorAuth/get_user_configuration`)
 
-Change, without any matching feature:
+Change, with no matching feature:
 
-- Set the disk quota of any existing FTP account (`Ftp/set_quota`): drop it to `0` so that FTP user can no longer upload, or raise it past the plan limit, all without the `ftpaccts` feature. For example, `Ftp/set_quota?user=someftpuser&quota=0` quietly breaks that account's uploads.
-- Turn the account-wide CardDAV shared global address book on or off (`DAV/enable_shared_global_addressbook` / `disable_shared_global_addressbook`).
-- Reset the account's plugin UUID (`Plugins/reset_uuid`), the identifier cPanel ties to the account for plugin and analytics purposes.
-- Write arbitrary keys into the account's personalization store (`NVData/set`, `Personalization/set`) and bump the interface cache-buster (`CacheBuster/update`).
+- the disk quota of any FTP account, for example `Ftp/set_quota?user=someftpuser&quota=0` to quietly break that account's uploads
+- a few low-value settings: the CardDAV shared address book, the plugin UUID, personalization keys
 
-I also tested the write side on a disposable test account, and it holds up well. The team user I used has only five features (`password`, `setlang`, `twofactorauth`, `updatecontact`, `updatenotificationprefs`), so anything else that writes to the account and is not gated is a gap. I probed every account-changing function I could name, by calling it with no arguments: a gated function fails with "You do not have the feature ...", while an ungated one fails on a missing argument, so the map comes back without creating or deleting anything. Adding or deleting domains, subdomains, addon and parked domains, email accounts and forwarders, FTP accounts, databases, cron jobs, redirects, SSL, Passenger apps and sub-users were all correctly gated, as were all the File Manager writes.
+The rest of the account is fine. I probed every add and delete I could name (domains, email, databases, cron, SSL, File Manager, sub-users) and they are all correctly gated. The gap is only this handful of functions that skip the feature check their own module enforces everywhere else.
 
-Only one account-changing write reached past the feature wall: `Ftp/set_quota`, covered in the FTP section above. The handful of other ungated writes only change the account's own low-value state (its personalization store, a cache-buster token, a CardDAV shared-addressbook toggle, the plugin UUID, a temp-user record), with nothing that discloses a secret or escalates privilege. So the write side is in good shape apart from the FTP module, and the real surface is the read side above.
-
-There is no fix to apply on your side right now: this is simply how the Team feature behaves today, and there is no per-account or per-function toggle to close these gaps. Where the proper fix belongs is in cPanel's code: each of these functions needs the feature gate its own module's management functions already enforce, and `ActiveSessions` additionally needs team scoping so a team user cannot read the owner's sessions. Until that ships, the setting is the whole feature.
-
-Worth keeping in mind that this is still a young part of the product. cPanel introduced Manage Team as an experimental feature in version 108 (2022) and only fully released it in version 112 (2023), and gaps like these suggest it is not yet production-ready for untrusted sub-users. My recommendation is to leave the Team feature disabled until cPanel tightens the access control, and if you do use it, only hand team logins to people you fully trust, because as shown above a team user with zero features can still read and change the things listed here. I have reported this to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
+There is no fix to apply on your side: this is how the Team feature works today, and the real fix is in cPanel's code. Manage Team is still young, experimental in version 108 (2022) and only fully released in 112 (2023), and gaps like these say it is not ready for untrusted sub-users. I would leave Team off until cPanel tightens it, and if you do use it, only for people you fully trust. I have reported this to cPanel.
