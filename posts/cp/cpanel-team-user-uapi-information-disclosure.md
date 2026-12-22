@@ -69,20 +69,26 @@ The response, with the IP addresses replaced by the documentation range here:
 
 Every row is `is_possessed: 1` and `is_current: 0`: a team user, who created none of these sessions, is reading the IP and time of each administrator log-in-as into the owner account. On the server above the account used a custom theme (`cpanel-apf`) and the call still returned the data; I also reproduced it with the account on Jupiter, so only the UI surface is Meridian-specific, not the leak.
 
-## FTP accounts (`Ftp/list_ftp`)
+## FTP accounts (`Ftp/list_ftp` and `Ftp/set_quota`)
 
-`Ftp/list_ftp` returns the account's FTP accounts (username and home directory) to a team user who does not have the FTP feature. Adding or deleting an FTP account needs the `ftp` feature; listing them skips the check, which is the same mistake as the session list.
+The `Ftp` module is the clearest example of the inconsistency. Adding, deleting or re-passwording an FTP account each require the `ftpaccts` feature and are correctly refused for a team user who does not have it. But two functions in the same module skip that check:
 
 ```bash
-# the team user does not have FTP:
-curl -sk -b /tmp/j "https://SERVER:2083/cpsessXXXX/execute/Features/has_feature?name=ftp"
-# -> no feature granted
+# the team user does not have the ftpaccts feature:
+curl -sk -b /tmp/j "https://SERVER:2083/cpsessXXXX/execute/Ftp/add_ftp"
+# -> "You do not have the feature ftpaccts."
 
 # ...yet this returns the account's FTP users and their home directories:
 curl -sk -b /tmp/j "https://SERVER:2083/cpsessXXXX/execute/Ftp/list_ftp"
+# -> status 1, the FTP accounts
+
+# ...and this reaches the account lookup instead of the feature wall,
+# so a team user with no FTP feature can change an FTP account's quota:
+curl -sk -b /tmp/j \
+  "https://SERVER:2083/cpsessXXXX/execute/Ftp/set_quota?user=someftpuser&quota=50"
 ```
 
-This leaks the account's FTP usernames and home-directory paths to a user who has no FTP privilege.
+So `list_ftp` leaks the account's FTP usernames and home-directory paths, and `set_quota` lets a team user with no FTP privilege change an existing FTP account's disk quota, while the rest of the module is gated as it should be.
 
 ## Last login IP (`LastLogin/get_last_or_current_logged_in_ip`)
 
@@ -133,6 +139,8 @@ Then, logged in as a team user with no roles, call each of the functions above w
 
 These are confidentiality issues: a lower-trust team user learns the administrator's management IPs, the account's FTP users, the last-login IP, the reseller and account metadata, and the 2FA state. None of it is privilege escalation.
 
-I also tested the write side on a disposable test account, and it holds up better: the sensitive and destructive write functions are correctly feature-gated. As the same no-privilege team user I was refused when creating a full-access API token (`apitokens`), editing the IP deny list (`ipdeny`), saving the stats configuration (`statselect`), touching the trash (`filemanager`) and the database functions (`mysql` / `postgres`). A few ungated writes do run, but they only change the account's own low-value state (its personalization store, a cache-buster token, a CardDAV shared-addressbook toggle, the plugin UUID, a temp-user record), with nothing that discloses a secret or escalates privilege. So the real gap is on the read side above, and the write side is worth cPanel confirming rather than a finding on its own.
+I also tested the write side on a disposable test account, and it holds up well. The team user I used has only five features (`password`, `setlang`, `twofactorauth`, `updatecontact`, `updatenotificationprefs`), so anything else that writes to the account and is not gated is a gap. I probed every account-changing function I could name, by calling it with no arguments: a gated function fails with "You do not have the feature ...", while an ungated one fails on a missing argument, so the map comes back without creating or deleting anything. Adding or deleting domains, subdomains, addon and parked domains, email accounts and forwarders, FTP accounts, databases, cron jobs, redirects, SSL, Passenger apps and sub-users were all correctly gated, as were all the File Manager writes.
 
-The fix is the same in every case: give these `list` and `get` functions the feature gate their own module's management functions already enforce, and for `ActiveSessions` add team scoping so a team user cannot read the owner's sessions. There is no supported per-account toggle, so until cPanel changes it, the only lever you have is how many team users you hand out and how much you trust them. I have reported this to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
+Only one account-changing write reached past the feature wall: `Ftp/set_quota`, covered in the FTP section above. The handful of other ungated writes only change the account's own low-value state (its personalization store, a cache-buster token, a CardDAV shared-addressbook toggle, the plugin UUID, a temp-user record), with nothing that discloses a secret or escalates privilege. So the write side is in good shape apart from the FTP module, and the real surface is the read side above.
+
+The fix is the same in every case: give these `list`, `get` and `set_quota` functions the feature gate their own module's management functions already enforce, and for `ActiveSessions` add team scoping so a team user cannot read the owner's sessions. There is no supported per-account toggle, so until cPanel changes it, the only lever you have is how many team users you hand out and how much you trust them. I have reported this to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
