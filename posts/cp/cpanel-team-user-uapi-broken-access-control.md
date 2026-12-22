@@ -154,4 +154,4 @@ Change, with no matching feature:
 
 The rest of the account is fine. I probed every add and delete I could name (domains, email, databases, cron, SSL, File Manager, sub-users) and they are all correctly gated. The gap is only this handful of functions that skip the feature check their own module enforces everywhere else.
 
-There is no fix to apply on your side: this is how the Team feature works today, and the real fix is in cPanel's code. Manage Team is still young, experimental in version 108 (2022) and only fully released in 112 (2023), and gaps like these say it is not ready for untrusted sub-users. I would leave Team off until cPanel tightens it, and if you do use it, only for people you fully trust. I have reported this to cPanel.
+There is no fix to apply on your side: this is how the Team feature works today, and the real fix is in cPanel's code. Manage Team is still young, experimental in version 108 (2022) and only fully released in 112 (2023), and gaps like these say it is not ready for untrusted sub-users. I would leave Team off until cPanel tightens it, and if you do use it, only for people you fully trust.
