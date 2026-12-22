@@ -1,13 +1,13 @@
 ---
-title: "cPanel information disclosure: team users can read owner account data through ungated UAPI functions"
-description: "A cPanel team user with no privileges can read the owner account's data through several UAPI functions that skip their feature check: active session IPs, FTP accounts, the last-login IP, account info and 2FA status."
+title: "cPanel broken access control: team users read and change owner account data through ungated UAPI functions"
+description: "A cPanel team user with no privileges can read and even change the owner account's data through UAPI functions that skip their feature check: active session IPs, FTP accounts, the last-login IP, account info, 2FA status, and an FTP quota write."
 date: "2026-12-25T11:00:00+01:00"
 categories: ["cp", "linux"]
 tags: ["Security", "cPanel"]
 image: "/blog/media/2026/12/meridian-active-sessions.png"
 ---
 
-While reviewing cPanel & WHM v138 I found that a low-privilege team user can read a range of the owner account's data through UAPI functions that forgot their feature check. The worst is the list of active sessions, which exposes the IP addresses an administrator logged in from, but it is not the only one. None of this is an account takeover, so I rate it low-to-medium, but a team sub-user should not see any of it. I reproduced it on two independent servers, on Jupiter and on a custom theme, so it is not tied to any one theme.
+While reviewing cPanel & WHM v138 I found that a low-privilege team user can read, and in one case change, the owner account's data through UAPI functions that forgot their feature check. This is broken access control: the function runs the work before (or instead of) checking that the caller holds the feature it belongs to. Most of what leaks is read-only, and the worst of that is the list of active sessions, which exposes the IP addresses an administrator logged in from; one function also lets the team user write. None of this is an account takeover, so I rate it low-to-medium, but a team sub-user with no features should be able to do none of it. I reproduced it on two independent servers, on Jupiter and on a custom theme, so it is not tied to any one theme.
 
 ## How cPanel gates a team user
 
@@ -137,7 +137,22 @@ Then, logged in as a team user with no roles, call each of the functions above w
 
 ## Severity and the fix
 
-These are confidentiality issues: a lower-trust team user learns the administrator's management IPs, the account's FTP users, the last-login IP, the reseller and account metadata, and the 2FA state. None of it is privilege escalation.
+These are mostly confidentiality issues, with one integrity issue on the write side. None of it is privilege escalation, but concretely, a team user who was given no features beyond a password change can do all of the following.
+
+Read, without any matching feature:
+
+- Pull the IP address and timestamp of every administrator "Switch to User" login into the account, and whether that session passed 2FA, for example see that an admin opened the account from `203.0.113.10` a few minutes ago on an unverified session (`ActiveSessions/list_active_sessions`).
+- Enumerate the account's FTP accounts: each username and the exact home directory it is pointed at, which maps the account's layout for a later targeted attack (`Ftp/list_ftp`).
+- Read the account's last login IP (`LastLogin/get_last_or_current_logged_in_ip`).
+- Read the reseller/owner name, the account's main IP, the hosting plan, the home-directory path, and the contact email if one is set (`Variables/get_user_information`).
+- Learn whether the account has two-factor authentication enabled at all (`TwoFactorAuth/get_user_configuration`).
+
+Change, without any matching feature:
+
+- Set the disk quota of any existing FTP account (`Ftp/set_quota`): drop it to `0` so that FTP user can no longer upload, or raise it past the plan limit, all without the `ftpaccts` feature. For example, `Ftp/set_quota?user=someftpuser&quota=0` quietly breaks that account's uploads.
+- Turn the account-wide CardDAV shared global address book on or off (`DAV/enable_shared_global_addressbook` / `disable_shared_global_addressbook`).
+- Reset the account's plugin UUID (`Plugins/reset_uuid`), the identifier cPanel ties to the account for plugin and analytics purposes.
+- Write arbitrary keys into the account's personalization store (`NVData/set`, `Personalization/set`) and bump the interface cache-buster (`CacheBuster/update`).
 
 I also tested the write side on a disposable test account, and it holds up well. The team user I used has only five features (`password`, `setlang`, `twofactorauth`, `updatecontact`, `updatenotificationprefs`), so anything else that writes to the account and is not gated is a gap. I probed every account-changing function I could name, by calling it with no arguments: a gated function fails with "You do not have the feature ...", while an ungated one fails on a missing argument, so the map comes back without creating or deleting anything. Adding or deleting domains, subdomains, addon and parked domains, email accounts and forwarders, FTP accounts, databases, cron jobs, redirects, SSL, Passenger apps and sub-users were all correctly gated, as were all the File Manager writes.
 
