@@ -1,5 +1,5 @@
 ---
-title: "cPanel broken access control: team users read and change owner account data through ungated UAPI functions"
+title: "🚨 cPanel broken access control: team users read and change owner account data through ungated UAPI functions"
 description: "A cPanel team user with no privileges can read and even change the owner account's data through UAPI functions that skip their feature check: active session IPs, FTP accounts, the last-login IP, account info, 2FA status, and an FTP quota write."
 date: "2026-12-25T11:00:00+01:00"
 categories: ["cp", "linux"]
@@ -158,4 +158,6 @@ I also tested the write side on a disposable test account, and it holds up well.
 
 Only one account-changing write reached past the feature wall: `Ftp/set_quota`, covered in the FTP section above. The handful of other ungated writes only change the account's own low-value state (its personalization store, a cache-buster token, a CardDAV shared-addressbook toggle, the plugin UUID, a temp-user record), with nothing that discloses a secret or escalates privilege. So the write side is in good shape apart from the FTP module, and the real surface is the read side above.
 
-The fix is the same in every case: give these `list`, `get` and `set_quota` functions the feature gate their own module's management functions already enforce, and for `ActiveSessions` add team scoping so a team user cannot read the owner's sessions. There is no supported per-account toggle, so until cPanel changes it, the only lever you have is how many team users you hand out and how much you trust them. I have reported this to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
+There is no fix to apply on your side right now: this is simply how the Team feature behaves today, and there is no per-account or per-function toggle to close these gaps. Where the proper fix belongs is in cPanel's code: each of these functions needs the feature gate its own module's management functions already enforce, and `ActiveSessions` additionally needs team scoping so a team user cannot read the owner's sessions. Until that ships, the setting is the whole feature.
+
+Worth keeping in mind that this is still a young part of the product. cPanel introduced Manage Team as an experimental feature in version 108 (2022) and only fully released it in version 112 (2023), and gaps like these suggest it is not yet production-ready for untrusted sub-users. My recommendation is to leave the Team feature disabled until cPanel tightens the access control, and if you do use it, only hand team logins to people you fully trust, because as shown above a team user with zero features can still read and change the things listed here. I have reported this to cPanel. Mask real IP addresses in any screenshots or logs before you share them.
