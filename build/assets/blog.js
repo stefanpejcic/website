@@ -9,7 +9,6 @@
     'Jesus saves!  You better make backups.',
     'SysAdmin <a href="https://xkcd.com/148/">wobsite</a>',
     'Instant Sysadmin just add caffeine',
-    'TIP: in less F = tail -f',
     'Look ma, no code!',
     'There&#39;s no place like 127.0.0.1',
     'It&#39;s JSON all the way down',
