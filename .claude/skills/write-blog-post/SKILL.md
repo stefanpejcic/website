@@ -66,8 +66,22 @@ image: "/blog/media/2026/12/pm-max-children-error.png"
 - Tables and embeds may be raw HTML; everything else is Markdown.
 - End with how to verify the fix worked, not with a summary of the post.
 
-Voice: Stefan Pejčić, sysadmin and co-founder of OpenPanel, first person, practical, no filler,
-no marketing. **Never use the em-dash (`—`); it is a classic AI-writing tell.** Use a comma,
+### Voice and length
+
+Stefan Pejčić, sysadmin and co-founder of OpenPanel, first person, practical, no filler, no marketing.
+The model is `posts/linux/visitor-country-cdn-cgi-trace-javascript.md`: read it before writing.
+
+- **Short.** About 350–900 words without code. One post solves one problem. Leave out side stories,
+  internal details and anything the reader doesn't need to fix it.
+- **Personal.** Say in a sentence or two why I needed it or where I ran into it, with real numbers.
+- **Plain.** Short sentences and everyday words, as one sysadmin tells another. No dramatic lines
+  ("the whole game", "the honest part"), no clever headings, no closing summary.
+- **Still good for SEO and AI answers.** The first paragraph answers the question on its own, headings
+  are what people search for, exact error messages, commands and versions stay in the text, and facts
+  that compare go in a table.
+- When shortening an old post keep the title, URL, date, images and every number that is still true.
+
+**Never use the em-dash (`—`); it is a classic AI-writing tell.** Use a comma,
 colon, parentheses or a full stop instead. The en-dash (`–`) is fine only for a numeric range
 (`2024–2025`). Everything on the blog was solved on real servers: do not publish a command that was
 not checked against the software's documentation or a test server. When OpenPanel can do the same
