@@ -1,13 +1,13 @@
 ---
 title: "Fake mdadm-d process on Linux: how I found a backdoor running from a deleted file"
 description: "A root process posing as a RAID monitor was a backdoor on a Grafana server. The /proc commands that exposed it, what its memory showed and how to check yours."
-date: "2026-12-23T21:38:46+01:00"
+date: "2023-09-04T18:00:00+02:00"
 categories: ["linux"]
 tags: ["Malware", "Security", "CSF Firewall"]
 seo_title: "mdadm-d malware on Linux: find a backdoor with a deleted binary"
 ---
 
-I was checking a Grafana server for leftovers of an old incident when one process stood out: `/usr/lib/systemd/mdadm-d`, running as root since September 2023. It looks like a RAID monitor. It was a backdoor that took commands from `138.68.74.242` and ran them as root.
+I was checking a Grafana server for leftovers of an old incident when one process stood out: `/usr/lib/systemd/mdadm-d`, running as root. It looks like a RAID monitor. It was a backdoor that took commands from `138.68.74.242` and ran them as root.
 
 This is how I found it, which commands showed what it was doing, and how to check your own servers.
 
@@ -59,7 +59,7 @@ ps -eo pid,user,lstart,args --sort=start_time
 ```
 
 ```text
-842 root  Mon Sep  4 14:04:49 2023 /usr/lib/systemd/mdadm-d
+842 root  Mon Sep  4 14:04:49 ... /usr/lib/systemd/mdadm-d
 ```
 
 The same PID has two different paths. `ps` prints the name a process chose for itself, and any process can change it. The kernel keeps the real path in `/proc/<PID>/exe`. To compare the two for one process:
@@ -167,7 +167,7 @@ The function names in the binary were scrambled (`main.HdxEt7IP`) and the JSON k
 
 ## What I could not prove
 
-I don't know how the attacker got in or how much data was taken, because the logs from 2023 were long gone. The server at the other end had been answering `410 Gone`, so the channel may have been abandoned. A tool left behind by a paid penetration test would look the same, so ask about that too.
+I don't know how the attacker got in or how much data was taken, because the login logs from that time were gone. The server at the other end had been answering `410 Gone`, so the channel may have been abandoned. A tool left behind by a paid penetration test would look the same, so ask about that too.
 
 ## Find any process like this one
 
