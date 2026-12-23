@@ -308,8 +308,16 @@
     if (!index) index = fetch('/blog/search.json').then(function (r) { return r.json(); });
     return index;
   }
+  // keep the query in the address bar (/blog/?search=...), so a search can be shared, reloaded or returned to with Back
+  function syncUrl(q) {
+    var u = new URL(location.href);
+    u.searchParams.delete('q');
+    if (q) u.searchParams.set('search', q); else u.searchParams.delete('search');
+    if (u.href !== location.href) history.replaceState(history.state, '', u.href);
+  }
   function run() {
     var q = input.value.trim().toLowerCase();
+    syncUrl(q.length < 2 ? '' : input.value.trim());
     if (q.length < 2) { list.innerHTML = original; if (pager) pager.style.display = ''; return; }
     load().then(function (all) {
       var words = q.split(/\s+/);
@@ -330,6 +338,7 @@
   }
   input.addEventListener('focus', load, { once: true });
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 120); });
-  var q = new URLSearchParams(location.search).get('q');
+  // ?q= is what the form on the 404 page sends
+  var params = new URLSearchParams(location.search), q = params.get('search') || params.get('q');
   if (q) { input.value = q; run(); }
 })();
