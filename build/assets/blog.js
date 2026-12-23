@@ -135,7 +135,50 @@
     if (r.svg) moveBar(r, idx); else r.current = idx;
   }
 
+  // Live demo in the /cdn-cgi/trace post: the visitor's own values in the text and their flag in the title.
+  // Without the Cloudflare proxy the path is a 404 and the block stays hidden.
+  function traceDemo(post) {
+    var box = post.querySelector('.cf-live');
+    if (!box) return;
+    fetch('/cdn-cgi/trace', { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (txt) {
+      var v = {};
+      txt.split('\n').forEach(function (l) { var i = l.indexOf('='); if (i > 0) v[l.slice(0, i)] = l.slice(i + 1); });
+      if (!/^[A-Z][A-Z0-9]$/.test(v.loc || '')) return;
+      var known = /^[A-Z]{2}$/.test(v.loc) && v.loc !== 'XX', name = v.loc, flag = '';
+      if (known) {
+        try { name = new Intl.DisplayNames(['en'], { type: 'region' }).of(v.loc) || v.loc; } catch (e) { /* keep the code */ }
+        flag = String.fromCodePoint(127397 + v.loc.charCodeAt(0), 127397 + v.loc.charCodeAt(1));
+      }
+      function flagEl() {
+        var s = document.createElement('span');
+        s.className = 'cf-flag';
+        s.setAttribute('role', 'img');
+        s.setAttribute('aria-label', name);
+        s.textContent = flag;
+        return s;
+      }
+      var p = document.createElement('p'), b = document.createElement('strong');
+      p.append('This is your own answer, read live from this website. ');
+      if (known) {
+        b.textContent = name;
+        p.append('You are visiting from ', b, ' ', flagEl(), ', and the same flag is now in the title:');
+        var h1 = post.querySelector('h1');
+        if (h1) h1.append(' ', flagEl());
+      } else {
+        p.append(v.loc === 'T1' ? 'You are using Tor, so there is no country:' : 'Cloudflare doesn\'t know your country:');
+      }
+      var pre = document.createElement('pre'), code = document.createElement('code');
+      code.textContent = ['h', 'ip', 'visit_scheme', 'colo', 'http', 'loc', 'tls'].filter(function (k) { return v[k]; })
+        .map(function (k) { return k + '=' + v[k]; }).join('\n');
+      pre.appendChild(code);
+      box.append(p, pre);
+      box.hidden = false;
+      rails.forEach(function (r) { updateRail(r); });
+    }).catch(function () { /* blocked or offline: no demo */ });
+  }
+
   function initPost(post) {
+    traceDemo(post);
     if (post.getAttribute('data-published')) oldNotice(post);
     copyButtons(post);
     makeRail(post);

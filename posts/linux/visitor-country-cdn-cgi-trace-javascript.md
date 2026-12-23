@@ -32,6 +32,8 @@ tls=TLSv1.3
 - `ip` is the visitor's IP address.
 - `colo` is the Cloudflare data center that answered. It is not the visitor's location.
 
+<div class="cf-live" hidden></div>
+
 ## Read the country in JavaScript
 
 ```js
