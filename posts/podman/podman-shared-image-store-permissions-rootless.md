@@ -6,19 +6,19 @@ categories: ["podman", "linux", "openpanel"]
 tags: ["File permissions", "Ubuntu", "Debian"]
 ---
 
-If root pulls images into a store that rootless Podman users read through `additionalimagestores`, every pull makes that store unreadable for them again, and their Podman exits with code 125 until someone fixes the permissions. The fix is to make the store world-readable **after every pull**, not once after setup.
+If rootless Podman users read images from a shared store (`additionalimagestores`), every `podman pull` by root makes that store unreadable for them, and their Podman exits with code 125. The fix is to repair the permissions **after every pull**, not only once after the setup.
 
-OpenPanel runs one rootless Podman per hosting account, and pulling Apache, PHP-FPM, MariaDB and the rest once per account would waste gigabytes. So root pulls them once into `/var/lib/containers/shared-storage` and every account uses it read-only. This post is about the permission bug that comes with that setup and how the installer and `opencli` deal with it.
+On OpenPanel every hosting account has its own rootless Podman. Root pulls Apache, PHP-FPM, MariaDB and the other images once, and all accounts use them read-only, which saves gigabytes. That is where I ran into this.
 
 ## The setup
 
-Root pulls into the shared store with its own `--root`:
+Root pulls into a separate store:
 
 ```bash
 podman --root /var/lib/containers/shared-storage pull docker.io/library/alpine:latest
 ```
 
-Users see those images through `additionalimagestores` in `/etc/containers/storage.conf`:
+Users get it through `/etc/containers/storage.conf`:
 
 ```ini
 [storage]
@@ -32,31 +32,24 @@ additionalimagestores = [
 ]
 ```
 
-An additional image store is read-only for Podman: it can run containers from those images but never writes there. The user's own containers and any images the user pulls go into the user's own storage under `~/.local/share/containers/storage`. See [containers-storage.conf(5)](https://github.com/containers/container-libs/blob/main/storage/docs/containers-storage.conf.5.md).
+Podman never writes to an additional store. Containers and images of the user stay in `~/.local/share/containers/storage`.
 
-For this to work, the user needs read access to the store's metadata (`overlay-images/images.json`, `overlay-layers/layers.json`), the layer directories, and the `*.lock` files next to the metadata.
+## Why every pull breaks it
 
-## What breaks it
+You run `chmod -R o+rX` once and everything works. Then root pulls one more image and users get errors again.
 
-You run `chmod -R o+rX` on the store once, everything works, a user is created, their containers start. Then root pulls one more image (an update, a new PHP version, the installer prefetching images in the background) and the next user created fails, or existing users' Podman stops starting.
+Podman doesn't edit `images.json` and `layers.json`, it writes a new file with `0600` permissions and renames it over the old one. New layer directories are created with `0700`. So every pull, `rmi`, tag or prune by root brings back root-only permissions.
 
-The reason is in [containers/storage](https://github.com/containers/container-libs/tree/main/storage), the library Podman uses for images and layers:
+`umask` and default ACLs don't help, because the mode is set in the [Podman storage library](https://github.com/containers/container-libs/tree/main/storage).
 
-- `images.json` and `layers.json` are written with `ioutils.AtomicWriteFile(..., 0o600)`. Atomic write means a new temporary file is created and renamed over the old one, so the `o+r` you set earlier is gone. The new file is `0600 root:root`.
-- New layer and image directories are created with `os.MkdirAll(..., 0o700)`.
+## What users see
 
-So every write by root (pull, `rmi`, tag, prune) puts back root-only permissions on exactly the files every user needs. `umask` does not help (the mode is already 0600 before the umask is applied), and neither does a default ACL on the folder (the 0600 mode caps what the ACL can grant).
-
-### What users see
-
-The rootless Podman cannot read `images.json` in the shared store and exits with code 125 (Podman's "error in Podman itself" exit code). How that shows up:
-
-- `opencli user-add` fails when it starts the new user's Podman for the first time.
-- For existing users, Podman runs through socket activation (`podman.socket` starts `podman.service` on each API call). When the service keeps exiting with 125, systemd stops the socket with `trigger-limit-hit`, and it stays down after the permissions are fixed. Every compose or API call for that user fails until the socket is started again.
+- Podman exits with code 125. On OpenPanel, `opencli user-add` fails when it starts Podman for the new user.
+- For existing users `podman.socket` stops with `trigger-limit-hit`, and it stays down even after you fix the permissions.
 
 ## The fix
 
-Make the store readable again, right after every operation that writes to it:
+Run this after everything that writes to the shared store:
 
 ```bash
 SHARED_STORE=/var/lib/containers/shared-storage
@@ -65,25 +58,11 @@ find "$SHARED_STORE" -name '*.lock' -exec chmod o+rw {} + 2>/dev/null || true
 command -v restorecon &>/dev/null && restorecon -R "$SHARED_STORE" >/dev/null 2>&1 || true
 ```
 
-What each line does:
+- `o+rX` lets users read files and enter directories, without making files executable.
+- The `*.lock` files are needed because Podman locks them before it reads the store. Read permission is the minimum, our installer adds write too.
+- `restorecon` sets the right labels on servers with SELinux.
 
-| Command | Why |
-|---|---|
-| `chmod -R o+rX` | read on files, read and enter (`X`) on directories, without making regular files executable |
-| `chmod o+rw` on `*.lock` | Podman takes a read lock on `images.lock` and `layers.lock` before it reads the metadata. The read-only lock opens the file with `O_RDONLY\|O_CREATE`, so the lock files must already exist and be readable. Read is the minimum; the installer also adds write |
-| `restorecon -R` | on SELinux systems, new files and directories from the pull get the right container label (does nothing without SELinux) |
-
-In the OpenPanel [PODMAN_INSTALL.sh](https://github.com/stefanpejcic/OpenPanel/blob/main/PODMAN_INSTALL.sh) these lines are the `open_shared_store()` function. It is called:
-
-- once when the store is created, before `storage.conf` points to it,
-- after the system images (alpine, bind9) are pulled,
-- after **each** image in the background prefetch, not once at the end. The prefetch runs while the installer continues, and a user can be created while it is still pulling. A fix at the end of the batch would leave a window where the store is broken.
-
-`opencli` does the same in its own code: `FixSharedPerms()` runs after every image `opencli docker-update` copies into the shared store, when a user is added and when containers are started on boot. The image cleanup in Sentinel runs `chmod -R o+rX` after every image it deletes from the shared store.
-
-### Bring the users' sockets back
-
-After the permissions are fixed, sockets that hit `trigger-limit-hit` do not come back by themselves. For each affected user:
+Then start the sockets that stopped, for each affected user:
 
 ```bash
 systemctl --user -M USERNAME@ is-failed podman.socket
@@ -91,34 +70,29 @@ systemctl --user -M USERNAME@ reset-failed podman.socket podman.service
 systemctl --user -M USERNAME@ start podman.socket
 ```
 
-`is-failed` prints `failed` for a socket that gave up. On OpenPanel, Sentinel's socket check fixes the shared store permissions first and then does this for every user whose socket is down, so you do not have to loop over users by hand.
-
 ## If you build something similar
 
-Set the store up on a clean Podman state: if the server came from a VPS template with Podman already used, reset it before writing `storage.conf`, see [Fix: Podman database graph driver does not match our graph driver](/blog/linux/podman-graph-driver-database-mismatch/).
+- **Put the fix in the same function as the pull.** A cron job is not enough, a user created between two runs still fails.
+- **Pulling many images? Fix after each one**, not at the end.
+- **Use a separate `--runroot` for the shared store**, so a cleanup there doesn't touch root's own containers. We use `/run/containers/shared-storage`.
+- **Don't give users write access to the whole store.** Any of them could change the images that others run.
+- **Start with a clean Podman.** VPS templates sometimes come with old Podman data, see [Podman database graph driver does not match](/blog/linux/podman-graph-driver-database-mismatch/).
 
+## On OpenPanel
 
-- Wrap every root command that writes to the shared store (pull, rmi, prune, tag) in a function that fixes the permissions afterwards. A cron job every few minutes is not enough: a user created in between fails.
-- Pull into the shared store with its own run root, so cleanup there does not touch root's own running containers. `opencli` uses `/run/containers/shared-storage` for this.
-- Do not give users write access to the whole store to make the problem go away. Any user could then change images every other account runs.
+You don't have to do anything. The [installer](https://github.com/stefanpejcic/OpenPanel/blob/main/PODMAN_INSTALL.sh) and `opencli` fix the permissions after each image, when a user is added and on boot. Sentinel, our health check, also starts the sockets that are down.
 
-## Check that it worked
+## Check that it works
 
-Nothing in the store should be unreadable for other users:
+Pull an image into the shared store, run the fix, then look for files that users can't read:
 
 ```bash
 find /var/lib/containers/shared-storage ! -perm -o+r | head
 find /var/lib/containers/shared-storage -type d ! -perm -o+x | head
 ```
 
-Both commands should print nothing. Then check that a user's socket is up:
+Both commands should print nothing. The user's socket should be `active`:
 
 ```bash
 systemctl --user -M USERNAME@ is-active podman.socket
 ```
-
-```
-active
-```
-
-Pull one more image into the shared store, run the two `find` commands again, and you will see `images.json` show up until the fix runs. That is the quickest way to confirm the fix runs after every pull in your scripts.

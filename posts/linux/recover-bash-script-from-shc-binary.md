@@ -6,9 +6,9 @@ categories: ["linux"]
 tags: ["Bash scripting", "Security"]
 ---
 
-Someone deleted `start.sh` on one of our Redis manager servers, and the only copy left was `start`, the same script compiled with [shc](https://github.com/neurobin/shc). shc does not compile anything: it encrypts the script into an ELF binary and at runtime hands the plain text to `bash -c`. Catch that hand-off and you have the original script back, byte for byte.
+If you lost a bash script but still have the binary made with [shc](https://github.com/neurobin/shc), you can get the original script back. shc only encrypts the script, and when the binary runs it gives the plain text to `bash -c`. A small `LD_PRELOAD` hook catches it there, before anything from the script runs.
 
-Tested on Ubuntu 20.04 (Zorin OS 16) with a binary built by shc on Ubuntu 20.04 (GCC 9.4).
+I needed it when someone deleted `start.sh` on one of our Redis servers and only the compiled `start` was left. Tested on Ubuntu 20.04.
 
 ## Check that it is an shc binary
 
@@ -17,34 +17,34 @@ file start
 strings -n 6 start | grep -E 'execvp|argv\[0\]'
 ```
 
-`file` shows a normal dynamically linked ELF. The giveaway is in `strings`: `execvp` in the imports and the shc error message:
+You should see `execvp` and the shc error message:
 
 ```
 execvp
 E: neither argv[0] nor $_ works.
 ```
 
-If the script text itself shows up in `strings`, it was not shc and you are done already.
+If you see the text of the script, it isn't shc and you can just copy it.
 
 ## How shc runs the script
 
-An shc binary does two `execvp()` calls:
+It calls `execvp()` twice:
 
-1. It re-executes itself as `bash -c "exec './start' \"\$@\""` (an anti-debug trick).
-2. The second run decrypts the script and calls `execvp("/bin/bash", ["./start", "-c", "<padding + script>", "./start", args...])`.
+1. First it starts itself again through `bash -c "exec './start' ..."`.
+2. Then it decrypts the script and runs `/bin/bash -c "<spaces + script>"`.
 
-So the whole script is `argv[2]` of the second `execvp()`. shc puts a few hundred spaces in front of it so that it does not show in `ps` output at first glance.
+So the whole script is an argument of the second call. The spaces are there to hide it in the `ps` output.
 
-## Hook execvp with LD_PRELOAD
+## Make the hook
 
-The hook lets the first (self re-exec) call through, writes the arguments of the second call to a file and exits before bash ever starts. Nothing from the script runs.
-
-Work in an empty directory, not where the binary lives:
+Work on a copy, in a new directory:
 
 ```bash
 mkdir -p ~/shc-dump/empty && cd ~/shc-dump
 cp /path/to/start ./start_bin && chmod +x start_bin
 ```
+
+The hook lets the first call through, writes the second one to a file and exits:
 
 ```bash
 cat > hook.c <<'EOF'
@@ -72,13 +72,15 @@ EOF
 gcc -shared -fPIC -o hook.so hook.c -ldl
 ```
 
-Run the binary with the hook and an empty `PATH`. The empty `PATH` is the second safety net: if the hook ever missed, `mysql`, `redis-server` or whatever the script calls would not be found.
+## Run the binary with the hook
 
 ```bash
 env -i PATH=$PWD/empty DUMP_OUT=$PWD/dump.txt LD_PRELOAD=$PWD/hook.so ./start_bin PASS MEM USER
 ```
 
-The arguments (`PASS MEM USER`) are placeholders, they only end up in the dump. `dump.txt` now looks like this:
+`PASS MEM USER` are just placeholders for the arguments of the script. `PATH` points to an empty directory on purpose: if the hook misses, commands like `mysql` or `redis-server` are not found by name. If you don't know what the script does, run this on a test machine.
+
+`dump.txt` looks like this:
 
 ```
 FILE=/bin/bash
@@ -97,22 +99,26 @@ DB_USER="..."
 
 ## Save the script
 
-Take everything between `argv[2]` and `argv[3]` and strip the leading padding:
+Take the part between `argv[2]` and `argv[3]` and remove the spaces from the start:
 
 ```bash
 awk '/^=== argv\[2\] ===$/{f=1;next} /^=== argv\[3\] ===$/{f=0} f' dump.txt | sed '1s/^ *//' > start.sh
 chmod +x start.sh
 ```
 
-## Verify the result
+## Check that it works
 
 ```bash
 head -3 start.sh
 bash -n start.sh && echo syntax-ok
 ```
 
-The first line should be the original shebang (`#!/bin/bash`) and `bash -n` should print `syntax-ok`. In our case the recovered script was not the same as `restart.sh`, which we had thought was its twin: the binary held a newer version that read and decrypted the existing password instead of overwriting it. A rewrite from memory would have lost that.
+The first line should be the original `#!/bin/bash`, and the second command should print `syntax-ok`.
 
-## What this means for shc
+In our case it was worth it. We thought that `restart.sh` was the same script, but the binary had a newer version, which reads the existing password and doesn't overwrite it.
 
-shc is obfuscation, not protection. Anyone who can run the binary can read the script, and on a busy server a plain `ps auxww` or `cat /proc/<pid>/cmdline` while it runs shows it too. Our script had database credentials and an encryption key in it, which is exactly what shc is often used to "hide". Keep secrets in a root-only config file (`chmod 600`) that the script sources, and keep the script itself in git, so a deleted file is one `git checkout` away.
+## Don't use shc to hide passwords
+
+Anyone who can run the binary can read the script. While it runs, `ps auxww` can show it too. Ours had database credentials and an encryption key inside.
+
+Keep passwords in a separate file that only root can read (`chmod 600`), and keep the script in git.
