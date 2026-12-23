@@ -4,6 +4,7 @@ description: "How to replace a Caddy container without taking websites down: run
 date: "2026-12-23T11:00:00+01:00"
 categories: ["caddy", "linux", "podman", "openpanel"]
 tags: ["Networking"]
+image: "/blog/media/2026/12/tcp-migrate-req-connections-served.png"
 ---
 
 Replacing a Caddy container with a new image normally means stopping the old one, starting the new one and having every website down in between. On our test server with 34 domains and a web application firewall that was 8.7 seconds. With a second Caddy listening on the same ports during the upgrade, 2,230 of 2,235 requests sent during the replacement got their answer, and there was no moment when websites were down.
@@ -69,6 +70,8 @@ done
 | 0 (default) | 6.12 (Debian 13) | 86 | 114 |
 | 1 | 6.12 (Debian 13) | 200 | 0 |
 
+![Bar chart of connections served out of 200 when one of two listeners closes: 95, 109 and 97 on kernel 7.0 and 86 on Debian 13 with tcp_migrate_req off, all 200 in every run with it on](/blog/media/2026/12/tcp-migrate-req-connections-served.png)
+
 About half of the connections were in the queue of the socket that closed, and without the setting all of them were lost.
 
 ## Turn it on
@@ -133,6 +136,8 @@ The server has 4 CPU cores and 9 GB RAM, Debian 13 and Caddy 2.11.9 with the Cor
 | Second Caddy + `tcp_migrate_req = 1` | 2,235 | 5 | none |
 | New image that doesn't start | 1,452 | 0 | none |
 
+![Bar chart of failed requests while Caddy is replaced: 14.1% with a stop and start, 0.2% with a second Caddy and tcp_migrate_req on, 0% when the new image doesn't start](/blog/media/2026/12/caddy-upgrade-failed-requests.png)
+
 In the last test the image was broken on purpose. The second Caddy never opened its ports, so the old one was left alone.
 
 The setting helps with ordinary config reloads too, because Caddy opens new sockets and closes the old ones. With 10 forced reloads for each value under constant load:
@@ -141,6 +146,8 @@ The setting helps with ordinary config reloads too, because Caddy opens new sock
 |---|---|---|---|
 | 0 | 2,383 | 7 | 33 |
 | 1 | 2,347 | 0 | 37 |
+
+![Bar chart of failed requests during 10 Caddy reloads: connection resets went from 7 to 0 with tcp_migrate_req on, requests closed without a response were 33 with it off and 37 with it on](/blog/media/2026/12/caddy-reload-tcp-migrate-req.png)
 
 ## What it doesn't fix
 
