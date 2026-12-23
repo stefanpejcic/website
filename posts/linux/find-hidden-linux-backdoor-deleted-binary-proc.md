@@ -165,9 +165,19 @@ The memory also contained:
 
 The function names in the binary were scrambled (`main.HdxEt7IP`) and the JSON keys were single letters. That alone proves nothing, but a RAID tool has no reason to hide its code.
 
-## What I could not prove
+## How the attacker got in
 
-I don't know how the attacker got in or how much data was taken, because the login logs from that time were gone. The server at the other end had been answering `410 Gone`, so the channel may have been abandoned. A tool left behind by a paid penetration test would look the same, so ask about that too.
+The most likely way in was InfluxDB. Its port, 8086, was open to the internet and it accepted queries without a password. InfluxDB 1.x ships with authentication turned off, so an open port means that anyone can read and delete the data. The port is now closed to everyone except our own addresses.
+
+Check yours from a machine outside your network:
+
+```bash
+curl -m 5 -G http://<server>:8086/query --data-urlencode "q=SHOW DATABASES"
+```
+
+A list of databases means that it is open to everyone. A timeout or an authentication error is what you want.
+
+An open InfluxDB does not give a root shell by itself, and the backdoor was started from a root login session. There was at least one more step, and I can't show it because the login logs from that time were gone. I also don't know how much data was taken. The server at the other end had been answering `410 Gone`, so the channel may have been abandoned.
 
 ## Find any process like this one
 
