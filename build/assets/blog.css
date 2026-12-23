@@ -11,7 +11,6 @@
   --mono: MonoLisa, Monaco, "Source Code Pro", ui-monospace, monospace;
   --mono-bold: MonoLisaBold, Monaco, "Source Code Pro", ui-monospace, monospace;
 }
-.z-nav { z-index: 50; }
 html { scroll-padding-top: 6rem; }
 /* same box as <main> on pejcic.rs: max-w-screen-lg px-8 sm:px-16 slg:px-24 */
 .blog-main { max-width: 1024px; margin-left: auto; margin-right: auto; padding: 0 2rem; }

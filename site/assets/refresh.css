@@ -71,6 +71,9 @@ main p { line-height: 1.75; }
 @media (min-width: 1280px) { .site-footer { max-width: calc(832px + 2.5rem + 260px + 12rem); } }
 .inline-flex { display: inline-flex; }
 
+/* the fixed menu stays above the page (the pinned Websites cards would cover it on mobile and take its clicks) */
+.z-nav { z-index: 50; }
+
 /* home has no footer: no extra space below it, so a page that fits does not scroll */
 .home-main { padding-bottom: 0 !important; margin-bottom: 1.5rem !important; }
 .home-main > section { margin-bottom: 0 !important; }
