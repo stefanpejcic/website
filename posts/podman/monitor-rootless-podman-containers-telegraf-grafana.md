@@ -4,7 +4,7 @@ description: "Telegraf's Docker input needs one socket, but rootless Podman has 
 date: "2026-12-24T18:35:59+01:00"
 categories: ["podman"]
 tags: ["Bash scripting"]
-image: "/blog/media/2026/12/grafana-podman-containers-dashboard.png"
+image: "/blog/media/2026/12/grafana-rootless-podman-containers.png"
 ---
 
 To get rootless Podman containers of all users into Grafana, don't look for a socket. Read the numbers from cgroup v2, where the kernel keeps CPU, memory and disk traffic of every container on the server, and let Telegraf run that script once a minute.
@@ -84,7 +84,7 @@ The [full script](https://openpanel.com/scripts/telegraf-containers/containers.s
 
 ## What it looks like
 
-![Grafana dashboard with state, CPU, memory, network and disk traffic of rootless Podman containers for each user](/blog/media/2026/12/grafana-podman-containers-dashboard.png)
+![Grafana dashboard with state, CPU, memory, network and disk traffic of rootless Podman containers for each user](/blog/media/2026/12/grafana-rootless-podman-containers.png)
 
 The names and numbers are made up. The most useful panel for me is **CPU time lost to the limit**: if it's above zero, the site is slow because of its plan and not because of the server.
 
