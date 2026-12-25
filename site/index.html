@@ -55,7 +55,7 @@
       <main class="max-w-screen-lg mt-16 mb-20 px-8 mx-auto pb-24 sm:mt-28 sm:px-16 slg:px-24 lg:mt-48 lg:mt-58" :class="{ 'home-main': isActive('/') }">
         <!-- Home Section -->
         <section x-cloak x-show="isActive('/')" x-transition class="flex flex-col gap-16 mb-16">
-          <div class="grid grid-cols-1 slg:grid-cols-2 gap-7 sm:gap-6">
+          <div class="home-grid grid grid-cols-1 slg:grid-cols-2 gap-7 sm:gap-6">
 
             <img class="object-cover rounded-md" src="/assets/stefanpejcic_cropped.jpg" alt="Stefan Pejcic" loading="lazy"/>
 
@@ -71,11 +71,9 @@
               Outside the day job I build small self-hosted tools like Golub webmail and EmailFilter, and
               <a href="/projects/#opensource" @click.prevent="navigate('/projects')" class="border-b-2 border-link_border hover:border-link_border_hover transition-colors">publish most of my work as open source</a>.
             </p>
-            </div>
-          </div>
 
           <!-- Social Links -->
-          <div class="flex justify-between items-center">
+          <div class="home-links flex justify-between items-center">
             <div class="flex gap-1">
               <a href="https://github.com/stefanpejcic" title="Github" target="_blank" rel="me noopener" aria-label="Github">
                 <svg xmlns="http://www.w3.org/2000/svg" class="text-p_text rounded-md hover:bg-border_sm p-2 transition-all" width="50" height="50" viewBox="0 0 1024 1024" aria-hidden="true"> <path fill="currentColor" d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5C64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 703c30.9-15.9 62.4 4 98.9 57.9c26.4 39.1 77.9 32.5 104 26c5.7-23.5 17.9-44.5 34.7-60.8c-140.6-25.2-199.2-111-199.2-213c0-49.5 16.3-95 48.3-131.7c-20.4-60.5 1.9-112.3 4.9-120c58.1-5.2 118.5 41.6 123.2 45.3c33-8.9 70.7-13.6 112.9-13.6c42.4 0 80.2 4.9 113.5 13.9c11.3-8.6 67.3-48.8 121.3-43.9c2.9 7.7 24.7 58.3 5.5 118c32.4 36.8 48.9 82.7 48.9 132.3c0 102.2-59 188.1-200 212.9a127.5 127.5 0 0 1 38.1 91v112.5c.8 9 0 17.9 15 17.9c177.1-59.7 304.6-227 304.6-424.1c0-247.2-200.4-447.3-447.5-447.3"></path> </svg>
@@ -88,6 +86,8 @@
               </a>
             </div>
             <a class="bg-btn_back border-[1px] border-link_border px-2 py-2 rounded-md font-theme_bold text-btn_text text-sm hover:bg-border_sm transition-colors md:px-4 slg:text-base slg:px-6 slg:py-3 w-fit" href="mailto:stefan@pejcic.rs">Email Me</a>
+          </div>
+            </div>
           </div>
 
         </section>

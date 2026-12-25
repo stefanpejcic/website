@@ -192,6 +192,13 @@
     "description": "Python is an interpreted, high-level, general-purpose programming language. It's often recommended to beginners as it emphasizes code readability with its notable use of significant whitespace. Its language constructs and object-oriented approach aim to help programmers write clear, logical code for small and large-scale projects.\r\n<p style=\"text-align: right;\"><a href=\"https://www.python.org/\">www.python.org</a></p>"
   },
   {
+    "slug": "security",
+    "name": "Security",
+    "parent": "",
+    "description": "Security problems I found in hosting software: what is affected, how to check your own server and how to fix it.",
+    "chip": "🚨"
+  },
+  {
     "slug": "seo",
     "name": "SEO",
     "parent": "",

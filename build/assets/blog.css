@@ -18,6 +18,8 @@ html { scroll-padding-top: 6rem; }
 @media (min-width: 640px) { .blog-main { padding: 0 4rem; } .blog-main { margin-top: 7rem; } }
 @media (min-width: 978px) { .blog-main { padding: 0 6rem; } }
 @media (min-width: 1024px) { .blog-main { margin-top: 9rem; } }
+/* everything without a sidebar (blog, search, categories, tags, 404, Disclaimer) is as wide as a post with its sidebar: 832px + 2.5rem + 260px */
+@media (min-width: 1280px) { .blog-main:not(:has(.toc-wrap)) { max-width: 1132px; padding: 0; } }
 
 .crumbs a, .meta a { color: var(--text); border-bottom: 1px solid rgb(108 108 108); transition: color .15s, border-color .15s; }
 .crumbs a:hover, .meta a:hover { color: var(--accent); border-color: var(--accent); }
@@ -48,6 +50,20 @@ html { scroll-padding-top: 6rem; }
 }
 .search input:focus { border-color: var(--accent); }
 .cat-chips { margin-bottom: 2rem; }
+/* the Security chip: two red beams turn around the siren like a real beacon */
+.tags a.tag-siren { position: relative; overflow: hidden; isolation: isolate; color: #fff; background: rgb(48 12 14); border-color: rgb(220 38 38); padding-left: .8rem; padding-right: .8rem; animation: siren-glow 1.6s ease-in-out infinite; }
+.tags a.tag-siren:hover { border-color: rgb(255 110 110); }
+.siren { position: relative; display: inline-block; }
+.siren::before {
+  content: ""; position: absolute; z-index: -1; left: 50%; top: 50%; width: 12rem; height: 12rem; margin: -6rem 0 0 -6rem; border-radius: 50%;
+  background: conic-gradient(transparent 0 8%, rgb(255 45 45 / .95) 21%, rgb(255 150 130) 25%, rgb(255 45 45 / .95) 29%, transparent 42% 58%, rgb(255 45 45 / .95) 71%, rgb(255 150 130) 75%, rgb(255 45 45 / .95) 79%, transparent 92%);
+  animation: siren-turn 1.6s linear infinite;
+}
+@keyframes siren-turn { to { transform: rotate(1turn); } }
+@keyframes siren-glow { 0%, 100% { box-shadow: 0 0 3px rgb(239 68 68 / .35); } 50% { box-shadow: 0 0 16px 2px rgb(239 68 68 / .75); } }
+@media (prefers-reduced-motion: reduce) { .tags a.tag-siren, .siren::before { animation: none; } }
+.cat-icon { display: inline-block; width: 1.15em; height: 1.15em; margin-right: .45em; vertical-align: -.22em; fill: currentColor; opacity: .6; transition: opacity .15s, color .15s; }
+.cat-chips a.tag:hover .cat-icon { opacity: 1; color: var(--accent); }
 .tags a.tag { transition: border-color .15s, color .15s; }
 .tags a.tag:hover { border-color: var(--accent); color: var(--head); }
 .tag small { color: var(--muted); margin-left: .2rem; }
@@ -62,6 +78,18 @@ html { scroll-padding-top: 6rem; }
 .post-card h2 { font-family: var(--mono-bold); color: var(--head); font-size: 1.1rem; line-height: 1.4; }
 .post-card h2 a:hover { color: var(--accent); }
 .post-card .meta { margin: .35rem 0 .5rem; }
+/* Security category: white date block on the left, title on the right */
+.date-row { position: relative; display: flex; align-items: stretch; border: 1px solid var(--line); border-radius: .375rem; overflow: hidden; background: var(--card); transition: background .15s; }
+.date-row:hover { background: var(--card-hover); }
+.date-row time { flex: 0 0 8.5rem; display: flex; align-items: center; justify-content: center; padding: .9rem .5rem; background: #fff; color: #000; font: .85rem/1.3 var(--mono-bold); white-space: nowrap; }
+.date-row h2 { flex: 1; min-width: 0; margin: 0; padding: .9rem 1.1rem; font-size: 1.05rem; line-height: 1.45; align-self: center; overflow-wrap: anywhere; }
+.date-row h2 a { color: var(--head); text-decoration: none; }
+.date-row h2 a::after { content: ""; position: absolute; inset: 0; }
+.date-row:hover h2 a { color: var(--accent); }
+@media (max-width: 640px) {
+  .date-row time { flex-basis: 4.6rem; white-space: normal; text-align: center; font-size: .78rem; }
+  .date-row h2 { font-size: .98rem; padding: .8rem .9rem; }
+}
 .post-card p { font-size: .95rem; line-height: 1.65; }
 .meta { font-size: .8rem; color: var(--muted); font-family: var(--mono); }
 .no-results { color: var(--muted); padding: 1rem 0; }

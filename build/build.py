@@ -447,6 +447,18 @@ def card(p):
             f'<p>{e(p["desc"])}</p></article>')
 
 
+def category_icon(slug):
+    """Inline one-colour logo for a category chip: data/category-icons/<slug>.svg (Simple Icons, CC0), or nothing."""
+    f = ROOT / 'data/category-icons' / f'{slug}.svg'
+    return f.read_text(encoding='utf-8').strip().replace('<svg ', '<svg class="cat-icon" aria-hidden="true" ', 1) if f.exists() else ''
+
+
+def date_row(p):
+    """The Security category: the date in a white block and the title without its 🚨 (every post here has it)."""
+    return (f'<article class="date-row"><time datetime="{p["pub"].isoformat()}">{fmt_date(p["pub"])}</time>'
+            f'<h2><a href="{e(rel_url(p["url"]))}">{e(re.sub("^🚨 *", "", p["title"]))}</a></h2></article>')
+
+
 def crumbs_html(items):
     out = []
     for i, (name, url) in enumerate(items):
@@ -527,14 +539,19 @@ def build_post(it, posts, cat_by, v):
 
     related, nxt = '', ''
     if is_post:
-        same = [p for p in posts if p is not it and it['cat'] and p['cat'] is it['cat']]
+        # security posts continue with other security posts, whatever their primary category is
+        sec = next((c for c in it['cats'] if c['slug'] == 'security'), None)
+        group = sec or it['cat']
+        in_group = (lambda p: sec in p['cats']) if sec else (lambda p: it['cat'] and p['cat'] is it['cat'])
+        same = [p for p in posts if p is not it and in_group(p)]
         if same:
-            related = (f'<section class="related"><h2>More {e(it["cat"]["name"])} fixes</h2><ul>'
+            related = (f'<section class="related"><h2>More {e(group["name"])} {"posts" if sec else "fixes"}</h2><ul>'
                        + ''.join(f'<li><a href="{e(rel_url(p["url"]))}">{e(p["title"])}</a></li>' for p in same[:6])
-                       + f'</ul><p><a class="more" href="{e(rel_url(it["cat"]["url"]))}">All {e(it["cat"]["name"])} posts →</a></p></section>')
+                       + f'</ul><p><a class="more" href="{e(rel_url(group["url"]))}">All {e(group["name"])} posts →</a></p></section>')
         # next post for infinite loading: the next older one in the same category, else the next older overall
+        # (after the oldest security post: the newest one; blog.js stops when a post was already shown)
         idx = posts.index(it)
-        older_same = [p for p in posts[idx + 1:] if it['cat'] and p['cat'] is it['cat']]
+        older_same = [p for p in posts[idx + 1:] if in_group(p)] or (same if sec else [])
         n = older_same[0] if older_same else (posts[idx + 1] if idx + 1 < len(posts) else None)
         nxt = rel_url(n['url']) if n else ''
 
@@ -632,8 +649,9 @@ def build_listing(a, lst, v):
             if n < pages:
                 pager += f'<a rel="next" href="{e(rel_url(u(n + 1)))}">Older →</a>'
             pager += '</nav>'
+        row = date_row if a.get('date_rows') else card
         body = (crumbs_html(a['crumbs']) + f'<header class="list-head"><h1{glitch}>{h1}</h1>{a.get("intro", "") if n == 1 else ""}</header>'
-                + a.get('extra', '') + '<div class="post-list" id="post-list">' + ''.join(card(p) for p in part) + '</div>' + pager)
+                + a.get('extra', '') + '<div class="post-list" id="post-list">' + ''.join(row(p) for p in part) + '</div>' + pager)
         page_ld = {'@type': 'CollectionPage', '@id': url, 'url': url, 'name': a['h1'], 'description': a['desc'],
                    'isPartOf': {'@id': DST + '/#blog'}, 'inLanguage': 'en', 'breadcrumb': {'@id': a['crumbs'][-1][1] + '#breadcrumb'},
                    'mainEntity': {'@type': 'ItemList', 'itemListElement': [
@@ -812,7 +830,14 @@ def main():
 
     counts = {c['slug']: sum(1 for p in posts if in_cat(p, c)) for c in cats}
     shown = sorted((c for c in cats if counts[c['slug']]), key=lambda c: -counts[c['slug']])
-    chips = ''.join(f'<a class="tag" href="{e(rel_url(c["url"]))}">{e(c["name"])} <small>{counts[c["slug"]]}</small></a>' for c in shown[:16])
+    # a category with a "chip" (an emoji) always comes first and shows only the emoji
+    chip_cats = [c for c in shown if c.get('chip')]
+    chip_cats += [c for c in shown if not c.get('chip')][:16]
+    chips = ''.join(
+        f'<a class="tag tag-siren" href="{e(rel_url(c["url"]))}" title="{e(c["name"])}" aria-label="{e(c["name"])}"><span class="siren" aria-hidden="true">{c["chip"]}</span></a>'
+        if c.get('chip') else
+        f'<a class="tag" href="{e(rel_url(c["url"]))}">{category_icon(c["slug"])}{e(c["name"])} <small>{counts[c["slug"]]}</small></a>'
+        for c in chip_cats)
     BLOG_OG = og_image(DST + '/', 'Linux, cPanel, OpenPanel & WordPress fixes', 'pejcic.rs/blog')
     build_listing({
         'base': DST + '/', 'h1': 'Blog', 'glitch': True,'og': BLOG_OG, 'title': f'Sysadmin Blog: Linux, cPanel, OpenPanel & WordPress fixes · {NAME}',
@@ -830,7 +855,7 @@ def main():
         cr = [('Home', SITE + '/'), ('Blog', DST + '/')] + [(x['name'], x['url']) for x in cat_ancestors(c, cat_by)] + [(c['name'], c['url'])]
         build_listing({'base': c['url'], 'h1': c['name'], 'title': f'{c["name"]} tutorials and fixes · {NAME}',
                        'og': og_image(c['url'], f'{c["name"]} tutorials and fixes', 'pejcic.rs/blog · category'),
-                       'desc': desc, 'intro': intro, 'crumbs': cr}, lst, v)
+                       'desc': desc, 'intro': intro, 'crumbs': cr, 'date_rows': c['slug'] == 'security'}, lst, v)
 
     tags = {}
     for p in posts:
