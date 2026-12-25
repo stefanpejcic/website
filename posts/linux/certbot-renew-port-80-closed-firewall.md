@@ -1,7 +1,7 @@
 ---
 title: "Certbot renew: \"Timeout during connect (likely firewall problem)\" when port 80 is closed"
 description: "Certbot can't renew a Let's Encrypt certificate when the firewall blocks port 80. Two small hooks open the port only during the renewal and close it after."
-date: "2027-01-14T10:20:00+01:00"
+date: "2026-01-14T10:20:00+01:00"
 categories: ["linux"]
 tags: ["Let's Encrypt", "SSL/TLS", "Firewall", "Ubuntu"]
 ---
