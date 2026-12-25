@@ -1,5 +1,5 @@
 ---
-title: "How a cPanel user can block cPanel updates for the whole server using JetBackup 5"
+title: "🚨 How a cPanel user can block cPanel updates for the whole server using JetBackup 5"
 description: "One aborted JetBackup restore, started by a normal cPanel user, stopped all cPanel updates on a server for 8 days. How to find the dead session and close it."
 date: "2026-12-25T01:21:29+01:00"
 categories: ["cp"]
