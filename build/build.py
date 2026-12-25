@@ -8,6 +8,9 @@ Front matter is one `key: <JSON value>` per line between `---` lines, e.g.
     date: "2021-08-29T13:36:11+00:00"
     categories: ["cp", "linux"]
 The first category is the primary one; the file path under posts/ is the URL under /blog/.
+
+A post whose `date` is a later day (in the time zone of that date) is scheduled: it is left out, with its images and the
+links to it, until the daily GitHub Actions build of that day. FUTURE=1 includes such posts (local preview).
 """
 import datetime as dt
 import hashlib
@@ -21,7 +24,7 @@ import subprocess
 import sys
 import urllib.request
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import markdown
 
@@ -212,7 +215,6 @@ def sized_images(body):
         src = re.search(r'\bsrc="(/blog/media/[^"]+)"', tag)
         if not src:
             return tag
-        from urllib.parse import unquote
         size = image_size(ROOT / 'media' / unquote(src.group(1)[len('/blog/media/'):]))
         if not size:
             return tag
@@ -268,7 +270,30 @@ def url_path(rel):
 
 # ------------------------------------------------------------------ load
 
-def load():
+def scheduled_posts():
+    """Paths (relative to posts/, no suffix) of the posts dated after today."""
+    if os.environ.get('FUTURE') == '1':
+        return set()
+    out = set()
+    for f in (ROOT / 'posts').rglob('*.md'):
+        pub = parse_date(read_md(f)[0]['date'])
+        if pub.date() > dt.datetime.now(pub.tzinfo).date():
+            out.add(f.relative_to(ROOT / 'posts').with_suffix('').as_posix())
+    return out
+
+
+def remove_scheduled_media(scheduled):
+    """Delete from OUT the images that only scheduled posts use."""
+    def used(files):
+        return {unquote(m) for f in files for m in re.findall(r'/blog/media/([^\s"\')>]+)', f.read_text(encoding='utf-8'))}
+    hidden = {ROOT / 'posts' / f'{rel}.md' for rel in scheduled}
+    public = [f for d in ('posts', 'pages') for f in (ROOT / d).rglob('*.md') if f not in hidden]
+    public += (ROOT / 'site').rglob('*.html')
+    for name in used(hidden) - used(public):
+        (OUT / 'blog' / 'media' / name).unlink(missing_ok=True)
+
+
+def load(scheduled=frozenset()):
     cats = json.loads((ROOT / 'data/categories.json').read_text())
     cat_by = {c['slug']: c for c in cats}
 
@@ -290,6 +315,10 @@ def load():
         for f in sorted((ROOT / folder).rglob('*.md')):
             meta, text = read_md(f)
             rel = f.relative_to(ROOT / folder).with_suffix('').as_posix()
+            if kind == 'post' and rel in scheduled:
+                continue
+            for s in scheduled:  # a link to a post that is not out yet becomes plain text
+                text = re.sub(r'(?<!!)\[([^\]]+)\]\((?:https://pejcic\.rs)?/blog/' + re.escape(s) + r'/?(?:#[^)]*)?\)', r'\1', text)
             MD.reset()
             body = MD.convert(text)
             title = meta['title']
@@ -763,7 +792,11 @@ def main():
     shutil.copytree(ROOT / 'media', OUT / 'blog' / 'media')
     shutil.copytree(ROOT / 'build' / 'assets', OUT / 'blog' / 'assets')
 
-    items, cats, cat_by = load()
+    scheduled = scheduled_posts()
+    remove_scheduled_media(scheduled)
+    for rel in sorted(scheduled):
+        print(f'scheduled, not published yet: posts/{rel}.md')
+    items, cats, cat_by = load(scheduled)
     posts = [i for i in items if i['kind'] == 'post']
     for it in items:
         build_post(it, posts, cat_by, v)

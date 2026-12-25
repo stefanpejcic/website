@@ -39,7 +39,9 @@ image: "/blog/media/2026/12/pm-max-children-error.png"
 - `title`: what someone would type into Google. Put the error message or the task in it.
 - `description`: 140–160 characters, a real sentence that says what the post solves. It is the
   search snippet and the share text; do not start it with a command or a list item.
-- `date`: ISO 8601 with time zone. For a refreshed post keep `date` and add
+- `date`: ISO 8601 with time zone. A later day schedules the post: the daily build publishes it that
+  morning (preview it with `FUTURE=1 python3 build/build.py /tmp/site`). The repo is public, so the
+  text can be read on GitHub before that. For a refreshed post keep `date` and add
   `updated: "<now>"` (shows "Updated" on the page and resets nothing else).
 - `categories`: slugs; the first one is the primary and must match the folder.
 - `tags`: 1–5 names from `data/tags.json`, spelled exactly as there (`"SSL/TLS"`, `"Let's Encrypt"`).

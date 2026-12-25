@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # daily, so GitHub stars and pinned repos on /projects and /cv stay current
+  # daily, so posts with a future date go out on their day, and GitHub stars and pinned repos
+  # on /projects and /cv stay current
   schedule:
     - cron: '17 5 * * *'
 
