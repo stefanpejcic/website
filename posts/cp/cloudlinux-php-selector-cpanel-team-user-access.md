@@ -2,7 +2,7 @@
 title: "🚨 CloudLinux PHP Selector let cPanel team users with no roles change the PHP version"
 description: "A cPanel team user with no roles could open CloudLinux PHP Selector by URL and change the PHP version of the whole account. Fixed in lvemanager 7.11.69-1."
 date: "2027-01-04T10:00:00+01:00"
-categories: ["cp", "linux"]
+categories: ["cp", "linux", "security"]
 tags: ["Security", "cPanel", "CloudLinux", "PHP"]
 image: "/blog/media/2026/12/cloudlinux-php-selector-team-user.png"
 ---

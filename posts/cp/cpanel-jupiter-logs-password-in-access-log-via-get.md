@@ -1,8 +1,8 @@
 ---
-title: "cPanel Jupiter logs the account password in access_log when changepass runs over GET"
+title: "🚨 cPanel Jupiter logs the account password in access_log when changepass runs over GET"
 description: "The Jupiter Change Password page in cPanel also accepts a GET request, so the old and new password end up in access_log in plain text. How to check your logs."
-date: "2026-12-25T10:00:00+01:00"
-categories: ["cp", "linux"]
+date: "2026-11-15T10:00:00+01:00"
+categories: ["cp", "linux", "security"]
 tags: ["Security", "cPanel"]
 ---
 

@@ -2,7 +2,7 @@
 title: "🚨 cPanel broken access control: team users read and change owner account data through ungated UAPI functions"
 description: "A cPanel team user with no privileges can read the owner's session IPs, FTP accounts and account info, and change an FTP quota, through ungated UAPI functions."
 date: "2026-12-25T11:00:00+01:00"
-categories: ["cp", "linux"]
+categories: ["cp", "linux", "security"]
 tags: ["Security", "cPanel"]
 image: "/blog/media/2026/12/meridian-active-sessions.png"
 ---
