@@ -120,7 +120,7 @@ For MariaDB there was nothing left to gain from `never`: with `madvise` it had `
 
 ## OpenPanel
 
-In [OpenPanel](https://openpanel.com) every account has its own database container, so the setting matters more with every account. From version 2.0.41 the installer and the update switch servers from `always` to `madvise`. Servers on `madvise` or `never` stay as they are.
+In [OpenPanel](https://openpanel.com) every account has its own database container, so the setting matters more with every account. From version 2.1.0 the installer and the update switch servers from `always` to `madvise`. Servers on `madvise` or `never` stay as they are.
 
 The update doesn't restart databases. To free the memory of one account right away, restart its MariaDB (replace `USERNAME`):
 

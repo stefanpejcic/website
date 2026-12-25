@@ -146,7 +146,7 @@ It helps with a normal config reload too. This is 10 forced reloads for each val
 
 ## On OpenPanel
 
-[OpenPanel](https://openpanel.com) does all of this from version 2.0.41, with one command:
+[OpenPanel](https://openpanel.com) does all of this from version 2.1.0, with one command:
 
 ```bash
 opencli update --caddy
